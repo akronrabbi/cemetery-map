@@ -9,7 +9,7 @@
     "F",
     "G"
   ],
-  "layout": "horizontal-strips",
+  "layout": "section-map",
   "plotOrigin": "left",
   "plots": [
     {
@@ -970,7 +970,9 @@
       "findagraveDates": "",
       "findagraveUrl": "",
       "plotId": "EM-E-002",
-      "photos": []
+      "photos": [],
+      "writeup": "Phil Sandel is remembered here in row E. His entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "localPhoto": null
     },
     {
       "id": "P0480",
@@ -998,7 +1000,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JA3V0hAIovKR1L0dPvygb5e8zEK3tkii&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Sarah Serelson’s stone calls her a beloved wife. Beneath her Hebrew inscription are her name and the years 1907 - 1984.",
+      "localPhoto": "photos/EM-E-004.jpg"
     },
     {
       "id": "P0478",
@@ -1026,7 +1030,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IzLjUJbtGaAHddju9ntqUbzAL1gvImXg&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Isadore Serelson is remembered as a beloved husband and father. His name appears below the Hebrew inscription, with the years 1903 - 1993.",
+      "localPhoto": "photos/EM-E-005.jpg"
     },
     {
       "id": "P0479",
@@ -1054,7 +1060,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Ixn6bKAvt44TcaVXt0HKSj5Ht-KzBTIb&sz=w800",
           "shows": "headstone front"
         }
-      ]
+      ],
+      "writeup": "Rose Serelson’s Hebrew name was גיטל רייזל בת ר׳ חיים צבי. Below it, her stone remembers her as a beloved mother and wife, 1902 - 1959.",
+      "localPhoto": "photos/EM-E-006.jpg"
     },
     {
       "id": "P0198",
@@ -1082,7 +1090,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=16FhY4FP0c1qmZZEZ41GjONc0e5xuipXn&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Esther Green shares a stone with Joseph Green. Her inscription calls her a beloved wife and mother and gives the years 1888 - 1975.",
+      "localPhoto": "photos/EM-E-007.jpg"
     },
     {
       "id": "P0199",
@@ -1110,7 +1120,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=16FhY4FP0c1qmZZEZ41GjONc0e5xuipXn&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Joseph Green’s name is carved beside Esther’s. His side of the stone remembers a beloved husband and father, 1889 - 1964.",
+      "localPhoto": "photos/EM-E-008.jpg"
     },
     {
       "id": "P0113",
@@ -1123,7 +1135,9 @@
       "findagraveDates": "",
       "findagraveUrl": "",
       "plotId": "EM-E-009",
-      "photos": []
+      "photos": [],
+      "writeup": "Sadie Ekus rests in row E. Her entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "localPhoto": null
     },
     {
       "id": "P0108",
@@ -1151,7 +1165,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=10P9mayLy-DU-cMfhVVJovLKiS5t3BIVG&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Harry B. Ekus lived from 1908 to 1951. At the foot of his stone he is remembered as a loving husband, an understanding father and a helpful brother.",
+      "localPhoto": "photos/EM-E-010.jpg"
     },
     {
       "id": "P0596",
@@ -1179,7 +1195,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NskiVqdB7EhIlzI-LXED4N-nNzgJelCW&sz=w800",
           "shows": "headstone front"
         }
-      ]
+      ],
+      "writeup": "On the stone he shares with Fany, Isadore Weinberger’s name is spelled Isidor. His inscription remembers a beloved husband and father, 1886 - 1951.",
+      "localPhoto": "photos/EM-E-011.jpg"
     },
     {
       "id": "P0594",
@@ -1207,7 +1225,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NskiVqdB7EhIlzI-LXED4N-nNzgJelCW&sz=w800",
           "shows": "headstone front"
         }
-      ]
+      ],
+      "writeup": "Fany Weinberger shares a stone with Isadore. Her side calls her a beloved wife and mother and gives her Hebrew name as פריידע בת יואל. Her dates there read 1894 - [last year unclear].",
+      "localPhoto": "photos/EM-E-012.jpg"
     },
     {
       "id": "P0096",
@@ -1235,7 +1255,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=11EgbXx0XhKK8oEgDTc_BftH_0qJ6OqqM&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Harry Dunn is remembered in two words beneath the Hebrew inscription, “Beloved father.” His stone gives the years 1874 - 1952.",
+      "localPhoto": "photos/EM-E-013.jpg"
     },
     {
       "id": "P0242",
@@ -1263,7 +1285,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=16cflMDRWUb2kISVyZ4X9iQ8HvdIRfqTH&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Rose Kamenir’s stone calls her a beloved mother. Above her dates, 1901 - 1954, the Hebrew inscription names her father as Ephraim.",
+      "localPhoto": "photos/EM-E-014.jpg"
     },
     {
       "id": "P0243",
@@ -1291,7 +1315,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=16dc_YS8MquYmScjMj1aYqDd1LuVgPhEK&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Samuel Kamenir is remembered as a beloved husband and father. His stone gives the years 1898 - 1961 and names his father in Hebrew as Dov Ber.",
+      "localPhoto": "photos/EM-E-015.jpg"
     },
     {
       "id": "P0460",
@@ -1319,7 +1345,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IJEPEdEjHp7y2HbrJP_bQJxLMHNr-sCp&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Harry Schneiderman’s Hebrew inscription begins with a tribute to a dear and honored father. Below it are the word “Father,” his name and the years 1886 - 1963.",
+      "localPhoto": "photos/EM-E-016.jpg"
     },
     {
       "id": "P0484",
@@ -1347,7 +1375,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Bessie P. Shapiro shares a stone with Harry Shapiro. Her inscription remembers her as a beloved mother and wife, 1899 - 1954.",
+      "localPhoto": "photos/EM-E-017.jpg"
     },
     {
       "id": "P0487",
@@ -1368,7 +1398,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Harry B. Shapiro’s inscription stands beside Bessie’s and calls him a beloved father and husband. His Hebrew name is Hirsh Ber, son of Israel.",
+      "localPhoto": "photos/EM-E-018.jpg"
     },
     {
       "id": "P0485",
@@ -1396,7 +1428,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1KusJSbVW-ke3JNchV9WFsws42et_hpDl&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Calvin Shapiro’s Hebrew inscription names him as Kalman, son of Israel. Below it are his English name and the years 1906 - 1959.",
+      "localPhoto": "photos/EM-E-019.jpg"
     },
     {
       "id": "P0523",
@@ -1424,7 +1458,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1LKmh7x3WcI2QcA42fvtDfDkUZkOCOpj4&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Minnie Snyder is remembered as a beloved mother. Her stone gives the years 1877 - 1960 and names her father in Hebrew as Yehuda.",
+      "localPhoto": "photos/EM-E-020.jpg"
     },
     {
       "id": "P0552",
@@ -1452,7 +1488,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MBk0fw9lweFNKgQt8_TWjRQKmwrsHkEM&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "On the stone she shares with William Stile, Pauline is remembered as a beloved mother. Her dates are 1894 - 1963.",
+      "localPhoto": "photos/EM-E-023.jpg"
     },
     {
       "id": "P0553",
@@ -1480,7 +1518,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MBk0fw9lweFNKgQt8_TWjRQKmwrsHkEM&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "William Stile’s inscription calls him a beloved father. His name and the years 1884 - 1966 appear beside Pauline’s inscription.",
+      "localPhoto": "photos/EM-E-024.jpg"
     },
     {
       "id": "P0214",
@@ -1508,7 +1548,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15a68L8rQYpj2DEACJhyr1mMlotu38YTl&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Joel Hahn shares a stone with Sara R. Hahn. The words above his name remember him as a beloved husband and father, 1901 - 1966.",
+      "localPhoto": "photos/EM-E-025.jpg"
     },
     {
       "id": "P0216",
@@ -1529,7 +1571,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15a68L8rQYpj2DEACJhyr1mMlotu38YTl&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "The cemetery lists her as Mrs. S. Hahn, and the stone she shares with Joel names her as Sara R. Hahn. Her inscription remembers a beloved wife and mother, 1905 - 1998.",
+      "localPhoto": "photos/EM-E-026.jpg"
     },
     {
       "id": "P0409",
@@ -1557,7 +1601,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ExnyzLDW0mIoqv6vXwflxurK3e0FElyx&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Sam Raful is remembered alongside Hannah on the Raful stone. His inscription calls him a beloved husband and father and gives his years as 1905 - 1968.",
+      "localPhoto": "photos/EM-E-027.jpg"
     },
     {
       "id": "P0408",
@@ -1585,7 +1631,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ExnyzLDW0mIoqv6vXwflxurK3e0FElyx&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Hannah Raful’s inscription remembers four generations of family, calling her a beloved wife, mother, grandmother and great-grandmother. Her name and dates, 1905 - 1994, are carved beside Sam’s.",
+      "localPhoto": "photos/EM-E-028.jpg"
     },
     {
       "id": "P0126",
@@ -1613,7 +1661,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=12_W8f3twa0A9pa7lzo8u9_a2tBKfPMhG&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Samuel Federman’s stone remembers him as a beloved husband and father. His Hebrew inscription names his father as Baruch, and the years below are 1912 - 1968.",
+      "localPhoto": "photos/EM-E-029.jpg"
     },
     {
       "id": "P0407",
@@ -1641,7 +1691,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1FHj0fbQMyXJFUm8hk8jP2jprZwW9VA5U&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Gertrude Raful is remembered as a beloved daughter and sister. Her stone gives the years 1928 - 1978.",
+      "localPhoto": "photos/EM-E-030.jpg"
     },
     {
       "id": "P0210",
@@ -1669,7 +1721,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15izPFf7WRXTzSwfWfuFAVb3eZAm18RPt&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Morris Haberman shares a stone with Helen Haberman. His inscription remembers a beloved husband and father, 1884 - 1960.",
+      "localPhoto": "photos/EM-F-001.jpg"
     },
     {
       "id": "P0209",
@@ -1697,7 +1751,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15izPFf7WRXTzSwfWfuFAVb3eZAm18RPt&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Helen Haberman’s Hebrew inscription speaks of pursuing righteousness and kindness. The English words beside Morris’s inscription remember her as a beloved wife and mother, 1886 - 1974.",
+      "localPhoto": "photos/EM-F-002.jpg"
     },
     {
       "id": "P0208",
@@ -1725,7 +1781,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15jNON7YsfSmsBOZirsPBZxOFS2fdZ69Y&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "George Haberman’s name appears beside Bessie’s. His side of the stone remembers him as a beloved husband and father, 1909 - 1970.",
+      "localPhoto": "photos/EM-F-003.jpg"
     },
     {
       "id": "P0207",
@@ -1753,7 +1811,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15jNON7YsfSmsBOZirsPBZxOFS2fdZ69Y&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Bessie Haberman is remembered as a beloved wife and mother. Her name and dates, 1909 - 1980, share a stone with George Haberman’s.",
+      "localPhoto": "photos/EM-F-004.jpg"
     },
     {
       "id": "P0042",
@@ -1788,7 +1848,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hFbDu6KW33JyfNa9-VQoIi17Zz8G1bgF&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Samuel A. Berzon shares a stone with Minnie Berzon. The inscription remembers him as a beloved husband, father and grandfather, 1909 - 1982.",
+      "localPhoto": "photos/EM-F-005.jpg"
     },
     {
       "id": "P0041",
@@ -1823,7 +1885,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hFbDu6KW33JyfNa9-VQoIi17Zz8G1bgF&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Minnie Berzon’s Hebrew inscription opens with the words אשת חיל, a woman of valor. On the stone she shares with Samuel, she is remembered as a wife, mother and grandmother, 1912 - 2001.",
+      "localPhoto": "photos/EM-F-006.jpg"
     },
     {
       "id": "P0310",
@@ -1851,7 +1915,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1BmymtziTH7re9Zc4BPA1VWfVPm9AomUX&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Irving Levine is remembered as a beloved husband, father and grandfather. His inscription, 1912 - 1997, stands beside Rose Green Levine’s.",
+      "localPhoto": "photos/EM-F-009.jpg"
     },
     {
       "id": "P0311",
@@ -1879,7 +1945,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1BmymtziTH7re9Zc4BPA1VWfVPm9AomUX&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Rose Green Levine shares a stone with Irving Levine. Her inscription calls her a beloved wife, mother and grandmother and gives the years 1912 - 1982.",
+      "localPhoto": "photos/EM-F-010.jpg"
     },
     {
       "id": "P0184",
@@ -1907,7 +1975,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=14Hp8oXh5DlSZAL9y6taR15ty1mO0sqDv&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Harry Goldstein’s Hebrew inscription remembers a righteous man. His name appears beside Lillian’s, with the words “Beloved father” and the dates 1880 - 1954.",
+      "localPhoto": "photos/EM-F-011.jpg"
     },
     {
       "id": "P0186",
@@ -1935,7 +2005,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=14Hp8oXh5DlSZAL9y6taR15ty1mO0sqDv&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Lillian Goldstein is remembered on the same stone as Harry Goldstein. Beneath the Hebrew tribute to her are the words “Beloved mother” and the years 1885 - 1957.",
+      "localPhoto": "photos/EM-F-012.jpg"
     },
     {
       "id": "P0029",
@@ -1970,7 +2042,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1TDsAKcKtcxr9kL0u50J3RQ3hNqS438lt&sz=w800",
           "shows": "headstone front"
         }
-      ]
+      ],
+      "writeup": "Her stone names her as Doris Ekus Berkowitz, 1913 - 1956, and remembers her as a beloved mother and sister. The last line reads “Forever in our hearts.”",
+      "localPhoto": "photos/EM-F-013.jpg"
     },
     {
       "id": "P0533",
@@ -1983,7 +2057,9 @@
       "findagraveDates": "1895 - 1981",
       "findagraveUrl": "https://www.findagrave.com/memorial/117244540/sara-sobel",
       "plotId": "EM-F-014",
-      "photos": []
+      "photos": [],
+      "writeup": "Sara Sobel is remembered here in row F. Find a Grave gives her years as 1895 - 1981. There is [no matched headstone photo] for her plot.",
+      "localPhoto": null
     },
     {
       "id": "P0530",
@@ -2011,7 +2087,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MyZUAw-JJfSLwUq4-D1FG9NU1gGPPJ89&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Frank Sobel’s stone calls him a beloved father and husband. His name and dates, 1883 - 1956, sit just above the Hebrew inscription.",
+      "localPhoto": "photos/EM-F-015.jpg"
     },
     {
       "id": "P0241",
@@ -2032,7 +2110,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-gKCj9SGERD_L05S9OmVwAU-iQJqLytE&sz=w800",
           "shows": "headstone design (PDF)"
         }
-      ]
+      ],
+      "writeup": "Irving Kamenir’s headstone design names him as Dr. Irvin Morris Kamenir, January 20, 1932 - November 24, 2012. Along the base it remembers him as a beloved father, grandfather and brother.",
+      "localPhoto": "photos/EM-F-016.jpg"
     },
     {
       "id": "P0564",
@@ -2060,7 +2140,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NTrgnHol2UuiEKcg0AX9UTOHftOaWQ-X&sz=w800",
           "shows": "headstone front"
         }
-      ]
+      ],
+      "writeup": "Samuel Tapper’s Hebrew inscription calls him an upright man and names his father as Yitzchak. Below it are his full dates, May 10, 1883 - June 3, 1956.",
+      "localPhoto": "photos/EM-F-017.jpg"
     },
     {
       "id": "P0562",
@@ -2088,7 +2170,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Nc3D4F8Lxu9MEmAAfCuZ4G-8d_awZPqb&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Meyer Tapper’s inscription speaks of his pursuit of righteousness and kindness. On the stone he shares with Fanny, he is remembered as a beloved husband and father, 1884 - 1959.",
+      "localPhoto": "photos/EM-F-019.jpg"
     },
     {
       "id": "P0560",
@@ -2116,7 +2200,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Nc3D4F8Lxu9MEmAAfCuZ4G-8d_awZPqb&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Fanny Tapper is remembered beside Meyer on their shared stone. Her inscription calls her a beloved wife and mother and gives the years 1895 - 1971.",
+      "localPhoto": "photos/EM-F-020.jpg"
     },
     {
       "id": "P0175",
@@ -2151,7 +2237,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=159FN-2sDqf3b2RY1sEC8G5swfrxZTBaj&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Charles Glass’s inscription remembers him as a beloved father, 1892 - 1969. His panel and Rose’s stand on either side of the Glass family name.",
+      "localPhoto": "photos/EM-F-021.jpg"
     },
     {
       "id": "P0176",
@@ -2186,7 +2274,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15-pjaWWoIMT9WBop40-VQSiDq2BV7G79&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Rose Glass is remembered beside Charles on the Glass memorial. Her inscription calls her a beloved mother and gives her years as 1895 - 1969.",
+      "localPhoto": "photos/EM-F-022.jpg"
     },
     {
       "id": "P0592",
@@ -2214,7 +2304,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1OSY8sHkL5k-oA54E6hsEjid_mPSJLGL8&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Celia Weinberger’s Hebrew inscription speaks of the kindness she showed to others. Below it she is remembered as a beloved wife and mother, 1906 - 1968.",
+      "localPhoto": "photos/EM-F-023.jpg"
     },
     {
       "id": "P0218",
@@ -2235,7 +2327,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Rose Hahn shares a stone with Benjamin Hahn. Her side remembers a beloved wife, mother and grandmother and gives her years as 1904 - 2004.",
+      "localPhoto": "photos/EM-F-024.jpg"
     },
     {
       "id": "P0211",
@@ -2263,7 +2357,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Benjamin Hahn’s inscription names his father as Avraham Yaakov. Beside Rose’s name, the English inscription remembers him as a beloved husband and father, 1898 - 1981.",
+      "localPhoto": "photos/EM-F-025.jpg"
     },
     {
       "id": "P0137",
@@ -2291,7 +2387,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=12BuLEcY7MqQ0iaq1Ju0KpPqkpTTDeyq0&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Anna Fishman’s stone calls her a beloved wife. The Hebrew inscription names her as Chana Sarah, daughter of Yitzchak, and her years appear below, 1882 - 1969.",
+      "localPhoto": "photos/EM-F-026.jpg"
     },
     {
       "id": "P0680",
@@ -2312,7 +2410,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=18-enKC53Og23ZO53BTlkq-h-10nhTMXp&sz=w800",
           "shows": "headstone design (PDF)"
         }
-      ]
+      ],
+      "writeup": "Dorothy E. Schankler’s headstone lettering gives her Hebrew name as דבורה בת ר׳ אפרים. It records her passing on the 30th of Shevat, 5778.",
+      "localPhoto": "photos/EM-F-027.jpg"
     },
     {
       "id": "P0494",
@@ -2340,7 +2440,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1K5-gQb6fIHV5KKDJdnvNqKJ5fMpFhctR&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Ann Sherman’s name is carved beside Jack’s. Her inscription remembers a beloved wife, mother and grandmother, 1908 - 1971.",
+      "localPhoto": "photos/EM-F-028.jpg"
     },
     {
       "id": "P0495",
@@ -2368,7 +2470,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1K5-gQb6fIHV5KKDJdnvNqKJ5fMpFhctR&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Jack Sherman shares a stone with Ann Sherman. His side calls him a beloved husband, father and grandfather and gives his years as 1903 - 1970.",
+      "localPhoto": "photos/EM-F-029.jpg"
     },
     {
       "id": "P0267",
@@ -2389,7 +2493,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "The stone at Diane Ruth Kirschner Haberman’s plot remembers a beloved mother and grandmother, January 5, 1933 - June 2, 2003. The records for this plot are still being checked.",
+      "localPhoto": "photos/EM-G-003.jpg"
     },
     {
       "id": "P0681",
@@ -2410,7 +2516,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "This plot also carries the name Diane Ruth Kirschner Haberman. The inscription remembers Diane Ruth as a beloved mother and grandmother. The records for this plot are still being checked.",
+      "localPhoto": "photos/EM-G-003.jpg"
     },
     {
       "id": "P0464",
@@ -2438,7 +2546,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1I7EM4HzTJP_2pxPEEvrWlsY61vhuWZWj&sz=w800",
           "shows": "headstone front"
         }
-      ]
+      ],
+      "writeup": "Margaret Schneir shares a stone with Nathan, with the family name spelled Schneier. Her inscription remembers a beloved wife, mother and grandmother, 1912 - 1995.",
+      "localPhoto": "photos/EM-G-004.jpg"
     },
     {
       "id": "P0465",
@@ -2466,7 +2576,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1I7EM4HzTJP_2pxPEEvrWlsY61vhuWZWj&sz=w800",
           "shows": "headstone front"
         }
-      ]
+      ],
+      "writeup": "Nathan Schneir’s Hebrew inscription begins with his name, נחום. The stone he shares with Margaret remembers him as a beloved husband, father and grandfather, 1912 - 1982.",
+      "localPhoto": "photos/EM-G-005.jpg"
     },
     {
       "id": "P0543",
@@ -2494,7 +2606,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1M7phXwPDzuyIoIC0gVc_TlBQPkCCXRu-&sz=w800",
           "shows": "headstone front"
         }
-      ]
+      ],
+      "writeup": "Rose Leff Stein’s name appears in Hebrew as רחל רבקה בת ר׳ ראובן. Her stone remembers her as a beloved wife, mother and grandmother, 1900 - 1998.",
+      "localPhoto": "photos/EM-G-006.jpg"
     },
     {
       "id": "P0539",
@@ -2515,7 +2629,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MI2KL12rFbm-whM6VQAWpXqfb_1WRfaf&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Abe Stein’s stone gives his name as Abraham and his years as 1908 - 1971. The inscription remembers him as a beloved husband and father.",
+      "localPhoto": "photos/EM-G-007.jpg"
     },
     {
       "id": "P0341",
@@ -2543,7 +2659,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1D4XC5MgyDa2FB9YOlsV1oEYQUYWdAk6N&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Max Merklin is remembered as a beloved husband and father. Beneath the Hebrew inscription, his name and the dates 1905 - 1972 appear beside the name Gussie.",
+      "localPhoto": "photos/EM-G-008.jpg"
     },
     {
       "id": "P0338",
@@ -2556,7 +2674,9 @@
       "findagraveDates": "",
       "findagraveUrl": "",
       "plotId": "EM-G-009",
-      "photos": []
+      "photos": [],
+      "writeup": "Bessie Merklin is remembered here in row G. Her entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "localPhoto": null
     },
     {
       "id": "P0087",
@@ -2584,7 +2704,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-k9GMJXBAtFMMBwDDeKbrbB7_2jXxjRC&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Harry Davidson’s inscription remembers a beloved husband, father and grandfather. He shares a stone with Helen, and his dates are 1888 - 1981.",
+      "localPhoto": "photos/EM-G-010.jpg"
     },
     {
       "id": "P0088",
@@ -2612,7 +2734,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-k9GMJXBAtFMMBwDDeKbrbB7_2jXxjRC&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Helen Davidson’s stone remembers her as a wife, mother, grandmother and great-grandmother. Her years, 1903 - 2003, are carved beside Harry’s inscription.",
+      "localPhoto": "photos/EM-G-011.jpg"
     },
     {
       "id": "P0544",
@@ -2640,7 +2764,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MDY8jVBBLYEhE6yqQl7iCigRRJpANqI4&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Ruben Stein’s family remembered him with the words “Our beloved father.” Beneath the Hebrew tribute are his English name and the years 1862 - 1958.",
+      "localPhoto": "photos/EM-G-012.jpg"
     },
     {
       "id": "P0598",
@@ -2668,7 +2794,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NpT3jxFZDjoWwiBfzW8ZUK32YifJaOGe&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Max Weinberger shares a memorial with Frieda. His inscription remembers him as a beloved husband and father, 1888 - 1958.",
+      "localPhoto": "photos/EM-G-013.jpg"
     },
     {
       "id": "P0595",
@@ -2696,7 +2824,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NpT3jxFZDjoWwiBfzW8ZUK32YifJaOGe&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Frieda Weinberger’s Hebrew inscription opens with the words אשת חיל, a woman of valor. Her panel beside Max’s remembers her as a beloved wife and mother, 1896 - 1965.",
+      "localPhoto": "photos/EM-G-014.jpg"
     },
     {
       "id": "P0593",
@@ -2724,7 +2854,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1OU57cCLig2WixUI9_v454K4u_OfG-r4i&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "David Weinberger is remembered as a beloved husband and father. His years, 1917 - 1989, appear at the foot of his inscription on the memorial he shares with Anna.",
+      "localPhoto": "photos/EM-G-015.jpg"
     },
     {
       "id": "P0590",
@@ -2752,7 +2884,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1OU57cCLig2WixUI9_v454K4u_OfG-r4i&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Anna Weinberger shares a memorial with David Weinberger. Her Hebrew inscription speaks of kindness, and the English words below remember a beloved wife and mother, 1922 - 1976.",
+      "localPhoto": "photos/EM-G-016.jpg"
     },
     {
       "id": "P0570",
@@ -2780,7 +2914,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1N9zwmuaLo8o3E_KnMAjwbnSdRW8_Qw1t&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Ida Taub’s Hebrew inscription names her as Chaya, daughter of Aharon. On the stone she shares with David, she is remembered as a beloved mother, 1891 - 1961.",
+      "localPhoto": "photos/EM-G-017.jpg"
     },
     {
       "id": "P0568",
@@ -2808,7 +2944,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1N9zwmuaLo8o3E_KnMAjwbnSdRW8_Qw1t&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "David Taub is remembered beside Ida on their shared stone. Beneath his Hebrew inscription are the words “Beloved father” and the years 1888 - 1966.",
+      "localPhoto": "photos/EM-G-018.jpg"
     },
     {
       "id": "P0164",
@@ -2843,7 +2981,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZCsGlMBYMMNKTm-41Ys4CvE_dBNF6hLv&sz=w800",
           "shows": "headstone design (PDF)"
         }
-      ]
+      ],
+      "writeup": "Mary Gertz shares a stone with Abe Gertz. Her side remembers her as a beloved mother and gives her years as 1897 - 1992.",
+      "localPhoto": "photos/EM-G-020.jpg"
     },
     {
       "id": "P0158",
@@ -2871,7 +3011,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=13tX5es40UDFDsHUClke4axfOYJl_ltxC&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Abe Gertz’s Hebrew inscription speaks of wisdom and the pursuit of righteousness. Beside Mary’s inscription, his stone remembers a beloved father, 1889 - 1963.",
+      "localPhoto": "photos/EM-G-021.jpg"
     },
     {
       "id": "P0163",
@@ -2899,7 +3041,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=12sbhoefSPmtfpxDiIK1J1mRrf5lMUrtl&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Lena Gertz is remembered as a beloved wife and mother. Her dates, 1899 - 1986, appear on the stone she shares with Carl Gertz.",
+      "localPhoto": "photos/EM-G-022.jpg"
     },
     {
       "id": "P0159",
@@ -2927,7 +3071,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=12sbhoefSPmtfpxDiIK1J1mRrf5lMUrtl&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Carl Gertz shares a stone with Lena Gertz. His inscription remembers a beloved husband and father, 1894 - 1980.",
+      "localPhoto": "photos/EM-G-023.jpg"
     },
     {
       "id": "P0065",
@@ -2948,7 +3094,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "The stone at this plot names Jacob S. Cohen beside Sonia R. Cohen. His inscription reads “Beloved husband & father” and gives the years 1879 - 1958.",
+      "localPhoto": "photos/EM-G-024.jpg"
     },
     {
       "id": "P0073",
@@ -2976,7 +3124,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Sonia R. Cohen is remembered as a wife, mother, grandmother and great-grandmother. Her inscription gives the years 1888 - 1988 and stands beside Jacob’s.",
+      "localPhoto": "photos/EM-G-025.jpg"
     },
     {
       "id": "P0082",
@@ -3004,7 +3154,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-6dB8dnCS00BdOjmGD7-sWKQfcwPoGbQ&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Philip Culiner’s Hebrew inscription remembers him as a Torah scholar. Below it he is called a beloved husband and father, 1887 - 1966.",
+      "localPhoto": "photos/EM-G-026.jpg"
     },
     {
       "id": "P0166",
@@ -3025,7 +3177,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=15Q5cdiyAPm_UIt_4j5AQnRSBrieCkgQw&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Sam Gertz’s stone remembers him as a beloved husband and father. Beneath his Hebrew inscription are his name and the years 1887 - 1966.",
+      "localPhoto": "photos/EM-G-027.jpg"
     },
     {
       "id": "P0167",
@@ -3038,7 +3192,9 @@
       "findagraveDates": "",
       "findagraveUrl": "",
       "plotId": "EM-G-028",
-      "photos": []
+      "photos": [],
+      "writeup": "The cemetery lists Sam Gertz at plot EM-G-028. This entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "localPhoto": null
     },
     {
       "id": "P0165",
@@ -3066,7 +3222,9 @@
           "thumbnailUrl": "https://drive.google.com/thumbnail?id=12qz-__NjdE0OvNjxqFsm8a34gLXk6DKD&sz=w800",
           "shows": "headstone front (assumed; not viewed)"
         }
-      ]
+      ],
+      "writeup": "Riika Gertz’s Hebrew inscription names her as Rivka, daughter of Moshe Yehuda. Her stone remembers her as a beloved wife and mother, 1898 - 1988.",
+      "localPhoto": "photos/EM-G-029.jpg"
     },
     {
       "id": "P0121",
@@ -3079,7 +3237,9 @@
       "findagraveDates": "",
       "findagraveUrl": "",
       "plotId": "EM-G-030",
-      "photos": []
+      "photos": [],
+      "writeup": "Ben Engle is remembered in row G, at plot 30. His entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "localPhoto": null
     },
     {
       "id": "P0122",
@@ -3092,7 +3252,9 @@
       "findagraveDates": "",
       "findagraveUrl": "",
       "plotId": "EM-G-031",
-      "photos": []
+      "photos": [],
+      "writeup": "Rose Engle is listed at plot 31 in row G. Her entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "localPhoto": null
     }
   ]
 }

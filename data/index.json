@@ -56,7 +56,8 @@
       "findagraveUrl": "",
       "plotId": "EM-E-002",
       "hasPhoto": false,
-      "thumbnailUrl": null
+      "thumbnailUrl": null,
+      "hasWriteup": true
     },
     {
       "id": "P0480",
@@ -70,7 +71,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116762038/sarah-serelson",
       "plotId": "EM-E-004",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-Hprjy9sQar7UC8dV90d8IdjDJCigki9&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-Hprjy9sQar7UC8dV90d8IdjDJCigki9&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0478",
@@ -84,7 +86,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116761946/isadore-serelson",
       "plotId": "EM-E-005",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1fIwg-4FTQIBDrluxkX35sAli8ecaqAzO&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1fIwg-4FTQIBDrluxkX35sAli8ecaqAzO&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0479",
@@ -98,7 +101,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116762117/rose-serelson",
       "plotId": "EM-E-006",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MLWkkjhPjudl8ZMAgox-omx3wKEzYpS8&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MLWkkjhPjudl8ZMAgox-omx3wKEzYpS8&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0198",
@@ -112,7 +116,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116763346/esther-green",
       "plotId": "EM-E-007",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0199",
@@ -126,7 +131,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116762665/joseph-green",
       "plotId": "EM-E-008",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0113",
@@ -140,7 +146,8 @@
       "findagraveUrl": "",
       "plotId": "EM-E-009",
       "hasPhoto": false,
-      "thumbnailUrl": null
+      "thumbnailUrl": null,
+      "hasWriteup": true
     },
     {
       "id": "P0108",
@@ -154,7 +161,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116767060/harry-b-ekus",
       "plotId": "EM-E-010",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-c9q33DYeCx5iOJbNVtlpOb01WsSyrbJ&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-c9q33DYeCx5iOJbNVtlpOb01WsSyrbJ&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0596",
@@ -168,7 +176,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116768848/isidore-weinberger",
       "plotId": "EM-E-011",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0594",
@@ -182,7 +191,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116769237/fany-weinberger",
       "plotId": "EM-E-012",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0096",
@@ -196,7 +206,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116769514/harry-dunn",
       "plotId": "EM-E-013",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1spElwcJekVa2EZ3Dv3BonW7jzZDNxDwb&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1spElwcJekVa2EZ3Dv3BonW7jzZDNxDwb&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0242",
@@ -210,7 +221,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116770436/rose-kamenir",
       "plotId": "EM-E-014",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=195oMgp4rUivmW9G8R6kpB0RpGQuwFoOt&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=195oMgp4rUivmW9G8R6kpB0RpGQuwFoOt&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0243",
@@ -224,7 +236,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116770320/samuel-kamenir",
       "plotId": "EM-E-015",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1xfe3TefiZEW7jCtrbLUJcmfIu7M_J72u&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1xfe3TefiZEW7jCtrbLUJcmfIu7M_J72u&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0460",
@@ -238,7 +251,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116770662/harry-schneiderman",
       "plotId": "EM-E-016",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XaX7POGbxcH-7I8inrblvcx4wHszQ_95&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XaX7POGbxcH-7I8inrblvcx4wHszQ_95&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0484",
@@ -252,7 +266,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116771218/bessie-p-shapiro",
       "plotId": "EM-E-017",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1wYsH8FS0viPssXSB3nls_pYcBpvqRkbx&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1wYsH8FS0viPssXSB3nls_pYcBpvqRkbx&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0487",
@@ -266,7 +281,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116771151/harry-bernard-shapiro",
       "plotId": "EM-E-018",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0485",
@@ -280,7 +296,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116771524/calvin-shapiro",
       "plotId": "EM-E-019",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1GzzRQSubD41SE5AIQoDRBX-2xOsZECXx&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1GzzRQSubD41SE5AIQoDRBX-2xOsZECXx&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0523",
@@ -294,7 +311,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116771634/minnie-snyder",
       "plotId": "EM-E-020",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ErJgj17L9jSsXfL-2XtnVZQLfoj6-_hZ&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ErJgj17L9jSsXfL-2XtnVZQLfoj6-_hZ&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0552",
@@ -308,7 +326,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116772080/pauline-stile",
       "plotId": "EM-E-023",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0553",
@@ -322,7 +341,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116771908/william-stile",
       "plotId": "EM-E-024",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0214",
@@ -336,7 +356,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116772854/joel-hahn",
       "plotId": "EM-E-025",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZFZe30EsFn5CgLmBJVIDbYcfPg2DmlLD&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZFZe30EsFn5CgLmBJVIDbYcfPg2DmlLD&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0216",
@@ -350,7 +371,8 @@
       "findagraveUrl": "",
       "plotId": "EM-E-026",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15a68L8rQYpj2DEACJhyr1mMlotu38YTl&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15a68L8rQYpj2DEACJhyr1mMlotu38YTl&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0409",
@@ -364,7 +386,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116773033/sam-raful",
       "plotId": "EM-E-027",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0408",
@@ -378,7 +401,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116773108/hannah-raful",
       "plotId": "EM-E-028",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0126",
@@ -392,7 +416,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117246924/samuel-federman",
       "plotId": "EM-E-029",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1UaFx2RlsUzGMcxH5dxJmZWN5FLT70PnH&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1UaFx2RlsUzGMcxH5dxJmZWN5FLT70PnH&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0407",
@@ -406,7 +431,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117246724/gertrude-raful",
       "plotId": "EM-E-030",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1a_vCWn9XuSLQyvCJ5EnzhWbTZ2_944Pc&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1a_vCWn9XuSLQyvCJ5EnzhWbTZ2_944Pc&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0210",
@@ -420,7 +446,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116761410/morris-haberman",
       "plotId": "EM-F-001",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0209",
@@ -434,7 +461,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116761482/helen-haberman",
       "plotId": "EM-F-002",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0208",
@@ -448,7 +476,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116761557/george-haberman",
       "plotId": "EM-F-003",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0207",
@@ -462,7 +491,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116761647/bessie-haberman",
       "plotId": "EM-F-004",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0042",
@@ -476,7 +506,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116761736/samuel-a-berzon",
       "plotId": "EM-F-005",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0041",
@@ -490,7 +521,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/116761814/minnie-berzon",
       "plotId": "EM-F-006",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0310",
@@ -504,7 +536,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117240804/irving-levine",
       "plotId": "EM-F-009",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1swxgOFCKAJrmTEEMExisSti29SI1Vphw&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1swxgOFCKAJrmTEEMExisSti29SI1Vphw&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0311",
@@ -518,7 +551,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117240941/rose-levine",
       "plotId": "EM-F-010",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1swxgOFCKAJrmTEEMExisSti29SI1Vphw&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1swxgOFCKAJrmTEEMExisSti29SI1Vphw&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0184",
@@ -532,7 +566,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117241328/harry-goldstein",
       "plotId": "EM-F-011",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0186",
@@ -546,7 +581,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117241406/lillian-goldstein",
       "plotId": "EM-F-012",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0029",
@@ -560,7 +596,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117241612/doris-berkowitz",
       "plotId": "EM-F-013",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1dpJJ1woGUkklVorW7XP1ub1yn8CdIv81&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1dpJJ1woGUkklVorW7XP1ub1yn8CdIv81&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0533",
@@ -574,7 +611,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117244540/sara-sobel",
       "plotId": "EM-F-014",
       "hasPhoto": false,
-      "thumbnailUrl": null
+      "thumbnailUrl": null,
+      "hasWriteup": true
     },
     {
       "id": "P0530",
@@ -588,7 +626,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117244681/frank-sobel",
       "plotId": "EM-F-015",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1emzXCIIVS1atFS3FjpyyyXrQlUF5XR7Q&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1emzXCIIVS1atFS3FjpyyyXrQlUF5XR7Q&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0241",
@@ -602,7 +641,8 @@
       "findagraveUrl": "",
       "plotId": "EM-F-016",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-gKCj9SGERD_L05S9OmVwAU-iQJqLytE&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-gKCj9SGERD_L05S9OmVwAU-iQJqLytE&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0564",
@@ -616,7 +656,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117244827/samuel-tapper",
       "plotId": "EM-F-017",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1zw1f7XLBFQ88RAdAMGSUPSwXXcxGuM3Y&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1zw1f7XLBFQ88RAdAMGSUPSwXXcxGuM3Y&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0562",
@@ -630,7 +671,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117244911/meyer-tapper",
       "plotId": "EM-F-019",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0560",
@@ -644,7 +686,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117244978/fanny-tapper",
       "plotId": "EM-F-020",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0175",
@@ -658,7 +701,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117245380/charles-glass",
       "plotId": "EM-F-021",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0176",
@@ -672,7 +716,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117245537/rose-glass",
       "plotId": "EM-F-022",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0592",
@@ -686,7 +731,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117245692/celia-weinberger",
       "plotId": "EM-F-023",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1E7kk-fM78kPq-zL0n_eArr97u_u2eYcr&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1E7kk-fM78kPq-zL0n_eArr97u_u2eYcr&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0218",
@@ -700,7 +746,8 @@
       "findagraveUrl": "",
       "plotId": "EM-F-024",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0211",
@@ -714,7 +761,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117245849/benjamin-hahn",
       "plotId": "EM-F-025",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JsGbrNlBRc6Oiqjcby_AWIL5MoTwAXSb&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JsGbrNlBRc6Oiqjcby_AWIL5MoTwAXSb&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0137",
@@ -728,7 +776,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117245998/anna-fishman",
       "plotId": "EM-F-026",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NJfhYbauyFwg3PBXEPJ6S5EyVcB-4_as&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NJfhYbauyFwg3PBXEPJ6S5EyVcB-4_as&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0680",
@@ -742,7 +791,8 @@
       "findagraveUrl": "",
       "plotId": "EM-F-027",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=18-enKC53Og23ZO53BTlkq-h-10nhTMXp&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=18-enKC53Og23ZO53BTlkq-h-10nhTMXp&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0494",
@@ -756,7 +806,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117246215/ann-sherman",
       "plotId": "EM-F-028",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0495",
@@ -770,7 +821,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117246113/jack-sherman",
       "plotId": "EM-F-029",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0267",
@@ -784,7 +836,8 @@
       "findagraveUrl": "",
       "plotId": "EM-G-003",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0681",
@@ -798,7 +851,8 @@
       "findagraveUrl": "",
       "plotId": "EM-G-003",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0464",
@@ -812,7 +866,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/20378820/margaret-schneier",
       "plotId": "EM-G-004",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0465",
@@ -826,7 +881,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/20429311/nathan-schneier",
       "plotId": "EM-G-005",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0543",
@@ -840,7 +896,8 @@
       "findagraveUrl": "",
       "plotId": "EM-G-006",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1QMV1pqhX2PEJDqIxTZCq9jg0IPQ3dkkU&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1QMV1pqhX2PEJDqIxTZCq9jg0IPQ3dkkU&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0539",
@@ -854,7 +911,8 @@
       "findagraveUrl": "",
       "plotId": "EM-G-007",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MI2KL12rFbm-whM6VQAWpXqfb_1WRfaf&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MI2KL12rFbm-whM6VQAWpXqfb_1WRfaf&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0341",
@@ -868,7 +926,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117198281/max-merklin",
       "plotId": "EM-G-008",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1FhV7yganSPMr1_vpCslhneFGpBOhVq8u&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1FhV7yganSPMr1_vpCslhneFGpBOhVq8u&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0338",
@@ -882,7 +941,8 @@
       "findagraveUrl": "",
       "plotId": "EM-G-009",
       "hasPhoto": false,
-      "thumbnailUrl": null
+      "thumbnailUrl": null,
+      "hasWriteup": true
     },
     {
       "id": "P0087",
@@ -896,7 +956,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117198229/harry-i-davidson",
       "plotId": "EM-G-010",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0088",
@@ -910,7 +971,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117198179/helen-davidson",
       "plotId": "EM-G-011",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0544",
@@ -924,7 +986,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117198116/ruben-stein",
       "plotId": "EM-G-012",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ASbDVigc5Dvqc6G-jU8C6IdIcJFM7YqW&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ASbDVigc5Dvqc6G-jU8C6IdIcJFM7YqW&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0598",
@@ -938,7 +1001,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197894/max-weinberger",
       "plotId": "EM-G-013",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0595",
@@ -952,7 +1016,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197983/frieda-weinberger",
       "plotId": "EM-G-014",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0593",
@@ -966,7 +1031,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197740/david-weinberger",
       "plotId": "EM-G-015",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0590",
@@ -980,7 +1046,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197798/anna-weinberger",
       "plotId": "EM-G-016",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0570",
@@ -994,7 +1061,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197610/ida-taub",
       "plotId": "EM-G-017",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0568",
@@ -1008,7 +1076,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197562/david-taub",
       "plotId": "EM-G-018",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0164",
@@ -1022,7 +1091,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197511/mary-gertz",
       "plotId": "EM-G-020",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=17LZXfJSOQka9cJLdp63WVZ2nPF8M02io&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=17LZXfJSOQka9cJLdp63WVZ2nPF8M02io&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0158",
@@ -1036,7 +1106,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197465/abe-gertz",
       "plotId": "EM-G-021",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=17LZXfJSOQka9cJLdp63WVZ2nPF8M02io&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=17LZXfJSOQka9cJLdp63WVZ2nPF8M02io&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0163",
@@ -1050,7 +1121,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197397/lena-gertz",
       "plotId": "EM-G-022",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0159",
@@ -1064,7 +1136,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197334/carl-gertz",
       "plotId": "EM-G-023",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0065",
@@ -1078,7 +1151,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/20460615/jacob-cohen",
       "plotId": "EM-G-024",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0073",
@@ -1092,7 +1166,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/20474043/sonia-r-cohen",
       "plotId": "EM-G-025",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1sR4gF02f8JsNmwoI4MApQ0Knzy5il3RW&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1sR4gF02f8JsNmwoI4MApQ0Knzy5il3RW&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0082",
@@ -1106,7 +1181,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197216/philip-culiner",
       "plotId": "EM-G-026",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1k77mB8JnkOMYA19vKXzltAchBXTeWP0T&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1k77mB8JnkOMYA19vKXzltAchBXTeWP0T&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0166",
@@ -1120,7 +1196,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197145/sam-gertz",
       "plotId": "EM-G-027",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15Q5cdiyAPm_UIt_4j5AQnRSBrieCkgQw&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=15Q5cdiyAPm_UIt_4j5AQnRSBrieCkgQw&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0167",
@@ -1134,7 +1211,8 @@
       "findagraveUrl": "",
       "plotId": "EM-G-028",
       "hasPhoto": false,
-      "thumbnailUrl": null
+      "thumbnailUrl": null,
+      "hasWriteup": true
     },
     {
       "id": "P0165",
@@ -1148,7 +1226,8 @@
       "findagraveUrl": "https://www.findagrave.com/memorial/117197075/rifka-gertz",
       "plotId": "EM-G-029",
       "hasPhoto": true,
-      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Lc3PCTifdFJEbevOYPmbdQO0z70PFntw&sz=w800"
+      "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Lc3PCTifdFJEbevOYPmbdQO0z70PFntw&sz=w800",
+      "hasWriteup": true
     },
     {
       "id": "P0121",
@@ -1162,7 +1241,8 @@
       "findagraveUrl": "",
       "plotId": "EM-G-030",
       "hasPhoto": false,
-      "thumbnailUrl": null
+      "thumbnailUrl": null,
+      "hasWriteup": true
     },
     {
       "id": "P0122",
@@ -1176,7 +1256,8 @@
       "findagraveUrl": "",
       "plotId": "EM-G-031",
       "hasPhoto": false,
-      "thumbnailUrl": null
+      "thumbnailUrl": null,
+      "hasWriteup": true
     }
   ],
   "plots": [

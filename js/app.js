@@ -29,7 +29,7 @@ function parseRoute() {
 
   if (parts.length === 0 || parts[0] === "home") return { name: "home" };
   if (parts[0] === "blocks") return { name: "blocks" };
-  if (parts[0] === "block" && parts[1]) return { name: "block", id: parts[1] };
+  if (parts[0] === "block" && parts[1]) return { name: "block", id: parts[1], focus: new URLSearchParams(raw.split("?")[1]).get("focus") };
   if (parts[0] === "p" && parts[1]) return { name: "person", id: decodeURIComponent(parts[1]) };
   if (parts[0] === "plot" && parts[1]) return { name: "plot", id: decodeURIComponent(parts[1]) };
   if (parts[0] === "background") return { name: "background" };
@@ -94,9 +94,9 @@ function dateLine(person) {
 function portrait(person) {
   const words = person.nameEn.trim().split(/\s+/);
   const initials = words[0][0] + (words.length > 1 ? words.at(-1)[0] : "");
-  const url = person.photos?.[0]?.thumbnailUrl || person.thumbnailUrl;
+  const url = person.localPhoto;
   return `<div class="portrait"><span aria-hidden="true">${escapeHtml(initials)}</span>
-    ${url ? `<img hidden data-thumbnail="${escapeHtml(url)}" alt="Headstone at ${escapeHtml(person.plotId)}">` : ""}</div>`;
+    ${url ? `<img hidden data-local-photo="${escapeHtml(url)}" alt="Headstone record for ${escapeHtml(person.plotId)}">` : ""}</div>`;
 }
 
 function pilotNote() {
@@ -236,7 +236,7 @@ function viewHome() {
         <p class="address">${escapeHtml(address)}</p>
       </div>
       <a class="atlas" href="#/block/${active.id}">
-        <span class="atlas-art" aria-hidden="true">${miniRows(active.rows, index.plots.filter(p => p.block === active.id))}</span>
+        ${thumbnail(active)}
         <span><strong>Explore the block map</strong><small>${active.label} · ${active.rowsLabel} · ${active.plotCount} plots</small></span>
         <span aria-hidden="true">→</span>
       </a>
@@ -244,12 +244,17 @@ function viewHome() {
     </main>`;
 }
 
+function thumbnail(block) {
+  const plots = index.plots.filter(plot => plot.block === block.id);
+  return `<div class="atlas-art" aria-hidden="true">${miniRows(block.rows, plots)}</div>`;
+}
+
 function viewBlocks() {
   const cards = index.blocks.map(block => {
     const active = block.status === "active";
     const tag = active ? "a" : "div";
     return `<${tag} class="block-card"${active ? ` href="#/block/${block.id}"` : ""}>
-      <h2>${escapeHtml(block.label)}</h2><span>${active ? `${block.rowsLabel} · ${block.plotCount} plots →` : "Coming soon"}</span></${tag}>`;
+      ${active ? thumbnail(block) : ""}<h2>${escapeHtml(block.label)}</h2><span>${active ? `${block.rowsLabel} · ${block.plotCount} plots →` : "Coming soon"}</span></${tag}>`;
   }).join("");
   return `${siteHeader("blocks")}<main class="page"><h1>Blocks</h1>
     <div class="block-grid">${cards}</div>${pilotNote()}</main>`;
@@ -275,23 +280,114 @@ function miniRows(rows, plots, selected) {
       `<i class="stone ${plot.status}${plot.id === selected ? " selected" : ""}"></i>`).join("")}</div>`).join("");
 }
 
-function viewBlock(block) {
-  const rows = block.rows.map(row => {
-    const cells = rowPlots(block.plots, row).map(plot => {
-      const href = plot.status === "occupied" ? `#/p/${plot.personIds[0]}` : `#/plot/${plot.id}`;
-      return `<a class="stone ${plot.status}" href="${href}" aria-label="${plot.id}, ${statusLabel(plot.status)}">${plot.id}</a>`;
+function mapStage(block) {
+  const cols = Math.max(...block.plots.map(plot => plot.number));
+  const ticks = Array.from({ length: cols }, (_, i) => i + 1)
+    .filter(n => n === 1 || n % 5 === 0 || n === cols)
+    .map(n => `<span style="grid-column:plot ${n}">${n}</span>`).join("");
+  const rows = block.rows.map((row, i) => {
+    const plots = rowPlots(block.plots, row);
+    const cells = plots.map((plot, j) => {
+      const href = plot.status === "occupied"
+        ? `#/p/${primaryRecord(block, plot).id}` : `#/plot/${plot.id}`;
+      return `<a class="stone ${plot.status}" href="${href}" data-plot="${plot.id}" data-number="${plot.number}"
+        style="grid-column:plot ${plot.number}" tabindex="${i === 0 && j === 0 ? 0 : -1}"
+        aria-label="${plot.id}, ${statusLabel(plot.status)}">${plot.number}</a>`;
     }).join("");
-    return `<section><h2>Row ${row}</h2><div class="strip">${cells}</div></section>`;
+    return `<div class="map-row" role="group" aria-label="Row ${row}, ${plots.length} plots" style="--row:${i + 1}">
+      <div class="map-row-label" aria-hidden="true">${row}<small>${plots.length} plots</small></div>
+      <span class="map-baseline" aria-hidden="true" style="grid-column:plot 1 / span ${plots.at(-1).number}"></span>
+      ${cells}</div>`;
   }).join("");
+  return `${legend()}<p class="map-hint">Tap a plot to open it.</p>
+    <p class="map-hint">Scroll sideways to see the full row.</p>
+    <div class="map-panel"><p class="map-caption">${block.label} · ${block.subtitle}</p>
+      <div class="map-scroll" role="region" tabindex="0" aria-label="Map of ${block.label}, ${block.subtitle.replace(/^Rows/, "rows")}">
+        <div class="map-stage" style="--cols:${cols};--rows:${block.rows.length}">
+          <div class="map-ruler" aria-hidden="true">${ticks}</div>${rows}
+        </div>
+      </div>
+    </div>
+    <p class="map-hint">Rotated from the paper map: row ${block.rows[0]} on top, plot 1 at the left.</p>`;
+}
+
+function viewBlock(block) {
   return `${siteHeader("block")}<main class="page map-page">
-    <p class="eyebrow"><a href="#/blocks">Blocks</a></p><h1>${block.label}</h1>
-    ${legend()}<p class="map-hint">Scroll sideways to see the full row.</p>
-    <div class="map-stage" role="region" tabindex="0" aria-label="Map of ${block.label}">${rows}</div>${pilotNote()}</main>`;
+    <nav class="breadcrumb" aria-label="Block location"><a href="#/blocks">Blocks</a> /
+      <span aria-current="page">${block.label}</span></nav><h1>${block.label}</h1>
+    ${mapStage(block)}${pilotNote()}</main>`;
+}
+
+let mapResizeObserver;
+
+function bindMap(focusId) {
+  const scroller = appEl.querySelector(".map-scroll");
+  if (!scroller) return;
+  const panel = scroller.parentElement;
+  const updateFade = () => panel.classList.toggle("has-more",
+    scroller.scrollLeft + scroller.clientWidth < scroller.scrollWidth - 1);
+  scroller.addEventListener("scroll", updateFade, { passive: true });
+  updateFade();
+  mapResizeObserver = new ResizeObserver(updateFade);
+  mapResizeObserver.observe(scroller);
+  const groups = [...scroller.querySelectorAll(".map-row")];
+  const stones = groups.map(group => [...group.querySelectorAll("a")]);
+  let current = stones[0][0];
+  function select(link) {
+    current.tabIndex = -1;
+    current = link;
+    current.tabIndex = 0;
+  }
+  function center(link) {
+    link.scrollIntoView({ block: "nearest", inline: "center", behavior: "instant" });
+  }
+  function focus(link) {
+    link.focus({ preventScroll: true });
+    center(link);
+  }
+  scroller.addEventListener("focusin", event => {
+    if (event.target.matches("a")) {
+      select(event.target);
+      if (event.target.matches(":focus-visible")) center(event.target);
+    }
+  });
+  scroller.addEventListener("keydown", event => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const row = groups.indexOf(event.target.closest(".map-row"));
+    if (row < 0) return;
+    const links = stones[row];
+    const col = links.indexOf(event.target);
+    let next;
+    switch (event.key) {
+      case "ArrowLeft": next = links[Math.max(0, col - 1)]; break;
+      case "ArrowRight": next = links[Math.min(links.length - 1, col + 1)]; break;
+      case "Home": next = links[0]; break;
+      case "End": next = links.at(-1); break;
+      case "ArrowUp":
+      case "ArrowDown": {
+        const adjacent = stones[row + (event.key === "ArrowUp" ? -1 : 1)];
+        next = adjacent?.find(link => link.dataset.number === current.dataset.number)
+          ?? adjacent?.at(-1) ?? current;
+        break;
+      }
+      default: return;
+    }
+    event.preventDefault();
+    focus(next);
+  });
+  scroller.addEventListener("click", event => {
+    const link = event.target.closest("a");
+    if (link && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+      history.replaceState(null, "", location.hash.split("?")[0] + "?focus=" + link.dataset.plot);
+    }
+  });
+  const target = stones.flat().find(link => link.dataset.plot === focusId);
+  if (target) focus(target);
 }
 
 function breadcrumb(plot) {
   return `<nav class="breadcrumb" aria-label="Plot location"><a href="#/blocks">Blocks</a> /
-    <a href="#/block/${plot.block}">Block ${plot.block}</a> / <a href="#/plot/${plot.id}">${plot.id}</a></nav>`;
+    <a href="#/block/${plot.block}?focus=${plot.id}">Block ${plot.block}</a> / <a href="#/plot/${plot.id}">${plot.id}</a></nav>`;
 }
 
 function primaryRecord(block, plot, requestedId) {
@@ -302,6 +398,7 @@ function primaryRecord(block, plot, requestedId) {
 
 function viewPerson(person, plot, block, requestedId) {
   const dates = dateLine(person);
+  const dateSource = !person.birth && !person.death && dates ? " (Find a Grave)" : "";
   const heDate = person.deathHe
     ? `<p class="he-date" lang="he" dir="rtl">${escapeHtml(person.deathHe)}</p>`
     : "";
@@ -318,10 +415,10 @@ function viewPerson(person, plot, block, requestedId) {
         <div class="person-body">
           <h1>${escapeHtml(person.nameEn)}</h1>
           ${heName}
-          ${dates ? `<p class="dates">${escapeHtml(dates)}</p>` : ""}
+          ${dates ? `<p class="dates">${escapeHtml(dates)}${dateSource}</p>` : ""}
           ${heDate}
+          <p class="writeup" dir="auto">${escapeHtml(person.writeup)}</p>
           ${person.findagraveUrl ? `<p><a class="fag-link" href="${escapeHtml(person.findagraveUrl)}" rel="noopener noreferrer">Find a Grave</a></p>` : ""}
-          ${plot.id === "EM-G-003" ? '<p class="quiet">The records for this plot are still being checked.</p>' : ""}
           <figure class="mini"><figcaption>Block ${plot.block} · Plot ${plot.id}</figcaption>
             <div aria-hidden="true">${miniRows(block.rows, block.plots, plot.id)}</div></figure>
           <div class="share">
@@ -410,12 +507,13 @@ function viewError(message) {
   `;
 }
 
-function bindPage() {
-  const img = appEl.querySelector("[data-thumbnail]");
+function bindPage(route) {
+  if (route.name === "block") bindMap(route.focus);
+  const img = appEl.querySelector("[data-local-photo]");
   if (img) {
     img.onload = () => { img.hidden = false; };
     img.onerror = () => img.remove();
-    img.src = img.dataset.thumbnail;
+    img.src = img.dataset.localPhoto;
   }
   const copyBtn = document.querySelector("[data-copy]");
   if (copyBtn) {
@@ -466,9 +564,10 @@ async function render() {
     else html = viewHome();
 
     if (current !== revision) return;
+    mapResizeObserver?.disconnect();
     appEl.innerHTML = html;
-    bindPage();
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, behavior: "instant" });
+    bindPage(route);
   } catch (err) {
     if (current !== revision) return;
     appEl.innerHTML = viewError(err.message || "The preview could not be loaded.");
