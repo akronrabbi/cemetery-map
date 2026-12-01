@@ -1,0 +1,793 @@
+{
+  "id": "A",
+  "label": "Block A",
+  "sample": true,
+  "rows": 5,
+  "cols": 10,
+  "plots": [
+    {
+      "id": "A-01-01",
+      "block": "A",
+      "row": 1,
+      "number": 1,
+      "status": "occupied",
+      "personId": "sample-1"
+    },
+    {
+      "id": "A-01-02",
+      "block": "A",
+      "row": 1,
+      "number": 2,
+      "status": "occupied",
+      "personId": "sample-2"
+    },
+    {
+      "id": "A-01-03",
+      "block": "A",
+      "row": 1,
+      "number": 3,
+      "status": "occupied",
+      "personId": "sample-3"
+    },
+    {
+      "id": "A-01-04",
+      "block": "A",
+      "row": 1,
+      "number": 4,
+      "status": "occupied",
+      "personId": "sample-4"
+    },
+    {
+      "id": "A-01-05",
+      "block": "A",
+      "row": 1,
+      "number": 5,
+      "status": "occupied",
+      "personId": "sample-5"
+    },
+    {
+      "id": "A-01-06",
+      "block": "A",
+      "row": 1,
+      "number": 6,
+      "status": "occupied",
+      "personId": "sample-6"
+    },
+    {
+      "id": "A-01-07",
+      "block": "A",
+      "row": 1,
+      "number": 7,
+      "status": "occupied",
+      "personId": "sample-7"
+    },
+    {
+      "id": "A-01-08",
+      "block": "A",
+      "row": 1,
+      "number": 8,
+      "status": "open",
+      "personId": null
+    },
+    {
+      "id": "A-01-09",
+      "block": "A",
+      "row": 1,
+      "number": 9,
+      "status": "open",
+      "personId": null
+    },
+    {
+      "id": "A-01-10",
+      "block": "A",
+      "row": 1,
+      "number": 10,
+      "status": "unknown",
+      "personId": null
+    },
+    {
+      "id": "A-02-01",
+      "block": "A",
+      "row": 2,
+      "number": 1,
+      "status": "occupied",
+      "personId": "sample-8"
+    },
+    {
+      "id": "A-02-02",
+      "block": "A",
+      "row": 2,
+      "number": 2,
+      "status": "occupied",
+      "personId": "sample-9"
+    },
+    {
+      "id": "A-02-03",
+      "block": "A",
+      "row": 2,
+      "number": 3,
+      "status": "reserved",
+      "personId": null
+    },
+    {
+      "id": "A-02-04",
+      "block": "A",
+      "row": 2,
+      "number": 4,
+      "status": "reserved",
+      "personId": null
+    },
+    {
+      "id": "A-02-05",
+      "block": "A",
+      "row": 2,
+      "number": 5,
+      "status": "occupied",
+      "personId": "sample-10"
+    },
+    {
+      "id": "A-02-06",
+      "block": "A",
+      "row": 2,
+      "number": 6,
+      "status": "occupied",
+      "personId": "sample-11"
+    },
+    {
+      "id": "A-02-07",
+      "block": "A",
+      "row": 2,
+      "number": 7,
+      "status": "occupied",
+      "personId": "sample-12"
+    },
+    {
+      "id": "A-02-08",
+      "block": "A",
+      "row": 2,
+      "number": 8,
+      "status": "occupied",
+      "personId": "sample-13"
+    },
+    {
+      "id": "A-02-09",
+      "block": "A",
+      "row": 2,
+      "number": 9,
+      "status": "occupied",
+      "personId": "sample-14"
+    },
+    {
+      "id": "A-02-10",
+      "block": "A",
+      "row": 2,
+      "number": 10,
+      "status": "open",
+      "personId": null
+    },
+    {
+      "id": "A-03-01",
+      "block": "A",
+      "row": 3,
+      "number": 1,
+      "status": "occupied",
+      "personId": "sample-15"
+    },
+    {
+      "id": "A-03-02",
+      "block": "A",
+      "row": 3,
+      "number": 2,
+      "status": "occupied",
+      "personId": "sample-16"
+    },
+    {
+      "id": "A-03-03",
+      "block": "A",
+      "row": 3,
+      "number": 3,
+      "status": "occupied",
+      "personId": "sample-17"
+    },
+    {
+      "id": "A-03-04",
+      "block": "A",
+      "row": 3,
+      "number": 4,
+      "status": "open",
+      "personId": null
+    },
+    {
+      "id": "A-03-05",
+      "block": "A",
+      "row": 3,
+      "number": 5,
+      "status": "open",
+      "personId": null
+    },
+    {
+      "id": "A-03-06",
+      "block": "A",
+      "row": 3,
+      "number": 6,
+      "status": "occupied",
+      "personId": "sample-18"
+    },
+    {
+      "id": "A-03-07",
+      "block": "A",
+      "row": 3,
+      "number": 7,
+      "status": "occupied",
+      "personId": "sample-19"
+    },
+    {
+      "id": "A-03-08",
+      "block": "A",
+      "row": 3,
+      "number": 8,
+      "status": "occupied",
+      "personId": "sample-20"
+    },
+    {
+      "id": "A-03-09",
+      "block": "A",
+      "row": 3,
+      "number": 9,
+      "status": "occupied",
+      "personId": "sample-21"
+    },
+    {
+      "id": "A-03-10",
+      "block": "A",
+      "row": 3,
+      "number": 10,
+      "status": "unknown",
+      "personId": null
+    },
+    {
+      "id": "A-04-01",
+      "block": "A",
+      "row": 4,
+      "number": 1,
+      "status": "open",
+      "personId": null
+    },
+    {
+      "id": "A-04-02",
+      "block": "A",
+      "row": 4,
+      "number": 2,
+      "status": "open",
+      "personId": null
+    },
+    {
+      "id": "A-04-03",
+      "block": "A",
+      "row": 4,
+      "number": 3,
+      "status": "occupied",
+      "personId": "sample-22"
+    },
+    {
+      "id": "A-04-04",
+      "block": "A",
+      "row": 4,
+      "number": 4,
+      "status": "occupied",
+      "personId": "sample-23"
+    },
+    {
+      "id": "A-04-05",
+      "block": "A",
+      "row": 4,
+      "number": 5,
+      "status": "occupied",
+      "personId": "sample-24"
+    },
+    {
+      "id": "A-04-06",
+      "block": "A",
+      "row": 4,
+      "number": 6,
+      "status": "occupied",
+      "personId": "sample-25"
+    },
+    {
+      "id": "A-04-07",
+      "block": "A",
+      "row": 4,
+      "number": 7,
+      "status": "occupied",
+      "personId": "sample-26"
+    },
+    {
+      "id": "A-04-08",
+      "block": "A",
+      "row": 4,
+      "number": 8,
+      "status": "occupied",
+      "personId": "sample-27"
+    },
+    {
+      "id": "A-04-09",
+      "block": "A",
+      "row": 4,
+      "number": 9,
+      "status": "reserved",
+      "personId": null
+    },
+    {
+      "id": "A-04-10",
+      "block": "A",
+      "row": 4,
+      "number": 10,
+      "status": "occupied",
+      "personId": "sample-28"
+    },
+    {
+      "id": "A-05-01",
+      "block": "A",
+      "row": 5,
+      "number": 1,
+      "status": "reserved",
+      "personId": null
+    },
+    {
+      "id": "A-05-02",
+      "block": "A",
+      "row": 5,
+      "number": 2,
+      "status": "occupied",
+      "personId": "sample-29"
+    },
+    {
+      "id": "A-05-03",
+      "block": "A",
+      "row": 5,
+      "number": 3,
+      "status": "occupied",
+      "personId": "sample-30"
+    },
+    {
+      "id": "A-05-04",
+      "block": "A",
+      "row": 5,
+      "number": 4,
+      "status": "occupied",
+      "personId": "sample-31"
+    },
+    {
+      "id": "A-05-05",
+      "block": "A",
+      "row": 5,
+      "number": 5,
+      "status": "unknown",
+      "personId": null
+    },
+    {
+      "id": "A-05-06",
+      "block": "A",
+      "row": 5,
+      "number": 6,
+      "status": "occupied",
+      "personId": "sample-32"
+    },
+    {
+      "id": "A-05-07",
+      "block": "A",
+      "row": 5,
+      "number": 7,
+      "status": "occupied",
+      "personId": "sample-33"
+    },
+    {
+      "id": "A-05-08",
+      "block": "A",
+      "row": 5,
+      "number": 8,
+      "status": "occupied",
+      "personId": "sample-34"
+    },
+    {
+      "id": "A-05-09",
+      "block": "A",
+      "row": 5,
+      "number": 9,
+      "status": "open",
+      "personId": null
+    },
+    {
+      "id": "A-05-10",
+      "block": "A",
+      "row": 5,
+      "number": 10,
+      "status": "open",
+      "personId": null
+    }
+  ],
+  "people": [
+    {
+      "id": "sample-1",
+      "nameEn": "Sample Name 1",
+      "nameHe": "שם לדוגמה א",
+      "aliases": [],
+      "birth": "1912",
+      "death": "1988",
+      "deathHe": "י״ד בניסן תשמ״ח",
+      "plotId": "A-01-01",
+      "photo": null
+    },
+    {
+      "id": "sample-2",
+      "nameEn": "Sample Name 2",
+      "nameHe": "שם לדוגמה ב",
+      "aliases": [],
+      "birth": "1921",
+      "death": "2001",
+      "deathHe": "ג׳ בתשרי תשס״ב",
+      "plotId": "A-01-02",
+      "photo": null
+    },
+    {
+      "id": "sample-3",
+      "nameEn": "Sample Moshe 3",
+      "nameHe": "משה לדוגמה",
+      "aliases": [
+        "Sample Moses 3",
+        "Sample Moishe 3"
+      ],
+      "birth": "1908",
+      "death": "1979",
+      "deathHe": "כ׳ באב תשל״ט",
+      "plotId": "A-01-03",
+      "photo": null
+    },
+    {
+      "id": "sample-4",
+      "nameEn": "Sample Chaim Goldberg 4",
+      "nameHe": "חיים לדוגמה",
+      "aliases": [
+        "Sample Khaim Goldberg 4",
+        "Sample Haim Goldberg 4",
+        "Sample Chaim Goldburg 4",
+        "Sample Khaim Goldburg 4"
+      ],
+      "birth": "1933",
+      "death": "2014",
+      "deathHe": "ז׳ במרחשון תשע״ה",
+      "plotId": "A-01-04",
+      "photo": null
+    },
+    {
+      "id": "sample-5",
+      "nameEn": "Sample Name 5",
+      "nameHe": "שם לדוגמה ה",
+      "aliases": [],
+      "birth": "1928",
+      "death": "1996",
+      "deathHe": "",
+      "plotId": "A-01-05",
+      "photo": null
+    },
+    {
+      "id": "sample-6",
+      "nameEn": "Sample Name 6",
+      "nameHe": "שם לדוגמה ו",
+      "aliases": [],
+      "birth": "1919",
+      "death": "1990",
+      "deathHe": "י״א בסיוון תש״ן",
+      "plotId": "A-01-06",
+      "photo": null
+    },
+    {
+      "id": "sample-7",
+      "nameEn": "Sample Name 7",
+      "nameHe": "שם לדוגמה ז",
+      "aliases": [],
+      "birth": "1940",
+      "death": "2018",
+      "deathHe": "",
+      "plotId": "A-01-07",
+      "photo": null
+    },
+    {
+      "id": "sample-8",
+      "nameEn": "Sample Name 8",
+      "nameHe": "שם לדוגמה ח",
+      "aliases": [],
+      "birth": "1905",
+      "death": "1982",
+      "deathHe": "ב׳ בשבט תשמ״ב",
+      "plotId": "A-02-01",
+      "photo": null
+    },
+    {
+      "id": "sample-9",
+      "nameEn": "Sample Name 9",
+      "nameHe": "שם לדוגמה ט",
+      "aliases": [],
+      "birth": "1924",
+      "death": "2007",
+      "deathHe": "",
+      "plotId": "A-02-02",
+      "photo": null
+    },
+    {
+      "id": "sample-10",
+      "nameEn": "Sample Name 10",
+      "nameHe": "שם לדוגמה י",
+      "aliases": [],
+      "birth": "1936",
+      "death": "2011",
+      "deathHe": "י״ח באלול תשע״א",
+      "plotId": "A-02-05",
+      "photo": null
+    },
+    {
+      "id": "sample-11",
+      "nameEn": "Sample Name 11",
+      "nameHe": "שם לדוגמה יא",
+      "aliases": [],
+      "birth": "1915",
+      "death": "1994",
+      "deathHe": "",
+      "plotId": "A-02-06",
+      "photo": null
+    },
+    {
+      "id": "sample-12",
+      "nameEn": "Sample Name 12",
+      "nameHe": "שם לדוגמה יב",
+      "aliases": [],
+      "birth": "1948",
+      "death": "2020",
+      "deathHe": "ה׳ בטבת תשפ״א",
+      "plotId": "A-02-07",
+      "photo": null
+    },
+    {
+      "id": "sample-13",
+      "nameEn": "Sample Name 13",
+      "nameHe": "שם לדוגמה יג",
+      "aliases": [],
+      "birth": "1922",
+      "death": "2003",
+      "deathHe": "",
+      "plotId": "A-02-08",
+      "photo": null
+    },
+    {
+      "id": "sample-14",
+      "nameEn": "Sample Name 14",
+      "nameHe": "שם לדוגמה יד",
+      "aliases": [],
+      "birth": "1930",
+      "death": "2009",
+      "deathHe": "",
+      "plotId": "A-02-09",
+      "photo": null
+    },
+    {
+      "id": "sample-15",
+      "nameEn": "Sample Name 15",
+      "nameHe": "שם לדוגמה טו",
+      "aliases": [],
+      "birth": "1911",
+      "death": "1986",
+      "deathHe": "כ״ה באייר תשמ״ו",
+      "plotId": "A-03-01",
+      "photo": null
+    },
+    {
+      "id": "sample-16",
+      "nameEn": "Sample Name 16",
+      "nameHe": "שם לדוגמה טז",
+      "aliases": [],
+      "birth": "1927",
+      "death": "1999",
+      "deathHe": "",
+      "plotId": "A-03-02",
+      "photo": null
+    },
+    {
+      "id": "sample-17",
+      "nameEn": "Sample Name 17",
+      "nameHe": "שם לדוגמה יז",
+      "aliases": [],
+      "birth": "1939",
+      "death": "2016",
+      "deathHe": "א׳ בדר תשע״ו",
+      "plotId": "A-03-03",
+      "photo": null
+    },
+    {
+      "id": "sample-18",
+      "nameEn": "Sample Name 18",
+      "nameHe": "שם לדוגמה יח",
+      "aliases": [],
+      "birth": "1918",
+      "death": "1992",
+      "deathHe": "",
+      "plotId": "A-03-06",
+      "photo": null
+    },
+    {
+      "id": "sample-19",
+      "nameEn": "Sample Name 19",
+      "nameHe": "שם לדוגמה יט",
+      "aliases": [],
+      "birth": "1942",
+      "death": "2019",
+      "deathHe": "",
+      "plotId": "A-03-07",
+      "photo": null
+    },
+    {
+      "id": "sample-20",
+      "nameEn": "Sample Name 20",
+      "nameHe": "שם לדוגמה כ",
+      "aliases": [],
+      "birth": "1909",
+      "death": "1984",
+      "deathHe": "ט״ז בכסלו תשמ״ה",
+      "plotId": "A-03-08",
+      "photo": null
+    },
+    {
+      "id": "sample-21",
+      "nameEn": "Sample Name 21",
+      "nameHe": "שם לדוגמה כא",
+      "aliases": [],
+      "birth": "1925",
+      "death": "2005",
+      "deathHe": "",
+      "plotId": "A-03-09",
+      "photo": null
+    },
+    {
+      "id": "sample-22",
+      "nameEn": "Sample Name 22",
+      "nameHe": "שם לדוגמה כב",
+      "aliases": [],
+      "birth": "1934",
+      "death": "2012",
+      "deathHe": "",
+      "plotId": "A-04-03",
+      "photo": null
+    },
+    {
+      "id": "sample-23",
+      "nameEn": "Sample Name 23",
+      "nameHe": "שם לדוגמה כג",
+      "aliases": [],
+      "birth": "1916",
+      "death": "1997",
+      "deathHe": "ד׳ בתמוז תשנ״ז",
+      "plotId": "A-04-04",
+      "photo": null
+    },
+    {
+      "id": "sample-24",
+      "nameEn": "Sample Name 24",
+      "nameHe": "שם לדוגמה כד",
+      "aliases": [],
+      "birth": "1945",
+      "death": "2021",
+      "deathHe": "",
+      "plotId": "A-04-05",
+      "photo": null
+    },
+    {
+      "id": "sample-25",
+      "nameEn": "Sample Name 25",
+      "nameHe": "שם לדוגמה כה",
+      "aliases": [],
+      "birth": "1920",
+      "death": "2000",
+      "deathHe": "",
+      "plotId": "A-04-06",
+      "photo": null
+    },
+    {
+      "id": "sample-26",
+      "nameEn": "Sample Name 26",
+      "nameHe": "שם לדוגמה כו",
+      "aliases": [],
+      "birth": "1931",
+      "death": "2010",
+      "deathHe": "כ״ב בשבט תש״ע",
+      "plotId": "A-04-07",
+      "photo": null
+    },
+    {
+      "id": "sample-27",
+      "nameEn": "Sample Name 27",
+      "nameHe": "שם לדוגמה כז",
+      "aliases": [],
+      "birth": "1913",
+      "death": "1989",
+      "deathHe": "",
+      "plotId": "A-04-08",
+      "photo": null
+    },
+    {
+      "id": "sample-28",
+      "nameEn": "Sample Name 28",
+      "nameHe": "שם לדוגמה כח",
+      "aliases": [],
+      "birth": "1929",
+      "death": "2008",
+      "deathHe": "",
+      "plotId": "A-04-10",
+      "photo": null
+    },
+    {
+      "id": "sample-29",
+      "nameEn": "Sample Name 29",
+      "nameHe": "שם לדוגמה כט",
+      "aliases": [],
+      "birth": "1938",
+      "death": "2015",
+      "deathHe": "ט׳ באייר תשע״ה",
+      "plotId": "A-05-02",
+      "photo": null
+    },
+    {
+      "id": "sample-30",
+      "nameEn": "Sample Name 30",
+      "nameHe": "שם לדוגמה ל",
+      "aliases": [],
+      "birth": "1914",
+      "death": "1991",
+      "deathHe": "",
+      "plotId": "A-05-03",
+      "photo": null
+    },
+    {
+      "id": "sample-31",
+      "nameEn": "Sample Name 31",
+      "nameHe": "שם לדוגמה לא",
+      "aliases": [],
+      "birth": "1926",
+      "death": "2004",
+      "deathHe": "",
+      "plotId": "A-05-04",
+      "photo": null
+    },
+    {
+      "id": "sample-32",
+      "nameEn": "Sample Name 32",
+      "nameHe": "שם לדוגמה לב",
+      "aliases": [],
+      "birth": "1943",
+      "death": "2017",
+      "deathHe": "י״ג בחשון תשע״ח",
+      "plotId": "A-05-06",
+      "photo": null
+    },
+    {
+      "id": "sample-33",
+      "nameEn": "Sample Name 33",
+      "nameHe": "שם לדוגמה לג",
+      "aliases": [],
+      "birth": "1917",
+      "death": "1993",
+      "deathHe": "",
+      "plotId": "A-05-07",
+      "photo": null
+    },
+    {
+      "id": "sample-34",
+      "nameEn": "Sample Name 34",
+      "nameHe": "שם לדוגמה לד",
+      "aliases": [],
+      "birth": "1935",
+      "death": "2013",
+      "deathHe": "",
+      "plotId": "A-05-08",
+      "photo": null
+    }
+  ]
+}

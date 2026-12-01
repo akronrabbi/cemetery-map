@@ -1,0 +1,437 @@
+/* Anshe Sfard Cemetery - memorial preview */
+
+:root {
+  --parchment: #f6f1e7;
+  --paper: #fbf8f2;
+  --ink: #2b2823;
+  --ink-soft: #5c574e;
+  --stone: #8a8478;
+  --sage: #6d7a68;
+  --sage-soft: #e6ebe3;
+  --rule: #d9d2c5;
+  --reserved: #7a6e62;
+  --reserved-soft: #e8e0d6;
+  --unknown: #b0aaa0;
+  --unknown-soft: #ece9e3;
+  --occupied: #d8d0c2;
+  --open: #c9d4c4;
+  --banner: #ece6d8;
+  --measure: 42rem;
+  --font-he: "Frank Ruhl Libre", "Times New Roman", serif;
+  --font-la: "Source Serif 4", "Palatino Linotype", Palatino, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  font-size: 18px;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--parchment);
+  color: var(--ink);
+  font-family: var(--font-la);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+
+img, svg { max-width: 100%; }
+
+a {
+  color: var(--sage);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover { color: var(--ink); }
+
+h1, h2, h3, .site-title, .person-he {
+  font-family: var(--font-he);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 0.15rem 0 0.8rem;
+  font-weight: 700;
+}
+
+h2 { font-size: 1.35rem; margin: 0 0 0.3rem; }
+
+.sample-banner {
+  background: var(--banner);
+  color: var(--ink-soft);
+  text-align: center;
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  padding: 0.55rem 1rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem 2rem;
+  padding: 1.4rem 1.4rem 1.1rem;
+  border-bottom: 1px solid var(--rule);
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.site-title {
+  display: inline-block;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.site-title:hover { color: var(--sage); }
+
+.site-sub {
+  margin: 0.15rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.site-nav {
+  display: flex;
+  gap: 1.25rem;
+  font-size: 0.95rem;
+}
+
+.site-nav a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.page {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 2.2rem 1.4rem 3.5rem;
+}
+
+.page.home { padding-top: 2.8rem; }
+
+.eyebrow {
+  margin: 0 0 0.4rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+
+.lede {
+  font-size: 1.08rem;
+  color: var(--ink-soft);
+  margin: 0 0 1.6rem;
+}
+
+.address, .home-links, .quiet {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.quiet { font-size: 0.88rem; }
+
+.search-form { margin: 1.4rem 0 0.6rem; }
+
+.search-label {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--stone);
+  margin-bottom: 0.4rem;
+}
+
+.search-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid var(--ink);
+  background: transparent;
+  font-family: var(--font-la);
+  font-size: 1.35rem;
+  padding: 0.45rem 0 0.55rem;
+  color: var(--ink);
+  border-radius: 0;
+}
+
+.search-input:focus {
+  outline: none;
+  border-bottom-color: var(--sage);
+}
+
+.search-results {
+  margin: 0.8rem 0 1.5rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  padding: 0.6rem 0;
+}
+
+.result-kicker {
+  margin: 0.6rem 1.1rem 0.2rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--stone);
+}
+
+.result-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.result-list a {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  padding: 0.55rem 1.1rem;
+}
+
+.result-list a:hover { background: var(--sage-soft); }
+
+.result-name { font-family: var(--font-he); font-size: 1.08rem; }
+.result-name .he { margin-inline-start: 0.6rem; color: var(--ink-soft); }
+.result-meta { font-size: 0.85rem; color: var(--stone); }
+.empty { margin: 0.8rem 1.1rem; color: var(--ink-soft); }
+
+.block-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.block-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  padding: 1.3rem 1.4rem 1.2rem;
+}
+
+.block-card:hover { border-color: var(--sage); }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.2rem;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.swatch {
+  display: inline-block;
+  width: 0.85rem;
+  height: 0.85rem;
+  margin-right: 0.4rem;
+  vertical-align: -0.1rem;
+  border: 1px solid var(--rule);
+}
+
+.swatch.occupied { background: var(--occupied); }
+.swatch.open { background: var(--open); }
+.swatch.reserved { background: var(--reserved-soft); border-color: var(--reserved); }
+.swatch.unknown { background: var(--unknown-soft); }
+
+.map-stage {
+  overflow: auto;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  padding: 0.8rem;
+  -webkit-overflow-scrolling: touch;
+}
+
+.plot-map {
+  display: block;
+  min-width: 36rem;
+  height: auto;
+}
+
+.plot-map a { cursor: pointer; }
+
+.plot-map .plot {
+  stroke: #c4bdae;
+  stroke-width: 1;
+}
+
+.plot-map .plot.occupied { fill: var(--occupied); }
+.plot-map .plot.open { fill: var(--open); }
+.plot-map .plot.reserved { fill: var(--reserved-soft); }
+.plot-map .plot.unknown { fill: var(--unknown-soft); }
+
+.plot-map a:hover .plot,
+.plot-map a:focus .plot {
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+
+.plot-map text {
+  font-family: var(--font-la);
+  font-size: 9px;
+  fill: var(--ink-soft);
+  pointer-events: none;
+}
+
+.person-layout {
+  display: grid;
+  gap: 1.6rem;
+}
+
+@media (min-width: 720px) {
+  .person-layout {
+    grid-template-columns: 10rem 1fr;
+    align-items: start;
+  }
+}
+
+.monogram svg {
+  width: 10rem;
+  height: auto;
+  display: block;
+}
+
+.person-he {
+  font-size: 1.55rem;
+  margin: 0 0 0.6rem;
+  color: var(--ink);
+  width: fit-content;
+  max-width: 100%;
+}
+
+.dates {
+  font-size: 1.15rem;
+  margin: 0 0 0.2rem;
+}
+
+.he-date {
+  margin: 0 0 1rem;
+  color: var(--ink-soft);
+  font-family: var(--font-he);
+  width: fit-content;
+  max-width: 100%;
+}
+
+.plot-ref { margin: 0 0 1.4rem; }
+
+.share label {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--stone);
+  margin-bottom: 0.35rem;
+}
+
+.share-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.share-row input {
+  flex: 1 1 12rem;
+  font-family: var(--font-la);
+  font-size: 0.88rem;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--ink-soft);
+}
+
+.btn {
+  font-family: var(--font-la);
+  font-size: 0.95rem;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 0.45rem 0.9rem;
+  cursor: pointer;
+}
+
+.btn:hover { background: var(--ink); color: var(--paper); }
+
+a.btn { text-decoration: none; display: inline-block; }
+
+.btn-primary {
+  background: var(--sage);
+  border-color: var(--sage);
+  color: var(--paper);
+}
+
+.btn-primary:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.status-pill {
+  display: inline-block;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.55rem;
+  margin: 0 0 1rem;
+  border: 1px solid var(--rule);
+}
+
+.status-pill.open { background: var(--sage-soft); }
+.status-pill.reserved { background: var(--reserved-soft); }
+.status-pill.unknown { background: var(--unknown-soft); }
+
+.prose p { margin: 0 0 1.1rem; }
+.prose p:last-child { margin-bottom: 0; }
+
+.site-footer {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.4rem 1.4rem 2.2rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
+.site-footer p { margin: 0.2rem 0; }
+
+/* JS enhancement: hide the static fallback when the app is running. */
+.js-enabled .nojs-fallback { display: none; }
+.nojs-fallback { padding: 2rem 1.4rem 3rem; max-width: var(--measure); margin: 0 auto; }
+.nojs-fallback h1 { font-size: 1.8rem; }
+.nojs-fallback ul { padding-left: 1.1rem; }
+.nojs-fallback li { margin: 0.25rem 0; }
+
+.app[hidden] { display: none; }
+
+@media (max-width: 500px) {
+  html { font-size: 17px; }
+  .site-header { padding: 1.1rem 1rem 1rem; }
+  .page { padding: 1.6rem 1rem 3rem; }
+  .search-input { font-size: 1.2rem; }
+}
+
+.map-hint {
+  display: none;
+  margin: 0.55rem 0 0;
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+@media (max-width: 720px) {
+  .map-hint { display: block; }
+}
