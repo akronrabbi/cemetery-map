@@ -1,0 +1,3098 @@
+{
+  "id": "EM",
+  "label": "Block EM",
+  "subtitle": "Rows E-G",
+  "sample": false,
+  "pilot": true,
+  "rows": [
+    "E",
+    "F",
+    "G"
+  ],
+  "layout": "horizontal-strips",
+  "plotOrigin": "left",
+  "plots": [
+    {
+      "id": "EM-E-001",
+      "block": "EM",
+      "row": "E",
+      "number": 1,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-E-002",
+      "block": "EM",
+      "row": "E",
+      "number": 2,
+      "status": "occupied",
+      "personIds": [
+        "P0449"
+      ]
+    },
+    {
+      "id": "EM-E-003",
+      "block": "EM",
+      "row": "E",
+      "number": 3,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "EM-E-004",
+      "block": "EM",
+      "row": "E",
+      "number": 4,
+      "status": "occupied",
+      "personIds": [
+        "P0480"
+      ]
+    },
+    {
+      "id": "EM-E-005",
+      "block": "EM",
+      "row": "E",
+      "number": 5,
+      "status": "occupied",
+      "personIds": [
+        "P0478"
+      ]
+    },
+    {
+      "id": "EM-E-006",
+      "block": "EM",
+      "row": "E",
+      "number": 6,
+      "status": "occupied",
+      "personIds": [
+        "P0479"
+      ]
+    },
+    {
+      "id": "EM-E-007",
+      "block": "EM",
+      "row": "E",
+      "number": 7,
+      "status": "occupied",
+      "personIds": [
+        "P0198"
+      ]
+    },
+    {
+      "id": "EM-E-008",
+      "block": "EM",
+      "row": "E",
+      "number": 8,
+      "status": "occupied",
+      "personIds": [
+        "P0199"
+      ]
+    },
+    {
+      "id": "EM-E-009",
+      "block": "EM",
+      "row": "E",
+      "number": 9,
+      "status": "occupied",
+      "personIds": [
+        "P0113"
+      ]
+    },
+    {
+      "id": "EM-E-010",
+      "block": "EM",
+      "row": "E",
+      "number": 10,
+      "status": "occupied",
+      "personIds": [
+        "P0108"
+      ]
+    },
+    {
+      "id": "EM-E-011",
+      "block": "EM",
+      "row": "E",
+      "number": 11,
+      "status": "occupied",
+      "personIds": [
+        "P0596"
+      ]
+    },
+    {
+      "id": "EM-E-012",
+      "block": "EM",
+      "row": "E",
+      "number": 12,
+      "status": "occupied",
+      "personIds": [
+        "P0594"
+      ]
+    },
+    {
+      "id": "EM-E-013",
+      "block": "EM",
+      "row": "E",
+      "number": 13,
+      "status": "occupied",
+      "personIds": [
+        "P0096"
+      ]
+    },
+    {
+      "id": "EM-E-014",
+      "block": "EM",
+      "row": "E",
+      "number": 14,
+      "status": "occupied",
+      "personIds": [
+        "P0242"
+      ]
+    },
+    {
+      "id": "EM-E-015",
+      "block": "EM",
+      "row": "E",
+      "number": 15,
+      "status": "occupied",
+      "personIds": [
+        "P0243"
+      ]
+    },
+    {
+      "id": "EM-E-016",
+      "block": "EM",
+      "row": "E",
+      "number": 16,
+      "status": "occupied",
+      "personIds": [
+        "P0460"
+      ]
+    },
+    {
+      "id": "EM-E-017",
+      "block": "EM",
+      "row": "E",
+      "number": 17,
+      "status": "occupied",
+      "personIds": [
+        "P0484"
+      ]
+    },
+    {
+      "id": "EM-E-018",
+      "block": "EM",
+      "row": "E",
+      "number": 18,
+      "status": "occupied",
+      "personIds": [
+        "P0487"
+      ]
+    },
+    {
+      "id": "EM-E-019",
+      "block": "EM",
+      "row": "E",
+      "number": 19,
+      "status": "occupied",
+      "personIds": [
+        "P0485"
+      ]
+    },
+    {
+      "id": "EM-E-020",
+      "block": "EM",
+      "row": "E",
+      "number": 20,
+      "status": "occupied",
+      "personIds": [
+        "P0523"
+      ]
+    },
+    {
+      "id": "EM-E-021",
+      "block": "EM",
+      "row": "E",
+      "number": 21,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "EM-E-022",
+      "block": "EM",
+      "row": "E",
+      "number": 22,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "EM-E-023",
+      "block": "EM",
+      "row": "E",
+      "number": 23,
+      "status": "occupied",
+      "personIds": [
+        "P0552"
+      ]
+    },
+    {
+      "id": "EM-E-024",
+      "block": "EM",
+      "row": "E",
+      "number": 24,
+      "status": "occupied",
+      "personIds": [
+        "P0553"
+      ]
+    },
+    {
+      "id": "EM-E-025",
+      "block": "EM",
+      "row": "E",
+      "number": 25,
+      "status": "occupied",
+      "personIds": [
+        "P0214"
+      ]
+    },
+    {
+      "id": "EM-E-026",
+      "block": "EM",
+      "row": "E",
+      "number": 26,
+      "status": "occupied",
+      "personIds": [
+        "P0216"
+      ]
+    },
+    {
+      "id": "EM-E-027",
+      "block": "EM",
+      "row": "E",
+      "number": 27,
+      "status": "occupied",
+      "personIds": [
+        "P0409"
+      ]
+    },
+    {
+      "id": "EM-E-028",
+      "block": "EM",
+      "row": "E",
+      "number": 28,
+      "status": "occupied",
+      "personIds": [
+        "P0408"
+      ]
+    },
+    {
+      "id": "EM-E-029",
+      "block": "EM",
+      "row": "E",
+      "number": 29,
+      "status": "occupied",
+      "personIds": [
+        "P0126"
+      ]
+    },
+    {
+      "id": "EM-E-030",
+      "block": "EM",
+      "row": "E",
+      "number": 30,
+      "status": "occupied",
+      "personIds": [
+        "P0407"
+      ]
+    },
+    {
+      "id": "EM-E-031",
+      "block": "EM",
+      "row": "E",
+      "number": 31,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-E-032",
+      "block": "EM",
+      "row": "E",
+      "number": 32,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-E-033",
+      "block": "EM",
+      "row": "E",
+      "number": 33,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-F-001",
+      "block": "EM",
+      "row": "F",
+      "number": 1,
+      "status": "occupied",
+      "personIds": [
+        "P0210"
+      ]
+    },
+    {
+      "id": "EM-F-002",
+      "block": "EM",
+      "row": "F",
+      "number": 2,
+      "status": "occupied",
+      "personIds": [
+        "P0209"
+      ]
+    },
+    {
+      "id": "EM-F-003",
+      "block": "EM",
+      "row": "F",
+      "number": 3,
+      "status": "occupied",
+      "personIds": [
+        "P0208"
+      ]
+    },
+    {
+      "id": "EM-F-004",
+      "block": "EM",
+      "row": "F",
+      "number": 4,
+      "status": "occupied",
+      "personIds": [
+        "P0207"
+      ]
+    },
+    {
+      "id": "EM-F-005",
+      "block": "EM",
+      "row": "F",
+      "number": 5,
+      "status": "occupied",
+      "personIds": [
+        "P0042"
+      ]
+    },
+    {
+      "id": "EM-F-006",
+      "block": "EM",
+      "row": "F",
+      "number": 6,
+      "status": "occupied",
+      "personIds": [
+        "P0041"
+      ]
+    },
+    {
+      "id": "EM-F-007",
+      "block": "EM",
+      "row": "F",
+      "number": 7,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-F-008",
+      "block": "EM",
+      "row": "F",
+      "number": 8,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-F-009",
+      "block": "EM",
+      "row": "F",
+      "number": 9,
+      "status": "occupied",
+      "personIds": [
+        "P0310"
+      ]
+    },
+    {
+      "id": "EM-F-010",
+      "block": "EM",
+      "row": "F",
+      "number": 10,
+      "status": "occupied",
+      "personIds": [
+        "P0311"
+      ]
+    },
+    {
+      "id": "EM-F-011",
+      "block": "EM",
+      "row": "F",
+      "number": 11,
+      "status": "occupied",
+      "personIds": [
+        "P0184"
+      ]
+    },
+    {
+      "id": "EM-F-012",
+      "block": "EM",
+      "row": "F",
+      "number": 12,
+      "status": "occupied",
+      "personIds": [
+        "P0186"
+      ]
+    },
+    {
+      "id": "EM-F-013",
+      "block": "EM",
+      "row": "F",
+      "number": 13,
+      "status": "occupied",
+      "personIds": [
+        "P0029"
+      ]
+    },
+    {
+      "id": "EM-F-014",
+      "block": "EM",
+      "row": "F",
+      "number": 14,
+      "status": "occupied",
+      "personIds": [
+        "P0533"
+      ]
+    },
+    {
+      "id": "EM-F-015",
+      "block": "EM",
+      "row": "F",
+      "number": 15,
+      "status": "occupied",
+      "personIds": [
+        "P0530"
+      ]
+    },
+    {
+      "id": "EM-F-016",
+      "block": "EM",
+      "row": "F",
+      "number": 16,
+      "status": "occupied",
+      "personIds": [
+        "P0241"
+      ]
+    },
+    {
+      "id": "EM-F-017",
+      "block": "EM",
+      "row": "F",
+      "number": 17,
+      "status": "occupied",
+      "personIds": [
+        "P0564"
+      ]
+    },
+    {
+      "id": "EM-F-018",
+      "block": "EM",
+      "row": "F",
+      "number": 18,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-F-019",
+      "block": "EM",
+      "row": "F",
+      "number": 19,
+      "status": "occupied",
+      "personIds": [
+        "P0562"
+      ]
+    },
+    {
+      "id": "EM-F-020",
+      "block": "EM",
+      "row": "F",
+      "number": 20,
+      "status": "occupied",
+      "personIds": [
+        "P0560"
+      ]
+    },
+    {
+      "id": "EM-F-021",
+      "block": "EM",
+      "row": "F",
+      "number": 21,
+      "status": "occupied",
+      "personIds": [
+        "P0175"
+      ]
+    },
+    {
+      "id": "EM-F-022",
+      "block": "EM",
+      "row": "F",
+      "number": 22,
+      "status": "occupied",
+      "personIds": [
+        "P0176"
+      ]
+    },
+    {
+      "id": "EM-F-023",
+      "block": "EM",
+      "row": "F",
+      "number": 23,
+      "status": "occupied",
+      "personIds": [
+        "P0592"
+      ]
+    },
+    {
+      "id": "EM-F-024",
+      "block": "EM",
+      "row": "F",
+      "number": 24,
+      "status": "occupied",
+      "personIds": [
+        "P0218"
+      ]
+    },
+    {
+      "id": "EM-F-025",
+      "block": "EM",
+      "row": "F",
+      "number": 25,
+      "status": "occupied",
+      "personIds": [
+        "P0211"
+      ]
+    },
+    {
+      "id": "EM-F-026",
+      "block": "EM",
+      "row": "F",
+      "number": 26,
+      "status": "occupied",
+      "personIds": [
+        "P0137"
+      ]
+    },
+    {
+      "id": "EM-F-027",
+      "block": "EM",
+      "row": "F",
+      "number": 27,
+      "status": "occupied",
+      "personIds": [
+        "P0680"
+      ]
+    },
+    {
+      "id": "EM-F-028",
+      "block": "EM",
+      "row": "F",
+      "number": 28,
+      "status": "occupied",
+      "personIds": [
+        "P0494"
+      ]
+    },
+    {
+      "id": "EM-F-029",
+      "block": "EM",
+      "row": "F",
+      "number": 29,
+      "status": "occupied",
+      "personIds": [
+        "P0495"
+      ]
+    },
+    {
+      "id": "EM-F-030",
+      "block": "EM",
+      "row": "F",
+      "number": 30,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-F-031",
+      "block": "EM",
+      "row": "F",
+      "number": 31,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-G-001",
+      "block": "EM",
+      "row": "G",
+      "number": 1,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-G-002",
+      "block": "EM",
+      "row": "G",
+      "number": 2,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "EM-G-003",
+      "block": "EM",
+      "row": "G",
+      "number": 3,
+      "status": "occupied",
+      "personIds": [
+        "P0267",
+        "P0681"
+      ]
+    },
+    {
+      "id": "EM-G-004",
+      "block": "EM",
+      "row": "G",
+      "number": 4,
+      "status": "occupied",
+      "personIds": [
+        "P0464"
+      ]
+    },
+    {
+      "id": "EM-G-005",
+      "block": "EM",
+      "row": "G",
+      "number": 5,
+      "status": "occupied",
+      "personIds": [
+        "P0465"
+      ]
+    },
+    {
+      "id": "EM-G-006",
+      "block": "EM",
+      "row": "G",
+      "number": 6,
+      "status": "occupied",
+      "personIds": [
+        "P0543"
+      ]
+    },
+    {
+      "id": "EM-G-007",
+      "block": "EM",
+      "row": "G",
+      "number": 7,
+      "status": "occupied",
+      "personIds": [
+        "P0539"
+      ]
+    },
+    {
+      "id": "EM-G-008",
+      "block": "EM",
+      "row": "G",
+      "number": 8,
+      "status": "occupied",
+      "personIds": [
+        "P0341"
+      ]
+    },
+    {
+      "id": "EM-G-009",
+      "block": "EM",
+      "row": "G",
+      "number": 9,
+      "status": "occupied",
+      "personIds": [
+        "P0338"
+      ]
+    },
+    {
+      "id": "EM-G-010",
+      "block": "EM",
+      "row": "G",
+      "number": 10,
+      "status": "occupied",
+      "personIds": [
+        "P0087"
+      ]
+    },
+    {
+      "id": "EM-G-011",
+      "block": "EM",
+      "row": "G",
+      "number": 11,
+      "status": "occupied",
+      "personIds": [
+        "P0088"
+      ]
+    },
+    {
+      "id": "EM-G-012",
+      "block": "EM",
+      "row": "G",
+      "number": 12,
+      "status": "occupied",
+      "personIds": [
+        "P0544"
+      ]
+    },
+    {
+      "id": "EM-G-013",
+      "block": "EM",
+      "row": "G",
+      "number": 13,
+      "status": "occupied",
+      "personIds": [
+        "P0598"
+      ]
+    },
+    {
+      "id": "EM-G-014",
+      "block": "EM",
+      "row": "G",
+      "number": 14,
+      "status": "occupied",
+      "personIds": [
+        "P0595"
+      ]
+    },
+    {
+      "id": "EM-G-015",
+      "block": "EM",
+      "row": "G",
+      "number": 15,
+      "status": "occupied",
+      "personIds": [
+        "P0593"
+      ]
+    },
+    {
+      "id": "EM-G-016",
+      "block": "EM",
+      "row": "G",
+      "number": 16,
+      "status": "occupied",
+      "personIds": [
+        "P0590"
+      ]
+    },
+    {
+      "id": "EM-G-017",
+      "block": "EM",
+      "row": "G",
+      "number": 17,
+      "status": "occupied",
+      "personIds": [
+        "P0570"
+      ]
+    },
+    {
+      "id": "EM-G-018",
+      "block": "EM",
+      "row": "G",
+      "number": 18,
+      "status": "occupied",
+      "personIds": [
+        "P0568"
+      ]
+    },
+    {
+      "id": "EM-G-019",
+      "block": "EM",
+      "row": "G",
+      "number": 19,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-G-020",
+      "block": "EM",
+      "row": "G",
+      "number": 20,
+      "status": "occupied",
+      "personIds": [
+        "P0164"
+      ]
+    },
+    {
+      "id": "EM-G-021",
+      "block": "EM",
+      "row": "G",
+      "number": 21,
+      "status": "occupied",
+      "personIds": [
+        "P0158"
+      ]
+    },
+    {
+      "id": "EM-G-022",
+      "block": "EM",
+      "row": "G",
+      "number": 22,
+      "status": "occupied",
+      "personIds": [
+        "P0163"
+      ]
+    },
+    {
+      "id": "EM-G-023",
+      "block": "EM",
+      "row": "G",
+      "number": 23,
+      "status": "occupied",
+      "personIds": [
+        "P0159"
+      ]
+    },
+    {
+      "id": "EM-G-024",
+      "block": "EM",
+      "row": "G",
+      "number": 24,
+      "status": "occupied",
+      "personIds": [
+        "P0065"
+      ]
+    },
+    {
+      "id": "EM-G-025",
+      "block": "EM",
+      "row": "G",
+      "number": 25,
+      "status": "occupied",
+      "personIds": [
+        "P0073"
+      ]
+    },
+    {
+      "id": "EM-G-026",
+      "block": "EM",
+      "row": "G",
+      "number": 26,
+      "status": "occupied",
+      "personIds": [
+        "P0082"
+      ]
+    },
+    {
+      "id": "EM-G-027",
+      "block": "EM",
+      "row": "G",
+      "number": 27,
+      "status": "occupied",
+      "personIds": [
+        "P0166"
+      ]
+    },
+    {
+      "id": "EM-G-028",
+      "block": "EM",
+      "row": "G",
+      "number": 28,
+      "status": "occupied",
+      "personIds": [
+        "P0167"
+      ]
+    },
+    {
+      "id": "EM-G-029",
+      "block": "EM",
+      "row": "G",
+      "number": 29,
+      "status": "occupied",
+      "personIds": [
+        "P0165"
+      ]
+    },
+    {
+      "id": "EM-G-030",
+      "block": "EM",
+      "row": "G",
+      "number": 30,
+      "status": "occupied",
+      "personIds": [
+        "P0121"
+      ]
+    },
+    {
+      "id": "EM-G-031",
+      "block": "EM",
+      "row": "G",
+      "number": 31,
+      "status": "occupied",
+      "personIds": [
+        "P0122"
+      ]
+    },
+    {
+      "id": "EM-G-032",
+      "block": "EM",
+      "row": "G",
+      "number": 32,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "EM-G-033",
+      "block": "EM",
+      "row": "G",
+      "number": 33,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "EM-G-034",
+      "block": "EM",
+      "row": "G",
+      "number": 34,
+      "status": "open",
+      "personIds": []
+    }
+  ],
+  "people": [
+    {
+      "id": "P0449",
+      "nameEn": "Phil Sandel",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-E-002",
+      "photos": []
+    },
+    {
+      "id": "P0480",
+      "nameEn": "Sarah Serelson",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1907 - 1984",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116762038/sarah-serelson",
+      "plotId": "EM-E-004",
+      "photos": [
+        {
+          "photoId": "PH0255",
+          "driveId": "1-Hprjy9sQar7UC8dV90d8IdjDJCigki9",
+          "driveLink": "https://drive.google.com/file/d/1-Hprjy9sQar7UC8dV90d8IdjDJCigki9/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-Hprjy9sQar7UC8dV90d8IdjDJCigki9&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0879",
+          "driveId": "1JA3V0hAIovKR1L0dPvygb5e8zEK3tkii",
+          "driveLink": "https://drive.google.com/file/d/1JA3V0hAIovKR1L0dPvygb5e8zEK3tkii/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JA3V0hAIovKR1L0dPvygb5e8zEK3tkii&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0478",
+      "nameEn": "Isadore Serelson",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1903 - 1993",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761946/isadore-serelson",
+      "plotId": "EM-E-005",
+      "photos": [
+        {
+          "photoId": "PH0256",
+          "driveId": "1fIwg-4FTQIBDrluxkX35sAli8ecaqAzO",
+          "driveLink": "https://drive.google.com/file/d/1fIwg-4FTQIBDrluxkX35sAli8ecaqAzO/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1fIwg-4FTQIBDrluxkX35sAli8ecaqAzO&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0877",
+          "driveId": "1IzLjUJbtGaAHddju9ntqUbzAL1gvImXg",
+          "driveLink": "https://drive.google.com/file/d/1IzLjUJbtGaAHddju9ntqUbzAL1gvImXg/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IzLjUJbtGaAHddju9ntqUbzAL1gvImXg&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0479",
+      "nameEn": "Rose Serelson",
+      "nameHe": "גיטל רייזל בת ר׳ חיים צבי",
+      "aliases": [],
+      "birth": "1902",
+      "death": "1959",
+      "deathHe": "ו׳ אלול תשי״ט",
+      "findagraveDates": "1902 - 1959",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116762117/rose-serelson",
+      "plotId": "EM-E-006",
+      "photos": [
+        {
+          "photoId": "PH0257",
+          "driveId": "1MLWkkjhPjudl8ZMAgox-omx3wKEzYpS8",
+          "driveLink": "https://drive.google.com/file/d/1MLWkkjhPjudl8ZMAgox-omx3wKEzYpS8/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MLWkkjhPjudl8ZMAgox-omx3wKEzYpS8&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0878",
+          "driveId": "1Ixn6bKAvt44TcaVXt0HKSj5Ht-KzBTIb",
+          "driveLink": "https://drive.google.com/file/d/1Ixn6bKAvt44TcaVXt0HKSj5Ht-KzBTIb/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Ixn6bKAvt44TcaVXt0HKSj5Ht-KzBTIb&sz=w800",
+          "shows": "headstone front"
+        }
+      ]
+    },
+    {
+      "id": "P0198",
+      "nameEn": "Esther Green",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1888 - 1975",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116763346/esther-green",
+      "plotId": "EM-E-007",
+      "photos": [
+        {
+          "photoId": "PH0258",
+          "driveId": "1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw",
+          "driveLink": "https://drive.google.com/file/d/1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0757",
+          "driveId": "16FhY4FP0c1qmZZEZ41GjONc0e5xuipXn",
+          "driveLink": "https://drive.google.com/file/d/16FhY4FP0c1qmZZEZ41GjONc0e5xuipXn/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=16FhY4FP0c1qmZZEZ41GjONc0e5xuipXn&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0199",
+      "nameEn": "Joseph Green",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1889 - 1964",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116762665/joseph-green",
+      "plotId": "EM-E-008",
+      "photos": [
+        {
+          "photoId": "PH0258",
+          "driveId": "1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw",
+          "driveLink": "https://drive.google.com/file/d/1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JwlERI_0UsQIxrkpkXESdCJipVOsg6aw&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0757",
+          "driveId": "16FhY4FP0c1qmZZEZ41GjONc0e5xuipXn",
+          "driveLink": "https://drive.google.com/file/d/16FhY4FP0c1qmZZEZ41GjONc0e5xuipXn/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=16FhY4FP0c1qmZZEZ41GjONc0e5xuipXn&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0113",
+      "nameEn": "Sadie Ekus",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-E-009",
+      "photos": []
+    },
+    {
+      "id": "P0108",
+      "nameEn": "Harry Ekus",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1908 - 1951",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116767060/harry-b-ekus",
+      "plotId": "EM-E-010",
+      "photos": [
+        {
+          "photoId": "PH0261",
+          "driveId": "1-c9q33DYeCx5iOJbNVtlpOb01WsSyrbJ",
+          "driveLink": "https://drive.google.com/file/d/1-c9q33DYeCx5iOJbNVtlpOb01WsSyrbJ/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-c9q33DYeCx5iOJbNVtlpOb01WsSyrbJ&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0514",
+          "driveId": "10P9mayLy-DU-cMfhVVJovLKiS5t3BIVG",
+          "driveLink": "https://drive.google.com/file/d/10P9mayLy-DU-cMfhVVJovLKiS5t3BIVG/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=10P9mayLy-DU-cMfhVVJovLKiS5t3BIVG&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0596",
+      "nameEn": "Isadore Weinberger",
+      "nameHe": "ישראל בר׳ יהודה הכהן ז״ל",
+      "aliases": [],
+      "birth": "1886",
+      "death": "1951",
+      "deathHe": "ח׳ סיון תשי״א",
+      "findagraveDates": "1886 - 1951",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116768848/isidore-weinberger",
+      "plotId": "EM-E-011",
+      "photos": [
+        {
+          "photoId": "PH0262",
+          "driveId": "15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn",
+          "driveLink": "https://drive.google.com/file/d/15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0660",
+          "driveId": "1NskiVqdB7EhIlzI-LXED4N-nNzgJelCW",
+          "driveLink": "https://drive.google.com/file/d/1NskiVqdB7EhIlzI-LXED4N-nNzgJelCW/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NskiVqdB7EhIlzI-LXED4N-nNzgJelCW&sz=w800",
+          "shows": "headstone front"
+        }
+      ]
+    },
+    {
+      "id": "P0594",
+      "nameEn": "Fany Weinberger",
+      "nameHe": "פריידע בת יואל",
+      "aliases": [],
+      "birth": "1894",
+      "death": "1975?",
+      "deathHe": "ה׳? אדר תשל״ה?",
+      "findagraveDates": "1894 - 1975",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116769237/fany-weinberger",
+      "plotId": "EM-E-012",
+      "photos": [
+        {
+          "photoId": "PH0262",
+          "driveId": "15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn",
+          "driveLink": "https://drive.google.com/file/d/15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15igHI9hUPcZMfIZLca2VPrasyzgB1Zxn&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0660",
+          "driveId": "1NskiVqdB7EhIlzI-LXED4N-nNzgJelCW",
+          "driveLink": "https://drive.google.com/file/d/1NskiVqdB7EhIlzI-LXED4N-nNzgJelCW/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NskiVqdB7EhIlzI-LXED4N-nNzgJelCW&sz=w800",
+          "shows": "headstone front"
+        }
+      ]
+    },
+    {
+      "id": "P0096",
+      "nameEn": "Harry Dunn",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1874 - 1952",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116769514/harry-dunn",
+      "plotId": "EM-E-013",
+      "photos": [
+        {
+          "photoId": "PH0263",
+          "driveId": "1spElwcJekVa2EZ3Dv3BonW7jzZDNxDwb",
+          "driveLink": "https://drive.google.com/file/d/1spElwcJekVa2EZ3Dv3BonW7jzZDNxDwb/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1spElwcJekVa2EZ3Dv3BonW7jzZDNxDwb&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0507",
+          "driveId": "11EgbXx0XhKK8oEgDTc_BftH_0qJ6OqqM",
+          "driveLink": "https://drive.google.com/file/d/11EgbXx0XhKK8oEgDTc_BftH_0qJ6OqqM/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=11EgbXx0XhKK8oEgDTc_BftH_0qJ6OqqM&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0242",
+      "nameEn": "Rose Kamenir",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1901 - 1954",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116770436/rose-kamenir",
+      "plotId": "EM-E-014",
+      "photos": [
+        {
+          "photoId": "PH0264",
+          "driveId": "195oMgp4rUivmW9G8R6kpB0RpGQuwFoOt",
+          "driveLink": "https://drive.google.com/file/d/195oMgp4rUivmW9G8R6kpB0RpGQuwFoOt/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=195oMgp4rUivmW9G8R6kpB0RpGQuwFoOt&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0556",
+          "driveId": "16cflMDRWUb2kISVyZ4X9iQ8HvdIRfqTH",
+          "driveLink": "https://drive.google.com/file/d/16cflMDRWUb2kISVyZ4X9iQ8HvdIRfqTH/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=16cflMDRWUb2kISVyZ4X9iQ8HvdIRfqTH&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0243",
+      "nameEn": "Samuel Kamenir",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1898 - 1961",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116770320/samuel-kamenir",
+      "plotId": "EM-E-015",
+      "photos": [
+        {
+          "photoId": "PH0265",
+          "driveId": "1xfe3TefiZEW7jCtrbLUJcmfIu7M_J72u",
+          "driveLink": "https://drive.google.com/file/d/1xfe3TefiZEW7jCtrbLUJcmfIu7M_J72u/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1xfe3TefiZEW7jCtrbLUJcmfIu7M_J72u&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0557",
+          "driveId": "16dc_YS8MquYmScjMj1aYqDd1LuVgPhEK",
+          "driveLink": "https://drive.google.com/file/d/16dc_YS8MquYmScjMj1aYqDd1LuVgPhEK/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=16dc_YS8MquYmScjMj1aYqDd1LuVgPhEK&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0460",
+      "nameEn": "Harry Schneiderman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1886 - 1963",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116770662/harry-schneiderman",
+      "plotId": "EM-E-016",
+      "photos": [
+        {
+          "photoId": "PH0266",
+          "driveId": "1XaX7POGbxcH-7I8inrblvcx4wHszQ_95",
+          "driveLink": "https://drive.google.com/file/d/1XaX7POGbxcH-7I8inrblvcx4wHszQ_95/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XaX7POGbxcH-7I8inrblvcx4wHszQ_95&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0620",
+          "driveId": "1IJEPEdEjHp7y2HbrJP_bQJxLMHNr-sCp",
+          "driveLink": "https://drive.google.com/file/d/1IJEPEdEjHp7y2HbrJP_bQJxLMHNr-sCp/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IJEPEdEjHp7y2HbrJP_bQJxLMHNr-sCp&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0484",
+      "nameEn": "Bessie Shapiro",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1899 - 1954",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771218/bessie-p-shapiro",
+      "plotId": "EM-E-017",
+      "photos": [
+        {
+          "photoId": "PH0267",
+          "driveId": "1wYsH8FS0viPssXSB3nls_pYcBpvqRkbx",
+          "driveLink": "https://drive.google.com/file/d/1wYsH8FS0viPssXSB3nls_pYcBpvqRkbx/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1wYsH8FS0viPssXSB3nls_pYcBpvqRkbx&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0626",
+          "driveId": "1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx",
+          "driveLink": "https://drive.google.com/file/d/1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0487",
+      "nameEn": "Harry Shapiro",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "3 Mar 1890 - 9 May 1967",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771151/harry-bernard-shapiro",
+      "plotId": "EM-E-018",
+      "photos": [
+        {
+          "photoId": "PH0626",
+          "driveId": "1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx",
+          "driveLink": "https://drive.google.com/file/d/1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1KYR09V4Q2_EJerpOeYuxFjDmKW0LcZrx&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0485",
+      "nameEn": "Calvin Shapiro",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1906 - 1959",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771524/calvin-shapiro",
+      "plotId": "EM-E-019",
+      "photos": [
+        {
+          "photoId": "PH0268",
+          "driveId": "1GzzRQSubD41SE5AIQoDRBX-2xOsZECXx",
+          "driveLink": "https://drive.google.com/file/d/1GzzRQSubD41SE5AIQoDRBX-2xOsZECXx/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1GzzRQSubD41SE5AIQoDRBX-2xOsZECXx&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0625",
+          "driveId": "1KusJSbVW-ke3JNchV9WFsws42et_hpDl",
+          "driveLink": "https://drive.google.com/file/d/1KusJSbVW-ke3JNchV9WFsws42et_hpDl/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1KusJSbVW-ke3JNchV9WFsws42et_hpDl&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0523",
+      "nameEn": "Minnie Snyder",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1877 - 28 Feb 1960",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771634/minnie-snyder",
+      "plotId": "EM-E-020",
+      "photos": [
+        {
+          "photoId": "PH0269",
+          "driveId": "1ErJgj17L9jSsXfL-2XtnVZQLfoj6-_hZ",
+          "driveLink": "https://drive.google.com/file/d/1ErJgj17L9jSsXfL-2XtnVZQLfoj6-_hZ/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ErJgj17L9jSsXfL-2XtnVZQLfoj6-_hZ&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0637",
+          "driveId": "1LKmh7x3WcI2QcA42fvtDfDkUZkOCOpj4",
+          "driveLink": "https://drive.google.com/file/d/1LKmh7x3WcI2QcA42fvtDfDkUZkOCOpj4/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1LKmh7x3WcI2QcA42fvtDfDkUZkOCOpj4&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0552",
+      "nameEn": "Pauline Stile",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1894 - 1963",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116772080/pauline-stile",
+      "plotId": "EM-E-023",
+      "photos": [
+        {
+          "photoId": "PH0271",
+          "driveId": "1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv",
+          "driveLink": "https://drive.google.com/file/d/1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0647",
+          "driveId": "1MBk0fw9lweFNKgQt8_TWjRQKmwrsHkEM",
+          "driveLink": "https://drive.google.com/file/d/1MBk0fw9lweFNKgQt8_TWjRQKmwrsHkEM/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MBk0fw9lweFNKgQt8_TWjRQKmwrsHkEM&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0553",
+      "nameEn": "William Stile",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1884 - 11 Feb 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771908/william-stile",
+      "plotId": "EM-E-024",
+      "photos": [
+        {
+          "photoId": "PH0271",
+          "driveId": "1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv",
+          "driveLink": "https://drive.google.com/file/d/1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hPmHipncabFWDHbJ7A0aXxuuG1hjYAvv&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0647",
+          "driveId": "1MBk0fw9lweFNKgQt8_TWjRQKmwrsHkEM",
+          "driveLink": "https://drive.google.com/file/d/1MBk0fw9lweFNKgQt8_TWjRQKmwrsHkEM/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MBk0fw9lweFNKgQt8_TWjRQKmwrsHkEM&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0214",
+      "nameEn": "Joel Hahn",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1901 - 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116772854/joel-hahn",
+      "plotId": "EM-E-025",
+      "photos": [
+        {
+          "photoId": "PH0272",
+          "driveId": "1ZFZe30EsFn5CgLmBJVIDbYcfPg2DmlLD",
+          "driveLink": "https://drive.google.com/file/d/1ZFZe30EsFn5CgLmBJVIDbYcfPg2DmlLD/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZFZe30EsFn5CgLmBJVIDbYcfPg2DmlLD&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0545",
+          "driveId": "15a68L8rQYpj2DEACJhyr1mMlotu38YTl",
+          "driveLink": "https://drive.google.com/file/d/15a68L8rQYpj2DEACJhyr1mMlotu38YTl/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15a68L8rQYpj2DEACJhyr1mMlotu38YTl&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0216",
+      "nameEn": "Mrs. S. Hahn",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-E-026",
+      "photos": [
+        {
+          "photoId": "PH0545",
+          "driveId": "15a68L8rQYpj2DEACJhyr1mMlotu38YTl",
+          "driveLink": "https://drive.google.com/file/d/15a68L8rQYpj2DEACJhyr1mMlotu38YTl/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15a68L8rQYpj2DEACJhyr1mMlotu38YTl&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0409",
+      "nameEn": "Sam Raful",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1905 - 1968",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116773033/sam-raful",
+      "plotId": "EM-E-027",
+      "photos": [
+        {
+          "photoId": "PH0273",
+          "driveId": "1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN",
+          "driveLink": "https://drive.google.com/file/d/1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0606",
+          "driveId": "1ExnyzLDW0mIoqv6vXwflxurK3e0FElyx",
+          "driveLink": "https://drive.google.com/file/d/1ExnyzLDW0mIoqv6vXwflxurK3e0FElyx/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ExnyzLDW0mIoqv6vXwflxurK3e0FElyx&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0408",
+      "nameEn": "Hannah Raful",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "29 Sep 1905 - 29 Mar 1994",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116773108/hannah-raful",
+      "plotId": "EM-E-028",
+      "photos": [
+        {
+          "photoId": "PH0273",
+          "driveId": "1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN",
+          "driveLink": "https://drive.google.com/file/d/1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1spfAD7IlfhumVW_Awjvm0MrA1ZWu49eN&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0606",
+          "driveId": "1ExnyzLDW0mIoqv6vXwflxurK3e0FElyx",
+          "driveLink": "https://drive.google.com/file/d/1ExnyzLDW0mIoqv6vXwflxurK3e0FElyx/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ExnyzLDW0mIoqv6vXwflxurK3e0FElyx&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0126",
+      "nameEn": "Samuel Federman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1912 - 1968",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117246924/samuel-federman",
+      "plotId": "EM-E-029",
+      "photos": [
+        {
+          "photoId": "PH0274",
+          "driveId": "1UaFx2RlsUzGMcxH5dxJmZWN5FLT70PnH",
+          "driveLink": "https://drive.google.com/file/d/1UaFx2RlsUzGMcxH5dxJmZWN5FLT70PnH/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1UaFx2RlsUzGMcxH5dxJmZWN5FLT70PnH&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0520",
+          "driveId": "12_W8f3twa0A9pa7lzo8u9_a2tBKfPMhG",
+          "driveLink": "https://drive.google.com/file/d/12_W8f3twa0A9pa7lzo8u9_a2tBKfPMhG/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=12_W8f3twa0A9pa7lzo8u9_a2tBKfPMhG&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0407",
+      "nameEn": "Gertrude Raful",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1928 - 1978",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117246724/gertrude-raful",
+      "plotId": "EM-E-030",
+      "photos": [
+        {
+          "photoId": "PH0275",
+          "driveId": "1a_vCWn9XuSLQyvCJ5EnzhWbTZ2_944Pc",
+          "driveLink": "https://drive.google.com/file/d/1a_vCWn9XuSLQyvCJ5EnzhWbTZ2_944Pc/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1a_vCWn9XuSLQyvCJ5EnzhWbTZ2_944Pc&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0605",
+          "driveId": "1FHj0fbQMyXJFUm8hk8jP2jprZwW9VA5U",
+          "driveLink": "https://drive.google.com/file/d/1FHj0fbQMyXJFUm8hk8jP2jprZwW9VA5U/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1FHj0fbQMyXJFUm8hk8jP2jprZwW9VA5U&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0210",
+      "nameEn": "Morris Haberman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1884 - 1960",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761410/morris-haberman",
+      "plotId": "EM-F-001",
+      "photos": [
+        {
+          "photoId": "PH0276",
+          "driveId": "1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn",
+          "driveLink": "https://drive.google.com/file/d/1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0542",
+          "driveId": "15izPFf7WRXTzSwfWfuFAVb3eZAm18RPt",
+          "driveLink": "https://drive.google.com/file/d/15izPFf7WRXTzSwfWfuFAVb3eZAm18RPt/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15izPFf7WRXTzSwfWfuFAVb3eZAm18RPt&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0209",
+      "nameEn": "Helen Haberman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1886 - 1974",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761482/helen-haberman",
+      "plotId": "EM-F-002",
+      "photos": [
+        {
+          "photoId": "PH0276",
+          "driveId": "1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn",
+          "driveLink": "https://drive.google.com/file/d/1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1bBgtyFarCOE7KAOFQZlBWLLsuju9weKn&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0542",
+          "driveId": "15izPFf7WRXTzSwfWfuFAVb3eZAm18RPt",
+          "driveLink": "https://drive.google.com/file/d/15izPFf7WRXTzSwfWfuFAVb3eZAm18RPt/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15izPFf7WRXTzSwfWfuFAVb3eZAm18RPt&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0208",
+      "nameEn": "George Haberman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1909 - 1970",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761557/george-haberman",
+      "plotId": "EM-F-003",
+      "photos": [
+        {
+          "photoId": "PH0277",
+          "driveId": "1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY",
+          "driveLink": "https://drive.google.com/file/d/1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0541",
+          "driveId": "15jNON7YsfSmsBOZirsPBZxOFS2fdZ69Y",
+          "driveLink": "https://drive.google.com/file/d/15jNON7YsfSmsBOZirsPBZxOFS2fdZ69Y/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15jNON7YsfSmsBOZirsPBZxOFS2fdZ69Y&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0207",
+      "nameEn": "Bessie Haberman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1909 - 1980",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761647/bessie-haberman",
+      "plotId": "EM-F-004",
+      "photos": [
+        {
+          "photoId": "PH0277",
+          "driveId": "1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY",
+          "driveLink": "https://drive.google.com/file/d/1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1XLd7KDZumfDtUZ1wRpSMIxzZH6g9wmWY&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0541",
+          "driveId": "15jNON7YsfSmsBOZirsPBZxOFS2fdZ69Y",
+          "driveLink": "https://drive.google.com/file/d/15jNON7YsfSmsBOZirsPBZxOFS2fdZ69Y/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15jNON7YsfSmsBOZirsPBZxOFS2fdZ69Y&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0042",
+      "nameEn": "Samuel Berzon",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "15 Dec 1909 - 14 Dec 1982",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761736/samuel-a-berzon",
+      "plotId": "EM-F-005",
+      "photos": [
+        {
+          "photoId": "PH0278",
+          "driveId": "10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_",
+          "driveLink": "https://drive.google.com/file/d/10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0457",
+          "driveId": "1Dt5-jKwRE_lBCQmFzPLxn1mjQ6yNLWck",
+          "driveLink": "https://drive.google.com/file/d/1Dt5-jKwRE_lBCQmFzPLxn1mjQ6yNLWck/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Dt5-jKwRE_lBCQmFzPLxn1mjQ6yNLWck&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0490",
+          "driveId": "1hFbDu6KW33JyfNa9-VQoIi17Zz8G1bgF",
+          "driveLink": "https://drive.google.com/file/d/1hFbDu6KW33JyfNa9-VQoIi17Zz8G1bgF/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hFbDu6KW33JyfNa9-VQoIi17Zz8G1bgF&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0041",
+      "nameEn": "Minnie Berzon",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "10 May 1912 - 25 Sep 2001",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761814/minnie-berzon",
+      "plotId": "EM-F-006",
+      "photos": [
+        {
+          "photoId": "PH0278",
+          "driveId": "10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_",
+          "driveLink": "https://drive.google.com/file/d/10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=10KoKVEm8iPLD7nenmyqc3qOjGI1c6xc_&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0457",
+          "driveId": "1Dt5-jKwRE_lBCQmFzPLxn1mjQ6yNLWck",
+          "driveLink": "https://drive.google.com/file/d/1Dt5-jKwRE_lBCQmFzPLxn1mjQ6yNLWck/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Dt5-jKwRE_lBCQmFzPLxn1mjQ6yNLWck&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0490",
+          "driveId": "1hFbDu6KW33JyfNa9-VQoIi17Zz8G1bgF",
+          "driveLink": "https://drive.google.com/file/d/1hFbDu6KW33JyfNa9-VQoIi17Zz8G1bgF/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1hFbDu6KW33JyfNa9-VQoIi17Zz8G1bgF&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0310",
+      "nameEn": "Irving Levine",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1912 - 1997",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117240804/irving-levine",
+      "plotId": "EM-F-009",
+      "photos": [
+        {
+          "photoId": "PH0279",
+          "driveId": "1swxgOFCKAJrmTEEMExisSti29SI1Vphw",
+          "driveLink": "https://drive.google.com/file/d/1swxgOFCKAJrmTEEMExisSti29SI1Vphw/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1swxgOFCKAJrmTEEMExisSti29SI1Vphw&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0575",
+          "driveId": "1BmymtziTH7re9Zc4BPA1VWfVPm9AomUX",
+          "driveLink": "https://drive.google.com/file/d/1BmymtziTH7re9Zc4BPA1VWfVPm9AomUX/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1BmymtziTH7re9Zc4BPA1VWfVPm9AomUX&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0311",
+      "nameEn": "Rose Green Levine",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1912 - 1982",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117240941/rose-levine",
+      "plotId": "EM-F-010",
+      "photos": [
+        {
+          "photoId": "PH0279",
+          "driveId": "1swxgOFCKAJrmTEEMExisSti29SI1Vphw",
+          "driveLink": "https://drive.google.com/file/d/1swxgOFCKAJrmTEEMExisSti29SI1Vphw/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1swxgOFCKAJrmTEEMExisSti29SI1Vphw&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0575",
+          "driveId": "1BmymtziTH7re9Zc4BPA1VWfVPm9AomUX",
+          "driveLink": "https://drive.google.com/file/d/1BmymtziTH7re9Zc4BPA1VWfVPm9AomUX/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1BmymtziTH7re9Zc4BPA1VWfVPm9AomUX&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0184",
+      "nameEn": "Harry Goldstein",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1880 - 1954",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117241328/harry-goldstein",
+      "plotId": "EM-F-011",
+      "photos": [
+        {
+          "photoId": "PH0280",
+          "driveId": "1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7",
+          "driveLink": "https://drive.google.com/file/d/1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0539",
+          "driveId": "14Hp8oXh5DlSZAL9y6taR15ty1mO0sqDv",
+          "driveLink": "https://drive.google.com/file/d/14Hp8oXh5DlSZAL9y6taR15ty1mO0sqDv/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=14Hp8oXh5DlSZAL9y6taR15ty1mO0sqDv&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0186",
+      "nameEn": "Lillian Goldstein",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1885 - 1957",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117241406/lillian-goldstein",
+      "plotId": "EM-F-012",
+      "photos": [
+        {
+          "photoId": "PH0280",
+          "driveId": "1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7",
+          "driveLink": "https://drive.google.com/file/d/1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1RPgaUe32ObED3p9fRjqRxjguczu1cGZ7&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0539",
+          "driveId": "14Hp8oXh5DlSZAL9y6taR15ty1mO0sqDv",
+          "driveLink": "https://drive.google.com/file/d/14Hp8oXh5DlSZAL9y6taR15ty1mO0sqDv/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=14Hp8oXh5DlSZAL9y6taR15ty1mO0sqDv&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0029",
+      "nameEn": "Doris Berkovitz",
+      "nameHe": "דבורה בת ר׳ דוד ליב",
+      "aliases": [],
+      "birth": "1913",
+      "death": "1956",
+      "deathHe": "י״ה? שבט תשט״ז?",
+      "findagraveDates": "1913 - 1956",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117241612/doris-berkowitz",
+      "plotId": "EM-F-013",
+      "photos": [
+        {
+          "photoId": "PH0281",
+          "driveId": "1dpJJ1woGUkklVorW7XP1ub1yn8CdIv81",
+          "driveLink": "https://drive.google.com/file/d/1dpJJ1woGUkklVorW7XP1ub1yn8CdIv81/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1dpJJ1woGUkklVorW7XP1ub1yn8CdIv81&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0456",
+          "driveId": "1DYqjWD1VUlP5p6gMQ6NuN7jX8A3MIyps",
+          "driveLink": "https://drive.google.com/file/d/1DYqjWD1VUlP5p6gMQ6NuN7jX8A3MIyps/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1DYqjWD1VUlP5p6gMQ6NuN7jX8A3MIyps&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0489",
+          "driveId": "1TDsAKcKtcxr9kL0u50J3RQ3hNqS438lt",
+          "driveLink": "https://drive.google.com/file/d/1TDsAKcKtcxr9kL0u50J3RQ3hNqS438lt/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1TDsAKcKtcxr9kL0u50J3RQ3hNqS438lt&sz=w800",
+          "shows": "headstone front"
+        }
+      ]
+    },
+    {
+      "id": "P0533",
+      "nameEn": "Sara Sobel",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1895 - 1981",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244540/sara-sobel",
+      "plotId": "EM-F-014",
+      "photos": []
+    },
+    {
+      "id": "P0530",
+      "nameEn": "Frank Sobel",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1883 - 1956",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244681/frank-sobel",
+      "plotId": "EM-F-015",
+      "photos": [
+        {
+          "photoId": "PH0283",
+          "driveId": "1emzXCIIVS1atFS3FjpyyyXrQlUF5XR7Q",
+          "driveLink": "https://drive.google.com/file/d/1emzXCIIVS1atFS3FjpyyyXrQlUF5XR7Q/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1emzXCIIVS1atFS3FjpyyyXrQlUF5XR7Q&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0639",
+          "driveId": "1MyZUAw-JJfSLwUq4-D1FG9NU1gGPPJ89",
+          "driveLink": "https://drive.google.com/file/d/1MyZUAw-JJfSLwUq4-D1FG9NU1gGPPJ89/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MyZUAw-JJfSLwUq4-D1FG9NU1gGPPJ89&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0241",
+      "nameEn": "Irving Kamenir",
+      "nameHe": "יצחק משה ב״ר שמואל",
+      "aliases": [],
+      "birth": "Jan. 20, 1932",
+      "death": "Nov. 24, 2012",
+      "deathHe": "י׳ כסלו תשע״ג",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-F-016",
+      "photos": [
+        {
+          "photoId": "PH0968",
+          "driveId": "1-gKCj9SGERD_L05S9OmVwAU-iQJqLytE",
+          "driveLink": "https://drive.google.com/file/d/1-gKCj9SGERD_L05S9OmVwAU-iQJqLytE/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-gKCj9SGERD_L05S9OmVwAU-iQJqLytE&sz=w800",
+          "shows": "headstone design (PDF)"
+        }
+      ]
+    },
+    {
+      "id": "P0564",
+      "nameEn": "Samuel Tapper",
+      "nameHe": "שמחה בר׳ יצחק ז״ל",
+      "aliases": [],
+      "birth": "May 10, 1883",
+      "death": "June 3, 1956",
+      "deathHe": "כ״ה סיון תשט״ז?",
+      "findagraveDates": "10 May 1883 - 3 Jun 1956",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244827/samuel-tapper",
+      "plotId": "EM-F-017",
+      "photos": [
+        {
+          "photoId": "PH0284",
+          "driveId": "1zw1f7XLBFQ88RAdAMGSUPSwXXcxGuM3Y",
+          "driveLink": "https://drive.google.com/file/d/1zw1f7XLBFQ88RAdAMGSUPSwXXcxGuM3Y/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1zw1f7XLBFQ88RAdAMGSUPSwXXcxGuM3Y&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0651",
+          "driveId": "1NTrgnHol2UuiEKcg0AX9UTOHftOaWQ-X",
+          "driveLink": "https://drive.google.com/file/d/1NTrgnHol2UuiEKcg0AX9UTOHftOaWQ-X/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NTrgnHol2UuiEKcg0AX9UTOHftOaWQ-X&sz=w800",
+          "shows": "headstone front"
+        }
+      ]
+    },
+    {
+      "id": "P0562",
+      "nameEn": "Meyer Tapper",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1884 - 1959",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244911/meyer-tapper",
+      "plotId": "EM-F-019",
+      "photos": [
+        {
+          "photoId": "PH0285",
+          "driveId": "1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U",
+          "driveLink": "https://drive.google.com/file/d/1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0650",
+          "driveId": "1Nc3D4F8Lxu9MEmAAfCuZ4G-8d_awZPqb",
+          "driveLink": "https://drive.google.com/file/d/1Nc3D4F8Lxu9MEmAAfCuZ4G-8d_awZPqb/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Nc3D4F8Lxu9MEmAAfCuZ4G-8d_awZPqb&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0560",
+      "nameEn": "Fanny Tapper",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1895 - 1971",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244978/fanny-tapper",
+      "plotId": "EM-F-020",
+      "photos": [
+        {
+          "photoId": "PH0285",
+          "driveId": "1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U",
+          "driveLink": "https://drive.google.com/file/d/1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ujYq3H2mF928omoVnoAiTKr2A5mBIP6U&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0650",
+          "driveId": "1Nc3D4F8Lxu9MEmAAfCuZ4G-8d_awZPqb",
+          "driveLink": "https://drive.google.com/file/d/1Nc3D4F8Lxu9MEmAAfCuZ4G-8d_awZPqb/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Nc3D4F8Lxu9MEmAAfCuZ4G-8d_awZPqb&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0175",
+      "nameEn": "Charles Glass",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1892 - 1969",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245380/charles-glass",
+      "plotId": "EM-F-021",
+      "photos": [
+        {
+          "photoId": "PH0286",
+          "driveId": "1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s",
+          "driveLink": "https://drive.google.com/file/d/1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0535",
+          "driveId": "15DiE7og23Hv6M5DWElHwyjT7nsDx0KY_",
+          "driveLink": "https://drive.google.com/file/d/15DiE7og23Hv6M5DWElHwyjT7nsDx0KY_/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15DiE7og23Hv6M5DWElHwyjT7nsDx0KY_&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0536",
+          "driveId": "159FN-2sDqf3b2RY1sEC8G5swfrxZTBaj",
+          "driveLink": "https://drive.google.com/file/d/159FN-2sDqf3b2RY1sEC8G5swfrxZTBaj/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=159FN-2sDqf3b2RY1sEC8G5swfrxZTBaj&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0176",
+      "nameEn": "Rose Glass",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1895 - 1969",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245537/rose-glass",
+      "plotId": "EM-F-022",
+      "photos": [
+        {
+          "photoId": "PH0286",
+          "driveId": "1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s",
+          "driveLink": "https://drive.google.com/file/d/1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1kJdOkFJsBkTp6Os9NdloX57BHABVIg2s&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0536",
+          "driveId": "159FN-2sDqf3b2RY1sEC8G5swfrxZTBaj",
+          "driveLink": "https://drive.google.com/file/d/159FN-2sDqf3b2RY1sEC8G5swfrxZTBaj/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=159FN-2sDqf3b2RY1sEC8G5swfrxZTBaj&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0537",
+          "driveId": "15-pjaWWoIMT9WBop40-VQSiDq2BV7G79",
+          "driveLink": "https://drive.google.com/file/d/15-pjaWWoIMT9WBop40-VQSiDq2BV7G79/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15-pjaWWoIMT9WBop40-VQSiDq2BV7G79&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0592",
+      "nameEn": "Celia Weinberger",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1906 - 1968",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245692/celia-weinberger",
+      "plotId": "EM-F-023",
+      "photos": [
+        {
+          "photoId": "PH0287",
+          "driveId": "1E7kk-fM78kPq-zL0n_eArr97u_u2eYcr",
+          "driveLink": "https://drive.google.com/file/d/1E7kk-fM78kPq-zL0n_eArr97u_u2eYcr/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1E7kk-fM78kPq-zL0n_eArr97u_u2eYcr&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0659",
+          "driveId": "1OSY8sHkL5k-oA54E6hsEjid_mPSJLGL8",
+          "driveLink": "https://drive.google.com/file/d/1OSY8sHkL5k-oA54E6hsEjid_mPSJLGL8/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1OSY8sHkL5k-oA54E6hsEjid_mPSJLGL8&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0218",
+      "nameEn": "Rose Hahn",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-F-024",
+      "photos": [
+        {
+          "photoId": "PH0544",
+          "driveId": "15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J",
+          "driveLink": "https://drive.google.com/file/d/15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0211",
+      "nameEn": "Benjamin Hahn",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1898 - 1981",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245849/benjamin-hahn",
+      "plotId": "EM-F-025",
+      "photos": [
+        {
+          "photoId": "PH0288",
+          "driveId": "1JsGbrNlBRc6Oiqjcby_AWIL5MoTwAXSb",
+          "driveLink": "https://drive.google.com/file/d/1JsGbrNlBRc6Oiqjcby_AWIL5MoTwAXSb/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JsGbrNlBRc6Oiqjcby_AWIL5MoTwAXSb&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0544",
+          "driveId": "15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J",
+          "driveLink": "https://drive.google.com/file/d/15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15rZRrZlxgJooAhHTrcIHc209vg4Hb5_J&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0137",
+      "nameEn": "Anna Fishman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1882 - 1969",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245998/anna-fishman",
+      "plotId": "EM-F-026",
+      "photos": [
+        {
+          "photoId": "PH0289",
+          "driveId": "1NJfhYbauyFwg3PBXEPJ6S5EyVcB-4_as",
+          "driveLink": "https://drive.google.com/file/d/1NJfhYbauyFwg3PBXEPJ6S5EyVcB-4_as/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NJfhYbauyFwg3PBXEPJ6S5EyVcB-4_as&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0523",
+          "driveId": "12BuLEcY7MqQ0iaq1Ju0KpPqkpTTDeyq0",
+          "driveLink": "https://drive.google.com/file/d/12BuLEcY7MqQ0iaq1Ju0KpPqkpTTDeyq0/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=12BuLEcY7MqQ0iaq1Ju0KpPqkpTTDeyq0&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0680",
+      "nameEn": "Dorothy Schankler",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-F-027",
+      "photos": [
+        {
+          "photoId": "PH1008",
+          "driveId": "18-enKC53Og23ZO53BTlkq-h-10nhTMXp",
+          "driveLink": "https://drive.google.com/file/d/18-enKC53Og23ZO53BTlkq-h-10nhTMXp/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=18-enKC53Og23ZO53BTlkq-h-10nhTMXp&sz=w800",
+          "shows": "headstone design (PDF)"
+        }
+      ]
+    },
+    {
+      "id": "P0494",
+      "nameEn": "Ann Sherman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1908 - 1971",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117246215/ann-sherman",
+      "plotId": "EM-F-028",
+      "photos": [
+        {
+          "photoId": "PH0291",
+          "driveId": "1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC",
+          "driveLink": "https://drive.google.com/file/d/1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0628",
+          "driveId": "1K5-gQb6fIHV5KKDJdnvNqKJ5fMpFhctR",
+          "driveLink": "https://drive.google.com/file/d/1K5-gQb6fIHV5KKDJdnvNqKJ5fMpFhctR/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1K5-gQb6fIHV5KKDJdnvNqKJ5fMpFhctR&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0495",
+      "nameEn": "Jack Sherman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1903 - 1970",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117246113/jack-sherman",
+      "plotId": "EM-F-029",
+      "photos": [
+        {
+          "photoId": "PH0291",
+          "driveId": "1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC",
+          "driveLink": "https://drive.google.com/file/d/1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1It-pf_17ZVbkPTqzN00XcUrqRAOwrJyC&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0628",
+          "driveId": "1K5-gQb6fIHV5KKDJdnvNqKJ5fMpFhctR",
+          "driveLink": "https://drive.google.com/file/d/1K5-gQb6fIHV5KKDJdnvNqKJ5fMpFhctR/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1K5-gQb6fIHV5KKDJdnvNqKJ5fMpFhctR&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0267",
+      "nameEn": "Diane Ruth Kirschner Haberman",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-G-003",
+      "photos": [
+        {
+          "photoId": "PH0543",
+          "driveId": "15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr",
+          "driveLink": "https://drive.google.com/file/d/15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0681",
+      "nameEn": "Diane Ruth",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-G-003",
+      "photos": [
+        {
+          "photoId": "PH0543",
+          "driveId": "15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr",
+          "driveLink": "https://drive.google.com/file/d/15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15iL2dzqVmgCJ_ba9N5TyuBbCcroWA7Zr&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0464",
+      "nameEn": "Margaret Schneir",
+      "nameHe": "מלכה אסתר ב״ר ראובן",
+      "aliases": [],
+      "birth": "1912",
+      "death": "1995",
+      "deathHe": "ו׳ כסלו תשנ״ו",
+      "findagraveDates": "1 Aug 1912 - 29 Nov 1995",
+      "findagraveUrl": "https://www.findagrave.com/memorial/20378820/margaret-schneier",
+      "plotId": "EM-G-004",
+      "photos": [
+        {
+          "photoId": "PH0293",
+          "driveId": "1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS",
+          "driveLink": "https://drive.google.com/file/d/1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0621",
+          "driveId": "1I7EM4HzTJP_2pxPEEvrWlsY61vhuWZWj",
+          "driveLink": "https://drive.google.com/file/d/1I7EM4HzTJP_2pxPEEvrWlsY61vhuWZWj/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1I7EM4HzTJP_2pxPEEvrWlsY61vhuWZWj&sz=w800",
+          "shows": "headstone front"
+        }
+      ]
+    },
+    {
+      "id": "P0465",
+      "nameEn": "Nathan Schneir",
+      "nameHe": "נחום בר׳ דוב בער וזאלף",
+      "aliases": [],
+      "birth": "1912",
+      "death": "1982",
+      "deathHe": "כ׳ שבועות תשמ״ב?",
+      "findagraveDates": "1912 - 1982",
+      "findagraveUrl": "https://www.findagrave.com/memorial/20429311/nathan-schneier",
+      "plotId": "EM-G-005",
+      "photos": [
+        {
+          "photoId": "PH0293",
+          "driveId": "1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS",
+          "driveLink": "https://drive.google.com/file/d/1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1JnykP_BG4rJ8Jxf-aEtHb83V8iPfx-sS&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0621",
+          "driveId": "1I7EM4HzTJP_2pxPEEvrWlsY61vhuWZWj",
+          "driveLink": "https://drive.google.com/file/d/1I7EM4HzTJP_2pxPEEvrWlsY61vhuWZWj/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1I7EM4HzTJP_2pxPEEvrWlsY61vhuWZWj&sz=w800",
+          "shows": "headstone front"
+        }
+      ]
+    },
+    {
+      "id": "P0543",
+      "nameEn": "Rose Stein",
+      "nameHe": "רחל רבקה בת ר׳ ראובן",
+      "aliases": [],
+      "birth": "1900",
+      "death": "1998",
+      "deathHe": "כ״א כסלו תשנ״ט",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-G-006",
+      "photos": [
+        {
+          "photoId": "PH0294",
+          "driveId": "1QMV1pqhX2PEJDqIxTZCq9jg0IPQ3dkkU",
+          "driveLink": "https://drive.google.com/file/d/1QMV1pqhX2PEJDqIxTZCq9jg0IPQ3dkkU/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1QMV1pqhX2PEJDqIxTZCq9jg0IPQ3dkkU&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0645",
+          "driveId": "1M7phXwPDzuyIoIC0gVc_TlBQPkCCXRu-",
+          "driveLink": "https://drive.google.com/file/d/1M7phXwPDzuyIoIC0gVc_TlBQPkCCXRu-/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1M7phXwPDzuyIoIC0gVc_TlBQPkCCXRu-&sz=w800",
+          "shows": "headstone front"
+        }
+      ]
+    },
+    {
+      "id": "P0539",
+      "nameEn": "Abe Stein",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-G-007",
+      "photos": [
+        {
+          "photoId": "PH0641",
+          "driveId": "1MI2KL12rFbm-whM6VQAWpXqfb_1WRfaf",
+          "driveLink": "https://drive.google.com/file/d/1MI2KL12rFbm-whM6VQAWpXqfb_1WRfaf/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MI2KL12rFbm-whM6VQAWpXqfb_1WRfaf&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0341",
+      "nameEn": "Max Merklin",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1905 - 1972",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117198281/max-merklin",
+      "plotId": "EM-G-008",
+      "photos": [
+        {
+          "photoId": "PH0296",
+          "driveId": "1FhV7yganSPMr1_vpCslhneFGpBOhVq8u",
+          "driveLink": "https://drive.google.com/file/d/1FhV7yganSPMr1_vpCslhneFGpBOhVq8u/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1FhV7yganSPMr1_vpCslhneFGpBOhVq8u&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0585",
+          "driveId": "1D4XC5MgyDa2FB9YOlsV1oEYQUYWdAk6N",
+          "driveLink": "https://drive.google.com/file/d/1D4XC5MgyDa2FB9YOlsV1oEYQUYWdAk6N/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1D4XC5MgyDa2FB9YOlsV1oEYQUYWdAk6N&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0338",
+      "nameEn": "Bessie Merklin",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-G-009",
+      "photos": []
+    },
+    {
+      "id": "P0087",
+      "nameEn": "Harry Davidson",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1888 - 1981",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117198229/harry-i-davidson",
+      "plotId": "EM-G-010",
+      "photos": [
+        {
+          "photoId": "PH0297",
+          "driveId": "1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql",
+          "driveLink": "https://drive.google.com/file/d/1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0505",
+          "driveId": "1-k9GMJXBAtFMMBwDDeKbrbB7_2jXxjRC",
+          "driveLink": "https://drive.google.com/file/d/1-k9GMJXBAtFMMBwDDeKbrbB7_2jXxjRC/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-k9GMJXBAtFMMBwDDeKbrbB7_2jXxjRC&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0088",
+      "nameEn": "Helen Davidson",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1903 - 2003",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117198179/helen-davidson",
+      "plotId": "EM-G-011",
+      "photos": [
+        {
+          "photoId": "PH0297",
+          "driveId": "1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql",
+          "driveLink": "https://drive.google.com/file/d/1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZnEA3N4IUz20eySsTsUJliQC_hfaMZql&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0505",
+          "driveId": "1-k9GMJXBAtFMMBwDDeKbrbB7_2jXxjRC",
+          "driveLink": "https://drive.google.com/file/d/1-k9GMJXBAtFMMBwDDeKbrbB7_2jXxjRC/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-k9GMJXBAtFMMBwDDeKbrbB7_2jXxjRC&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0544",
+      "nameEn": "Ruben Stein",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1862 - 1958",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117198116/ruben-stein",
+      "plotId": "EM-G-012",
+      "photos": [
+        {
+          "photoId": "PH0298",
+          "driveId": "1ASbDVigc5Dvqc6G-jU8C6IdIcJFM7YqW",
+          "driveLink": "https://drive.google.com/file/d/1ASbDVigc5Dvqc6G-jU8C6IdIcJFM7YqW/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ASbDVigc5Dvqc6G-jU8C6IdIcJFM7YqW&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0646",
+          "driveId": "1MDY8jVBBLYEhE6yqQl7iCigRRJpANqI4",
+          "driveLink": "https://drive.google.com/file/d/1MDY8jVBBLYEhE6yqQl7iCigRRJpANqI4/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1MDY8jVBBLYEhE6yqQl7iCigRRJpANqI4&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0598",
+      "nameEn": "Max Weinberger",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1888 - 1958",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197894/max-weinberger",
+      "plotId": "EM-G-013",
+      "photos": [
+        {
+          "photoId": "PH0299",
+          "driveId": "1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w",
+          "driveLink": "https://drive.google.com/file/d/1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0661",
+          "driveId": "1NpT3jxFZDjoWwiBfzW8ZUK32YifJaOGe",
+          "driveLink": "https://drive.google.com/file/d/1NpT3jxFZDjoWwiBfzW8ZUK32YifJaOGe/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NpT3jxFZDjoWwiBfzW8ZUK32YifJaOGe&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0595",
+      "nameEn": "Frieda Weinberger",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1896 - 1965",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197983/frieda-weinberger",
+      "plotId": "EM-G-014",
+      "photos": [
+        {
+          "photoId": "PH0299",
+          "driveId": "1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w",
+          "driveLink": "https://drive.google.com/file/d/1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1IdwoOcVi8dCpPPUtbRGEBDec8W0JoT5w&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0661",
+          "driveId": "1NpT3jxFZDjoWwiBfzW8ZUK32YifJaOGe",
+          "driveLink": "https://drive.google.com/file/d/1NpT3jxFZDjoWwiBfzW8ZUK32YifJaOGe/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1NpT3jxFZDjoWwiBfzW8ZUK32YifJaOGe&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0593",
+      "nameEn": "David Weinberger",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1917 - 1989",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197740/david-weinberger",
+      "plotId": "EM-G-015",
+      "photos": [
+        {
+          "photoId": "PH0300",
+          "driveId": "1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r",
+          "driveLink": "https://drive.google.com/file/d/1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0658",
+          "driveId": "1OU57cCLig2WixUI9_v454K4u_OfG-r4i",
+          "driveLink": "https://drive.google.com/file/d/1OU57cCLig2WixUI9_v454K4u_OfG-r4i/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1OU57cCLig2WixUI9_v454K4u_OfG-r4i&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0590",
+      "nameEn": "Anna Weinberger",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1922 - 1976",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197798/anna-weinberger",
+      "plotId": "EM-G-016",
+      "photos": [
+        {
+          "photoId": "PH0300",
+          "driveId": "1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r",
+          "driveLink": "https://drive.google.com/file/d/1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Gfbem_3yRqrm3xJVQODZVb89MQLKAm3r&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0658",
+          "driveId": "1OU57cCLig2WixUI9_v454K4u_OfG-r4i",
+          "driveLink": "https://drive.google.com/file/d/1OU57cCLig2WixUI9_v454K4u_OfG-r4i/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1OU57cCLig2WixUI9_v454K4u_OfG-r4i&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0570",
+      "nameEn": "Ida Taub",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1891 - 1961",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197610/ida-taub",
+      "plotId": "EM-G-017",
+      "photos": [
+        {
+          "photoId": "PH0301",
+          "driveId": "18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh",
+          "driveLink": "https://drive.google.com/file/d/18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0652",
+          "driveId": "1N9zwmuaLo8o3E_KnMAjwbnSdRW8_Qw1t",
+          "driveLink": "https://drive.google.com/file/d/1N9zwmuaLo8o3E_KnMAjwbnSdRW8_Qw1t/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1N9zwmuaLo8o3E_KnMAjwbnSdRW8_Qw1t&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0568",
+      "nameEn": "David Taub",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1883 - 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197562/david-taub",
+      "plotId": "EM-G-018",
+      "photos": [
+        {
+          "photoId": "PH0301",
+          "driveId": "18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh",
+          "driveLink": "https://drive.google.com/file/d/18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=18gtmDFQ6N0ZIiX9kK1S8Ql7kSmaIiXgh&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0652",
+          "driveId": "1N9zwmuaLo8o3E_KnMAjwbnSdRW8_Qw1t",
+          "driveLink": "https://drive.google.com/file/d/1N9zwmuaLo8o3E_KnMAjwbnSdRW8_Qw1t/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1N9zwmuaLo8o3E_KnMAjwbnSdRW8_Qw1t&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0164",
+      "nameEn": "Mary Gertz",
+      "nameHe": "מענדל פנחס בן פייוול",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "נפטר י״ב חשון תשפ״ו",
+      "findagraveDates": "1897 - 1992",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197511/mary-gertz",
+      "plotId": "EM-G-020",
+      "photos": [
+        {
+          "photoId": "PH0302",
+          "driveId": "17LZXfJSOQka9cJLdp63WVZ2nPF8M02io",
+          "driveLink": "https://drive.google.com/file/d/17LZXfJSOQka9cJLdp63WVZ2nPF8M02io/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=17LZXfJSOQka9cJLdp63WVZ2nPF8M02io&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0530",
+          "driveId": "13tX5es40UDFDsHUClke4axfOYJl_ltxC",
+          "driveLink": "https://drive.google.com/file/d/13tX5es40UDFDsHUClke4axfOYJl_ltxC/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=13tX5es40UDFDsHUClke4axfOYJl_ltxC&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0959",
+          "driveId": "1ZCsGlMBYMMNKTm-41Ys4CvE_dBNF6hLv",
+          "driveLink": "https://drive.google.com/file/d/1ZCsGlMBYMMNKTm-41Ys4CvE_dBNF6hLv/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1ZCsGlMBYMMNKTm-41Ys4CvE_dBNF6hLv&sz=w800",
+          "shows": "headstone design (PDF)"
+        }
+      ]
+    },
+    {
+      "id": "P0158",
+      "nameEn": "Abe Gertz",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1889 - 1963",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197465/abe-gertz",
+      "plotId": "EM-G-021",
+      "photos": [
+        {
+          "photoId": "PH0302",
+          "driveId": "17LZXfJSOQka9cJLdp63WVZ2nPF8M02io",
+          "driveLink": "https://drive.google.com/file/d/17LZXfJSOQka9cJLdp63WVZ2nPF8M02io/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=17LZXfJSOQka9cJLdp63WVZ2nPF8M02io&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0530",
+          "driveId": "13tX5es40UDFDsHUClke4axfOYJl_ltxC",
+          "driveLink": "https://drive.google.com/file/d/13tX5es40UDFDsHUClke4axfOYJl_ltxC/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=13tX5es40UDFDsHUClke4axfOYJl_ltxC&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0163",
+      "nameEn": "Lena Gertz",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1899 - 1986",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197397/lena-gertz",
+      "plotId": "EM-G-022",
+      "photos": [
+        {
+          "photoId": "PH0303",
+          "driveId": "1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91",
+          "driveLink": "https://drive.google.com/file/d/1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0531",
+          "driveId": "12sbhoefSPmtfpxDiIK1J1mRrf5lMUrtl",
+          "driveLink": "https://drive.google.com/file/d/12sbhoefSPmtfpxDiIK1J1mRrf5lMUrtl/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=12sbhoefSPmtfpxDiIK1J1mRrf5lMUrtl&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0159",
+      "nameEn": "Carl Gertz",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1894 - 1980",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197334/carl-gertz",
+      "plotId": "EM-G-023",
+      "photos": [
+        {
+          "photoId": "PH0303",
+          "driveId": "1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91",
+          "driveLink": "https://drive.google.com/file/d/1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1YNJC6j2Dm235MyYTZvvHljMGlMoNNn91&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0531",
+          "driveId": "12sbhoefSPmtfpxDiIK1J1mRrf5lMUrtl",
+          "driveLink": "https://drive.google.com/file/d/12sbhoefSPmtfpxDiIK1J1mRrf5lMUrtl/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=12sbhoefSPmtfpxDiIK1J1mRrf5lMUrtl&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0065",
+      "nameEn": "Jacob Cohen",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1854 - 1944",
+      "findagraveUrl": "https://www.findagrave.com/memorial/20460615/jacob-cohen",
+      "plotId": "EM-G-024",
+      "photos": [
+        {
+          "photoId": "PH0500",
+          "driveId": "1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP",
+          "driveLink": "https://drive.google.com/file/d/1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0073",
+      "nameEn": "Sonia Cohen",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1888 - 1988",
+      "findagraveUrl": "https://www.findagrave.com/memorial/20474043/sonia-r-cohen",
+      "plotId": "EM-G-025",
+      "photos": [
+        {
+          "photoId": "PH0304",
+          "driveId": "1sR4gF02f8JsNmwoI4MApQ0Knzy5il3RW",
+          "driveLink": "https://drive.google.com/file/d/1sR4gF02f8JsNmwoI4MApQ0Knzy5il3RW/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1sR4gF02f8JsNmwoI4MApQ0Knzy5il3RW&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0500",
+          "driveId": "1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP",
+          "driveLink": "https://drive.google.com/file/d/1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-lD24_9MIz3fqGzapyDHW1JSobusZ6TP&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0082",
+      "nameEn": "Philip Culiner",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1887 - 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197216/philip-culiner",
+      "plotId": "EM-G-026",
+      "photos": [
+        {
+          "photoId": "PH0305",
+          "driveId": "1k77mB8JnkOMYA19vKXzltAchBXTeWP0T",
+          "driveLink": "https://drive.google.com/file/d/1k77mB8JnkOMYA19vKXzltAchBXTeWP0T/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1k77mB8JnkOMYA19vKXzltAchBXTeWP0T&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0504",
+          "driveId": "1-6dB8dnCS00BdOjmGD7-sWKQfcwPoGbQ",
+          "driveLink": "https://drive.google.com/file/d/1-6dB8dnCS00BdOjmGD7-sWKQfcwPoGbQ/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1-6dB8dnCS00BdOjmGD7-sWKQfcwPoGbQ&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0166",
+      "nameEn": "Sam Gertz",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1887 - 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197145/sam-gertz",
+      "plotId": "EM-G-027",
+      "photos": [
+        {
+          "photoId": "PH0534",
+          "driveId": "15Q5cdiyAPm_UIt_4j5AQnRSBrieCkgQw",
+          "driveLink": "https://drive.google.com/file/d/15Q5cdiyAPm_UIt_4j5AQnRSBrieCkgQw/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=15Q5cdiyAPm_UIt_4j5AQnRSBrieCkgQw&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0167",
+      "nameEn": "Sam Gertz",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-G-028",
+      "photos": []
+    },
+    {
+      "id": "P0165",
+      "nameEn": "Riika Gertz",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1898 - 22 Jun 1988",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197075/rifka-gertz",
+      "plotId": "EM-G-029",
+      "photos": [
+        {
+          "photoId": "PH0307",
+          "driveId": "1Lc3PCTifdFJEbevOYPmbdQO0z70PFntw",
+          "driveLink": "https://drive.google.com/file/d/1Lc3PCTifdFJEbevOYPmbdQO0z70PFntw/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=1Lc3PCTifdFJEbevOYPmbdQO0z70PFntw&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        },
+        {
+          "photoId": "PH0533",
+          "driveId": "12qz-__NjdE0OvNjxqFsm8a34gLXk6DKD",
+          "driveLink": "https://drive.google.com/file/d/12qz-__NjdE0OvNjxqFsm8a34gLXk6DKD/view?usp=drivesdk",
+          "thumbnailUrl": "https://drive.google.com/thumbnail?id=12qz-__NjdE0OvNjxqFsm8a34gLXk6DKD&sz=w800",
+          "shows": "headstone front (assumed; not viewed)"
+        }
+      ]
+    },
+    {
+      "id": "P0121",
+      "nameEn": "Ben Engle",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-G-030",
+      "photos": []
+    },
+    {
+      "id": "P0122",
+      "nameEn": "Rose Engle",
+      "nameHe": "",
+      "aliases": [],
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "plotId": "EM-G-031",
+      "photos": []
+    }
+  ]
+}

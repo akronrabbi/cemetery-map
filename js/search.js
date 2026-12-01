@@ -25,19 +25,16 @@ export function fold(s) {
 }
 
 export function normalizePlotId(s) {
-  const m = String(s || "")
-    .trim()
-    .toUpperCase()
-    .match(/^([A-Z]+)\s*-?\s*0*(\d+)\s*-?\s*0*(\d+)$/);
-  if (!m) return String(s || "").trim().toUpperCase();
-  return `${m[1]}-${m[2].padStart(2, "0")}-${m[3].padStart(2, "0")}`;
+  const input = String(s || "").trim().toUpperCase();
+  const match = input.match(/^(?:([A-Z]+)[ -]+)?([A-Z])[ -]+0*(\d{1,3})$/);
+  if (!match) return input;
+  return `${match[1] || "EM"}-${match[2]}-${match[3].padStart(3, "0")}`;
 }
 
 function haystackForPerson(person) {
   const parts = [
     person.nameEn,
     person.nameHe,
-    person.plotId,
     person.id,
     ...(person.aliases || []),
   ];
@@ -50,6 +47,8 @@ export function searchIndex(index, rawQuery) {
 
   const folded = fold(q);
   const plotGuess = normalizePlotId(q);
+  const exact = index.plots.find(plot => plot.id === plotGuess);
+  if (exact) return { people: [], plots: [exact] };
   const people = [];
   const plots = [];
 

@@ -14,7 +14,4 @@ export const CEMETERY = {
  */
 export const CEMETERY_EMAIL = "REPLACE_ME@akronshul.com";
 
-export const SAMPLE_BANNER =
-  "Sample data - names and plots are placeholders, not real burials.";
-
 export const DATA_INDEX = "./data/index.json";

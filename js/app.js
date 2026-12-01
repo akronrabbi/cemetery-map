@@ -1,16 +1,9 @@
-import { CEMETERY, CEMETERY_EMAIL, SAMPLE_BANNER, DATA_INDEX } from "./config.js";
+import { CEMETERY_EMAIL, DATA_INDEX } from "./config.js";
 import { searchIndex, normalizePlotId } from "./search.js";
 
 const appEl = document.getElementById("app");
-const yearEl = document.getElementById("year");
-if (yearEl) yearEl.textContent = String(new Date().getFullYear());
-
 let index = null;
 const blockCache = new Map();
-
-function baseUrl() {
-  return `${location.pathname}${location.search ? "" : ""}`.replace(/\?.*$/, "");
-}
 
 function sharePersonUrl(id) {
   const url = new URL(location.href);
@@ -72,7 +65,8 @@ async function loadIndex() {
 async function loadBlock(id) {
   if (blockCache.has(id)) return blockCache.get(id);
   const meta = (index.blocks || []).find((b) => b.id === id);
-  const file = meta?.file || `data/blocks/${id}.json`;
+  if (meta?.status !== "active") throw new Error("This block map is unavailable.");
+  const file = meta.file;
   const res = await fetch(`./${file}`);
   if (!res.ok) throw new Error(`Could not load Block ${id}.`);
   const data = await res.json();
@@ -94,34 +88,19 @@ function dateLine(person) {
   if (birth && death) return `${birth} - ${death}`;
   if (death) return death;
   if (birth) return `Born ${birth}`;
-  return "";
+  return person.findagraveDates || "";
 }
 
-function initialsFor(person) {
-  const name = person.nameEn || "";
-  const m = name.match(/Sample\s+(.+?)\s+(\d+)$/i);
-  if (m) {
-    const words = m[1].split(/\s+/).filter(Boolean);
-    const letters = words.map((w) => w[0]).join("").slice(0, 2).toUpperCase();
-    return letters || "S";
-  }
-  const words = name.split(/\s+/).filter(Boolean);
-  return words.slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "S";
+function portrait(person) {
+  const words = person.nameEn.trim().split(/\s+/);
+  const initials = words[0][0] + (words.length > 1 ? words.at(-1)[0] : "");
+  const url = person.photos?.[0]?.thumbnailUrl || person.thumbnailUrl;
+  return `<div class="portrait"><span aria-hidden="true">${escapeHtml(initials)}</span>
+    ${url ? `<img hidden data-thumbnail="${escapeHtml(url)}" alt="Headstone at ${escapeHtml(person.plotId)}">` : ""}</div>`;
 }
 
-function monogramSvg(person) {
-  const initials = escapeHtml(initialsFor(person));
-  return `<div class="monogram" aria-hidden="true">
-    <svg viewBox="0 0 160 200" role="img">
-      <rect x="8" y="8" width="144" height="184" rx="4" fill="#efe8da" stroke="#8a8478" stroke-width="2"/>
-      <rect x="18" y="18" width="124" height="164" rx="2" fill="none" stroke="#c9c1b0" stroke-width="1"/>
-      <text x="80" y="112" text-anchor="middle" font-size="44" font-family="Frank Ruhl Libre, Source Serif 4, serif" fill="#5c574e">${initials}</text>
-    </svg>
-  </div>`;
-}
-
-function banner() {
-  return `<div class="sample-banner" role="note">${escapeHtml(SAMPLE_BANNER)}</div>`;
+function pilotNote() {
+  return `<p class="pilot-note">${escapeHtml(index.pilotNote)}</p>`;
 }
 
 function siteHeader(active) {
@@ -137,7 +116,6 @@ function siteHeader(active) {
     })
     .join("");
   return `
-    ${banner()}
     <header class="site-header">
       <div class="brand">
         <a href="#/" class="site-title">Anshe Sfard Cemetery</a>
@@ -146,10 +124,6 @@ function siteHeader(active) {
       <nav class="site-nav" aria-label="Primary">${links}</nav>
     </header>
   `;
-}
-
-function siteFooter() {
-  return "";
 }
 
 function askMailto(plotId) {
@@ -161,9 +135,9 @@ function askMailto(plotId) {
 function searchBox(value = "", autofocus = false) {
   return `
     <form class="search-form" role="search" action="#/" method="get">
-      <label class="search-label" for="q">Search by name</label>
+      <label class="search-label" for="q">Search cemetery records</label>
       <input id="q" name="q" class="search-input" type="search"
-        placeholder="English or Hebrew name"
+        placeholder="Name or plot ID" dir="auto"
         autocomplete="off" spellcheck="false"
         value="${escapeHtml(value)}"
         ${autofocus ? "autofocus" : ""} />
@@ -184,7 +158,7 @@ function renderSearchResults(results, q) {
   const plots = results.plots;
   if (!people.length && !plots.length) {
     box.hidden = false;
-    box.innerHTML = `<p class="empty">No matches for "${escapeHtml(q)}" in this sample.</p>`;
+    box.innerHTML = `<p class="empty">No matches for "${escapeHtml(q)}" in the pilot records.</p>`;
     return;
   }
   const peopleItems = people
@@ -202,7 +176,6 @@ function renderSearchResults(results, q) {
     })
     .join("");
   const plotItems = plots
-    .filter((pl) => !people.some((p) => p.plotId === pl.id))
     .map((pl) => {
       const label =
         pl.status === "reserved"
@@ -240,6 +213,8 @@ function bindSearch(initial = "") {
       const results = searchIndex(index, input.value);
       if (results.people.length === 1 && results.plots.length <= 1) {
         navigate(`#/p/${encodeURIComponent(results.people[0].id)}`);
+      } else if (!results.people.length && results.plots.length === 1) {
+        navigate(`#/plot/${results.plots[0].id}`);
       } else {
         run();
       }
@@ -249,45 +224,35 @@ function bindSearch(initial = "") {
 }
 
 function viewHome() {
-  const blockLinks = (index.blocks || [])
-    .map(
-      (b) =>
-        `<a class="text-link" href="#/block/${encodeURIComponent(b.id)}">${escapeHtml(b.label)}</a>
-         <span class="quiet"> (${b.plotCount} plots in this preview)</span>`
-    )
-    .join("");
-  return `
-    ${siteHeader("home")}
-    <section class="page home">
-      <p class="eyebrow">Find a grave</p>
-      <h1>Search the cemetery</h1>
-      <p class="lede">Look up a name in English or Hebrew. This preview uses sample names only, so that the design can be tried before the real inventory is ready.</p>
-      ${searchBox("", true)}
-      <p class="address">${escapeHtml(CEMETERY.address)}</p>
-      <p class="home-links">${blockLinks}. <a class="text-link" href="#/background">Background of the Cemetery</a>.</p>
-    </section>
-  `;
+  const { name, nameHe, address } = index.cemetery;
+  const active = index.blocks.find(block => block.status === "active");
+  return `${siteHeader("home")}
+    <main class="page home">
+      <div class="hero">
+        <p class="location">Akron, Ohio</p>
+        <h1>${escapeHtml(name)}</h1>
+        <p class="hero-he" lang="he" dir="rtl">${escapeHtml(nameHe)}</p>
+        ${searchBox()}
+        <p class="address">${escapeHtml(address)}</p>
+      </div>
+      <a class="atlas" href="#/block/${active.id}">
+        <span class="atlas-art" aria-hidden="true">${miniRows(active.rows, index.plots.filter(p => p.block === active.id))}</span>
+        <span><strong>Explore the block map</strong><small>${active.label} · ${active.rowsLabel} · ${active.plotCount} plots</small></span>
+        <span aria-hidden="true">→</span>
+      </a>
+      ${pilotNote()}
+    </main>`;
 }
 
 function viewBlocks() {
-  const cards = (index.blocks || [])
-    .map((b) => {
-      return `<a class="block-card" href="#/block/${encodeURIComponent(b.id)}">
-        <h2>${escapeHtml(b.label)}</h2>
-        <p>${b.plotCount} plots</p>
-        <p class="quiet">${b.occupied} occupied · ${b.open} open · ${b.reserved} reserved · ${b.unknown} unknown</p>
-      </a>`;
-    })
-    .join("");
-  return `
-    ${siteHeader("blocks")}
-    <section class="page">
-      <p class="eyebrow">Index</p>
-      <h1>Blocks</h1>
-      <p class="lede">This preview includes the pilot block only. Every plot has a stable ID, including open and reserved plots.</p>
-      <div class="block-grid">${cards}</div>
-    </section>
-  `;
+  const cards = index.blocks.map(block => {
+    const active = block.status === "active";
+    const tag = active ? "a" : "div";
+    return `<${tag} class="block-card"${active ? ` href="#/block/${block.id}"` : ""}>
+      <h2>${escapeHtml(block.label)}</h2><span>${active ? `${block.rowsLabel} · ${block.plotCount} plots →` : "Coming soon"}</span></${tag}>`;
+  }).join("");
+  return `${siteHeader("blocks")}<main class="page"><h1>Blocks</h1>
+    <div class="block-grid">${cards}</div>${pilotNote()}</main>`;
 }
 
 function legend() {
@@ -299,58 +264,43 @@ function legend() {
   </ul>`;
 }
 
-function viewBlock(block) {
-  const w = 64;
-  const h = 44;
-  const gap = 6;
-  const pad = 16;
-  const cols = block.cols;
-  const rows = block.rows;
-  const width = pad * 2 + cols * w + (cols - 1) * gap;
-  const height = pad * 2 + rows * h + (rows - 1) * gap + 28;
-
-  const cells = (block.plots || [])
-    .map((plot) => {
-      const c = plot.number - 1;
-      const r = plot.row - 1;
-      const x = pad + c * (w + gap);
-      const y = pad + 22 + r * (h + gap);
-      const href =
-        plot.status === "occupied" && plot.personId
-          ? `#/p/${encodeURIComponent(plot.personId)}`
-          : `#/plot/${encodeURIComponent(plot.id)}`;
-      const label = plot.status === "reserved" ? "Reserved" : plot.id;
-      return `<a href="${href}" class="plot-cell">
-        <rect class="plot ${escapeHtml(plot.status)}" x="${x}" y="${y}" width="${w}" height="${h}" rx="3"/>
-        <text x="${x + w / 2}" y="${y + h / 2 + 4}" text-anchor="middle">${escapeHtml(plot.id)}</text>
-      </a>`;
-    })
-    .join("");
-
-  const rowLabels = Array.from({ length: rows }, (_, i) => {
-    const y = pad + 22 + i * (h + gap) + h / 2 + 4;
-    return ""; // plot IDs already include the row
-  }).join("");
-
-  return `
-    ${siteHeader("block")}
-    <section class="page">
-      <p class="eyebrow"><a href="#/blocks">Blocks</a></p>
-      <h1>${escapeHtml(block.label)}</h1>
-      <p class="lede">Each square is a plot. Open plots can be browsed. Reserved plots are marked without a name. This grid is sample data.</p>
-      ${legend()}
-      <div class="map-stage" tabindex="0" aria-label="Block ${escapeHtml(block.id)} plot grid">
-        <svg class="plot-map" viewBox="0 0 ${width} ${height}" role="img" aria-label="Plots in ${escapeHtml(block.label)}">
-          ${cells}
-          ${rowLabels}
-        </svg>
-      </div>
-      <p class="map-hint">Swipe sideways to see the full row.</p>
-    </section>
-  `;
+function rowPlots(plots, row) {
+  return plots.filter(plot => plot.row === row).sort((a, b) => a.number - b.number);
 }
 
-function viewPerson(person) {
+function miniRows(rows, plots, selected) {
+  const cols = Math.max(...plots.map(plot => plot.number));
+  return rows.map(row => `<div class="mini-row" style="--cols:${cols}">
+    <span>${row}</span>${rowPlots(plots, row).map(plot =>
+      `<i class="stone ${plot.status}${plot.id === selected ? " selected" : ""}"></i>`).join("")}</div>`).join("");
+}
+
+function viewBlock(block) {
+  const rows = block.rows.map(row => {
+    const cells = rowPlots(block.plots, row).map(plot => {
+      const href = plot.status === "occupied" ? `#/p/${plot.personIds[0]}` : `#/plot/${plot.id}`;
+      return `<a class="stone ${plot.status}" href="${href}" aria-label="${plot.id}, ${statusLabel(plot.status)}">${plot.id}</a>`;
+    }).join("");
+    return `<section><h2>Row ${row}</h2><div class="strip">${cells}</div></section>`;
+  }).join("");
+  return `${siteHeader("block")}<main class="page map-page">
+    <p class="eyebrow"><a href="#/blocks">Blocks</a></p><h1>${block.label}</h1>
+    ${legend()}<p class="map-hint">Scroll sideways to see the full row.</p>
+    <div class="map-stage" role="region" tabindex="0" aria-label="Map of ${block.label}">${rows}</div>${pilotNote()}</main>`;
+}
+
+function breadcrumb(plot) {
+  return `<nav class="breadcrumb" aria-label="Plot location"><a href="#/blocks">Blocks</a> /
+    <a href="#/block/${plot.block}">Block ${plot.block}</a> / <a href="#/plot/${plot.id}">${plot.id}</a></nav>`;
+}
+
+function primaryRecord(block, plot, requestedId) {
+  const records = plot.personIds.map(id => block.people.find(person => person.id === id));
+  if (plot.id === "EM-G-003") return records.reduce((a, b) => a.nameEn.length >= b.nameEn.length ? a : b);
+  return records.find(person => person.id === requestedId) || records[0];
+}
+
+function viewPerson(person, plot, block, requestedId) {
   const dates = dateLine(person);
   const heDate = person.deathHe
     ? `<p class="he-date" lang="he" dir="rtl">${escapeHtml(person.deathHe)}</p>`
@@ -358,26 +308,28 @@ function viewPerson(person) {
   const heName = person.nameHe
     ? `<p class="person-he" lang="he" dir="rtl">${escapeHtml(person.nameHe)}</p>`
     : "";
-  const share = sharePersonUrl(person.id);
+  const share = sharePersonUrl(requestedId);
   return `
     ${siteHeader("person")}
     <article class="page card-page">
-      <p class="eyebrow"><a href="#/block/${encodeURIComponent((person.plotId || "A").split("-")[0])}">${escapeHtml(person.plotId || "")}</a></p>
+      ${breadcrumb(plot)}
       <div class="person-layout">
-        ${monogramSvg(person)}
+        ${portrait(person)}
         <div class="person-body">
           <h1>${escapeHtml(person.nameEn)}</h1>
           ${heName}
           ${dates ? `<p class="dates">${escapeHtml(dates)}</p>` : ""}
           ${heDate}
-          <p class="plot-ref">Plot <a href="#/plot/${encodeURIComponent(person.plotId)}">${escapeHtml(person.plotId)}</a></p>
+          ${person.findagraveUrl ? `<p><a class="fag-link" href="${escapeHtml(person.findagraveUrl)}" rel="noopener noreferrer">Find a Grave</a></p>` : ""}
+          ${plot.id === "EM-G-003" ? '<p class="quiet">The records for this plot are still being checked.</p>' : ""}
+          <figure class="mini"><figcaption>Block ${plot.block} · Plot ${plot.id}</figcaption>
+            <div aria-hidden="true">${miniRows(block.rows, block.plots, plot.id)}</div></figure>
           <div class="share">
             <label for="share-url">Share link</label>
             <div class="share-row">
               <input id="share-url" type="text" readonly value="${escapeHtml(share)}" />
               <button type="button" class="btn" data-copy="${escapeHtml(share)}">Copy link</button>
             </div>
-            <p class="quiet">You can also open this card with ?p=${escapeHtml(person.id)}</p>
           </div>
         </div>
       </div>
@@ -385,13 +337,7 @@ function viewPerson(person) {
   `;
 }
 
-function viewPlot(plot) {
-  const blockId = plot.block || plot.id.split("-")[0];
-  if (plot.status === "occupied" && plot.personId) {
-    const person = personById(plot.personId);
-    if (person) return viewPerson(person);
-  }
-
+function viewPlot(plot, block) {
   let body = "";
   if (plot.status === "open") {
     body = `
@@ -401,6 +347,11 @@ function viewPlot(plot) {
       <p><a class="btn btn-primary" href="${askMailto(plot.id)}">Ask about this plot</a></p>
       <p class="quiet">The contact address is a placeholder until the shul email is set.</p>
     `;
+  } else if (plot.status === "occupied") {
+    const person = primaryRecord(block, plot);
+    body = `<h1>${escapeHtml(person.nameEn)}</h1><p>Occupied · ${plot.id}</p>
+      <p><a href="#/p/${person.id}">View person record</a></p>
+      ${plot.id === "EM-G-003" ? '<p class="quiet">The records for this plot are still being checked.</p>' : ""}`;
   } else if (plot.status === "reserved") {
     body = `
       <h1>Reserved</h1>
@@ -411,14 +362,14 @@ function viewPlot(plot) {
     body = `
       <h1>Plot ${escapeHtml(plot.id)}</h1>
       <p class="status-pill unknown">Unknown</p>
-      <p class="lede">This plot is in the sample map, but its status has not been confirmed.</p>
+      <p class="lede">The status of this plot is still being checked.</p>
     `;
   }
 
   return `
     ${siteHeader("plot")}
     <article class="page card-page">
-      <p class="eyebrow"><a href="#/block/${encodeURIComponent(blockId)}">Block ${escapeHtml(blockId)}</a></p>
+      ${breadcrumb(plot)}
       ${body}
     </article>
   `;
@@ -442,7 +393,6 @@ function viewBackground() {
   return `
     ${siteHeader("background")}
     <article class="page prose">
-      <p class="eyebrow">About this ground</p>
       <h1>Background of the Cemetery</h1>
       ${BACKGROUND_HTML}
     </article>
@@ -461,6 +411,12 @@ function viewError(message) {
 }
 
 function bindPage() {
+  const img = appEl.querySelector("[data-thumbnail]");
+  if (img) {
+    img.onload = () => { img.hidden = false; };
+    img.onerror = () => img.remove();
+    img.src = img.dataset.thumbnail;
+  }
   const copyBtn = document.querySelector("[data-copy]");
   if (copyBtn) {
     copyBtn.addEventListener("click", async () => {
@@ -483,7 +439,9 @@ function bindPage() {
   bindSearch();
 }
 
+let revision = 0;
 async function render() {
+  const current = ++revision;
   if (!appEl) return;
   try {
     await loadIndex();
@@ -496,24 +454,31 @@ async function render() {
       html = viewBlock(block);
     } else if (route.name === "person") {
       const person = personById(route.id);
-      html = person ? viewPerson(person) : viewError("That sample person was not found.");
+      if (person) {
+        const plot = plotById(person.plotId);
+        const block = await loadBlock(plot.block);
+        html = viewPerson(primaryRecord(block, plot, person.id), plot, block, person.id);
+      } else html = viewError("That person was not found.");
     } else if (route.name === "plot") {
       const plot = plotById(route.id);
-      html = plot ? viewPlot(plot) : viewError("That plot was not found.");
+      html = plot ? viewPlot(plot, await loadBlock(plot.block)) : viewError("That plot was not found.");
     } else if (route.name === "background") html = viewBackground();
     else html = viewHome();
 
+    if (current !== revision) return;
     appEl.innerHTML = html;
     bindPage();
     window.scrollTo(0, 0);
   } catch (err) {
+    if (current !== revision) return;
     appEl.innerHTML = viewError(err.message || "The preview could not be loaded.");
     console.error(err);
   }
 }
 
-window.addEventListener("hashchange", render);
-document.documentElement.classList.add("js-ready");
 const fallback = document.querySelector(".nojs-fallback");
 if (fallback) fallback.hidden = true;
+window.addEventListener("hashchange", render);
+const personParam = new URLSearchParams(location.search).get("p");
+if (personParam) history.replaceState(null, "", `${location.pathname}#/p/${encodeURIComponent(personParam)}`);
 render();
