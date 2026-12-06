@@ -26,9 +26,8 @@ export function fold(s) {
 
 export function normalizePlotId(s) {
   const input = String(s || "").trim().toUpperCase();
-  const match = input.match(/^(?:([A-Z]+)[ -]+)?([A-Z])[ -]+0*(\d{1,3})$/);
-  if (!match) return input;
-  return `${match[1] || "EM"}-${match[2]}-${match[3].padStart(3, "0")}`;
+  const match = input.match(/^([123])[ -]+([A-M])[ -]+0*(\d+)([A-Z]?)$/);
+  return match ? `${match[1]}-${match[2]}-${Number(match[3])}${match[4]}` : input;
 }
 
 function haystackForPerson(person) {

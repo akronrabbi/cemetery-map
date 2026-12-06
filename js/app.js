@@ -28,8 +28,8 @@ function parseRoute() {
   const parts = path.split("/").filter(Boolean);
 
   if (parts.length === 0 || parts[0] === "home") return { name: "home" };
-  if (parts[0] === "blocks") return { name: "blocks" };
-  if (parts[0] === "block" && parts[1]) return { name: "block", id: parts[1], focus: new URLSearchParams(raw.split("?")[1]).get("focus") };
+  if (parts[0] === "sections") return { name: "sections" };
+  if (parts[0] === "section" && parts[1]) return { name: "section", id: parts[1], focus: new URLSearchParams(raw.split("?")[1]).get("focus") };
   if (parts[0] === "p" && parts[1]) return { name: "person", id: decodeURIComponent(parts[1]) };
   if (parts[0] === "plot" && parts[1]) return { name: "plot", id: decodeURIComponent(parts[1]) };
   if (parts[0] === "background") return { name: "background" };
@@ -46,7 +46,7 @@ function escapeHtml(s) {
 }
 
 function personById(id) {
-  return (index.people || []).find((p) => p.id === id) || null;
+  return (index.people || []).find((p) => p.plotId === id) || null;
 }
 
 function plotById(id) {
@@ -62,13 +62,13 @@ async function loadIndex() {
   return index;
 }
 
-async function loadBlock(id) {
+async function loadSection(id) {
   if (blockCache.has(id)) return blockCache.get(id);
-  const meta = (index.blocks || []).find((b) => b.id === id);
-  if (meta?.status !== "active") throw new Error("This block map is unavailable.");
+  const meta = (index.sections || []).find((b) => b.id === id);
+  if (meta?.status !== "active") throw new Error("This section map is unavailable.");
   const file = meta.file;
   const res = await fetch(`./${file}`);
-  if (!res.ok) throw new Error(`Could not load Block ${id}.`);
+  if (!res.ok) throw new Error(`Could not load Section ${id}.`);
   const data = await res.json();
   blockCache.set(id, data);
   return data;
@@ -106,12 +106,12 @@ function pilotNote() {
 function siteHeader(active) {
   const nav = [
     ["#/", "Home", "home"],
-    ["#/blocks", "Blocks", "blocks"],
+    ["#/sections", "Sections", "sections"],
     ["#/background", "Background", "background"],
   ];
   const links = nav
     .map(([href, label, key]) => {
-      const isActive = active === key || (key === "blocks" && active === "block");
+      const isActive = active === key || (key === "sections" && active === "section");
       return `<a href="${href}"${isActive ? ' aria-current="page"' : ""}>${label}</a>`;
     })
     .join("");
@@ -168,7 +168,7 @@ function renderSearchResults(results, q) {
         ? `<span class="he" lang="he" dir="rtl">${escapeHtml(p.nameHe)}</span>`
         : "";
       return `<li>
-        <a href="#/p/${encodeURIComponent(p.id)}">
+        <a href="#/p/${encodeURIComponent(p.plotId)}">
           <span class="result-name">${escapeHtml(p.nameEn)} ${he}</span>
           <span class="result-meta">${escapeHtml(p.plotId)}${dates ? " · " + escapeHtml(dates) : ""}</span>
         </a>
@@ -212,7 +212,7 @@ function bindSearch(initial = "") {
       e.preventDefault();
       const results = searchIndex(index, input.value);
       if (results.people.length === 1 && results.plots.length <= 1) {
-        navigate(`#/p/${encodeURIComponent(results.people[0].id)}`);
+        navigate(`#/p/${encodeURIComponent(results.people[0].plotId)}`);
       } else if (!results.people.length && results.plots.length === 1) {
         navigate(`#/plot/${results.plots[0].id}`);
       } else {
@@ -225,7 +225,7 @@ function bindSearch(initial = "") {
 
 function viewHome() {
   const { name, nameHe, address } = index.cemetery;
-  const active = index.blocks.find(block => block.status === "active");
+  const active = index.sections.find(block => block.status === "active");
   return `${siteHeader("home")}
     <main class="page home">
       <div class="hero">
@@ -235,9 +235,9 @@ function viewHome() {
         ${searchBox()}
         <p class="address">${escapeHtml(address)}</p>
       </div>
-      <a class="atlas" href="#/block/${active.id}">
+      <a class="atlas" href="#/section/${active.id}">
         ${thumbnail(active)}
-        <span><strong>Explore the block map</strong><small>${active.label} · ${active.rowsLabel} · ${active.plotCount} plots</small></span>
+        <span><strong>Explore the section map</strong><small>${active.label} · ${active.columnsLabel} · ${active.plotCount} plots</small></span>
         <span aria-hidden="true">→</span>
       </a>
       ${pilotNote()}
@@ -245,18 +245,18 @@ function viewHome() {
 }
 
 function thumbnail(block) {
-  const plots = index.plots.filter(plot => plot.block === block.id);
-  return `<div class="atlas-art" aria-hidden="true">${miniRows(block.rows, plots)}</div>`;
+  const plots = index.plots.filter(plot => plot.section === block.id);
+  return `<div class="atlas-art" aria-hidden="true">${miniRows(block.columns, plots)}</div>`;
 }
 
-function viewBlocks() {
-  const cards = index.blocks.map(block => {
+function viewSections() {
+  const cards = index.sections.map(block => {
     const active = block.status === "active";
     const tag = active ? "a" : "div";
-    return `<${tag} class="block-card"${active ? ` href="#/block/${block.id}"` : ""}>
-      ${active ? thumbnail(block) : ""}<h2>${escapeHtml(block.label)}</h2><span>${active ? `${block.rowsLabel} · ${block.plotCount} plots →` : "Coming soon"}</span></${tag}>`;
+    return `<${tag} class="block-card"${active ? ` href="#/section/${block.id}"` : ""}>
+      ${active ? thumbnail(block) : ""}<h2>${escapeHtml(block.label)}</h2><span>${active ? `${block.columnsLabel} · ${block.plotCount} plots →` : "Coming soon"}</span></${tag}>`;
   }).join("");
-  return `${siteHeader("blocks")}<main class="page"><h1>Blocks</h1>
+  return `${siteHeader("sections")}<main class="page"><h1>Sections</h1>
     <div class="block-grid">${cards}</div>${pilotNote()}</main>`;
 }
 
@@ -270,67 +270,43 @@ function legend() {
 }
 
 function rowPlots(plots, row) {
-  return plots.filter(plot => plot.row === row).sort((a, b) => a.number - b.number);
+  return plots.filter(plot => plot.column === row).sort((a, b) => a.number - b.number);
 }
 
 function miniRows(rows, plots, selected) {
-  const cols = Math.max(...plots.map(plot => plot.number));
-  return rows.map(row => `<div class="mini-row" style="--cols:${cols}">
-    <span>${row}</span>${rowPlots(plots, row).map(plot =>
-      `<i class="stone ${plot.status}${plot.id === selected ? " selected" : ""}"></i>`).join("")}</div>`).join("");
+  return `<div class="mini-columns">${rows.map(column =>
+    `<div class="mini-column"><span>${column}</span>${rowPlots(plots, column).map(plot =>
+      `<i class="stone ${plot.status}${plot.id === selected ? " selected" : ""}"></i>`).join("")}</div>`
+  ).join("")}</div>`;
 }
 
-function mapStage(block) {
-  const cols = Math.max(...block.plots.map(plot => plot.number));
-  const ticks = Array.from({ length: cols }, (_, i) => i + 1)
-    .filter(n => n === 1 || n % 5 === 0 || n === cols)
-    .map(n => `<span style="grid-column:plot ${n}">${n}</span>`).join("");
-  const rows = block.rows.map((row, i) => {
-    const plots = rowPlots(block.plots, row);
+function mapStage(section) {
+  const columns = section.columns.map((column, i) => {
+    const plots = rowPlots(section.plots, column);
     const cells = plots.map((plot, j) => {
-      const href = plot.status === "occupied"
-        ? `#/p/${primaryRecord(block, plot).id}` : `#/plot/${plot.id}`;
-      return `<a class="stone ${plot.status}" href="${href}" data-plot="${plot.id}" data-number="${plot.number}"
-        style="grid-column:plot ${plot.number}" tabindex="${i === 0 && j === 0 ? 0 : -1}"
+      const route = plot.personIds.length ? "p" : "plot";
+      return `<a class="stone ${plot.status}" href="#/${route}/${plot.id}" data-plot="${plot.id}"
+        data-number="${plot.number}" tabindex="${i === 0 && j === 0 ? 0 : -1}"
         aria-label="${plot.id}, ${statusLabel(plot.status)}">${plot.number}</a>`;
     }).join("");
-    return `<div class="map-row" role="group" aria-label="Row ${row}, ${plots.length} plots" style="--row:${i + 1}">
-      <div class="map-row-label" aria-hidden="true">${row}<small>${plots.length} plots</small></div>
-      <span class="map-baseline" aria-hidden="true" style="grid-column:plot 1 / span ${plots.at(-1).number}"></span>
-      ${cells}</div>`;
+    return `<div class="map-column" role="group" aria-label="Column ${column}">
+      <strong>Column ${column}</strong>${cells}</div>`;
   }).join("");
-  return `${legend()}<p class="map-hint">Tap a plot to open it.</p>
-    <p class="map-hint">Scroll sideways to see the full row.</p>
-    <div class="map-panel"><p class="map-caption">${block.label} · ${block.subtitle}</p>
-      <div class="map-scroll" role="region" tabindex="0" aria-label="Map of ${block.label}, ${block.subtitle.replace(/^Rows/, "rows")}">
-        <div class="map-stage" style="--cols:${cols};--rows:${block.rows.length}">
-          <div class="map-ruler" aria-hidden="true">${ticks}</div>${rows}
-        </div>
-      </div>
-    </div>
-    <p class="map-hint">Rotated from the paper map: row ${block.rows[0]} on top, plot 1 at the left.</p>`;
+  return `${legend()}<p class="map-hint">Plot 1 is at the bottom of each column. Select a plot to open its record.</p>
+    <div class="map-panel"><div class="map-scroll" role="region" aria-label="Section 2, columns E-G">
+      <div class="map-stage">${columns}</div></div></div>`;
 }
 
-function viewBlock(block) {
-  return `${siteHeader("block")}<main class="page map-page">
-    <nav class="breadcrumb" aria-label="Block location"><a href="#/blocks">Blocks</a> /
+function viewSection(block) {
+  return `${siteHeader("section")}<main class="page map-page">
+    <nav class="breadcrumb" aria-label="Section location"><a href="#/sections">Sections</a> /
       <span aria-current="page">${block.label}</span></nav><h1>${block.label}</h1>
     ${mapStage(block)}${pilotNote()}</main>`;
 }
 
-let mapResizeObserver;
-
 function bindMap(focusId) {
   const scroller = appEl.querySelector(".map-scroll");
-  if (!scroller) return;
-  const panel = scroller.parentElement;
-  const updateFade = () => panel.classList.toggle("has-more",
-    scroller.scrollLeft + scroller.clientWidth < scroller.scrollWidth - 1);
-  scroller.addEventListener("scroll", updateFade, { passive: true });
-  updateFade();
-  mapResizeObserver = new ResizeObserver(updateFade);
-  mapResizeObserver.observe(scroller);
-  const groups = [...scroller.querySelectorAll(".map-row")];
+  const groups = [...scroller.querySelectorAll(".map-column")];
   const stones = groups.map(group => [...group.querySelectorAll("a")]);
   let current = stones[0][0];
   function select(link) {
@@ -353,19 +329,19 @@ function bindMap(focusId) {
   });
   scroller.addEventListener("keydown", event => {
     if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    const row = groups.indexOf(event.target.closest(".map-row"));
+    const row = groups.indexOf(event.target.closest(".map-column"));
     if (row < 0) return;
     const links = stones[row];
     const col = links.indexOf(event.target);
     let next;
     switch (event.key) {
-      case "ArrowLeft": next = links[Math.max(0, col - 1)]; break;
-      case "ArrowRight": next = links[Math.min(links.length - 1, col + 1)]; break;
+      case "ArrowDown": next = links[Math.max(0, col - 1)]; break;
+      case "ArrowUp": next = links[Math.min(links.length - 1, col + 1)]; break;
       case "Home": next = links[0]; break;
       case "End": next = links.at(-1); break;
-      case "ArrowUp":
-      case "ArrowDown": {
-        const adjacent = stones[row + (event.key === "ArrowUp" ? -1 : 1)];
+      case "ArrowLeft":
+      case "ArrowRight": {
+        const adjacent = stones[row + (event.key === "ArrowLeft" ? -1 : 1)];
         next = adjacent?.find(link => link.dataset.number === current.dataset.number)
           ?? adjacent?.at(-1) ?? current;
         break;
@@ -383,16 +359,16 @@ function bindMap(focusId) {
   });
   const target = stones.flat().find(link => link.dataset.plot === focusId);
   if (target) focus(target);
+  else scroller.scrollTop = scroller.scrollHeight;
 }
 
 function breadcrumb(plot) {
-  return `<nav class="breadcrumb" aria-label="Plot location"><a href="#/blocks">Blocks</a> /
-    <a href="#/block/${plot.block}?focus=${plot.id}">Block ${plot.block}</a> / <a href="#/plot/${plot.id}">${plot.id}</a></nav>`;
+  return `<nav class="breadcrumb" aria-label="Plot location"><a href="#/sections">Sections</a> /
+    <a href="#/section/${plot.section}?focus=${plot.id}">Section ${plot.section}</a> / <a href="#/plot/${plot.id}">${plot.id}</a></nav>`;
 }
 
 function primaryRecord(block, plot, requestedId) {
   const records = plot.personIds.map(id => block.people.find(person => person.id === id));
-  if (plot.id === "EM-G-003") return records.reduce((a, b) => a.nameEn.length >= b.nameEn.length ? a : b);
   return records.find(person => person.id === requestedId) || records[0];
 }
 
@@ -405,7 +381,7 @@ function viewPerson(person, plot, block, requestedId) {
   const heName = person.nameHe
     ? `<p class="person-he" lang="he" dir="rtl">${escapeHtml(person.nameHe)}</p>`
     : "";
-  const share = sharePersonUrl(requestedId);
+  const share = sharePersonUrl(plot.id);
   return `
     ${siteHeader("person")}
     <article class="page card-page">
@@ -419,8 +395,8 @@ function viewPerson(person, plot, block, requestedId) {
           ${heDate}
           <p class="writeup" dir="auto">${escapeHtml(person.writeup)}</p>
           ${person.findagraveUrl ? `<p><a class="fag-link" href="${escapeHtml(person.findagraveUrl)}" rel="noopener noreferrer">Find a Grave</a></p>` : ""}
-          <figure class="mini"><figcaption>Block ${plot.block} · Plot ${plot.id}</figcaption>
-            <div aria-hidden="true">${miniRows(block.rows, block.plots, plot.id)}</div></figure>
+          <figure class="mini"><figcaption>Section ${plot.section} · Column ${plot.column} · Plot ${plot.id}</figcaption>
+            <div aria-hidden="true">${miniRows(block.columns, block.plots, plot.id)}</div></figure>
           <div class="share">
             <label for="share-url">Share link</label>
             <div class="share-row">
@@ -446,8 +422,8 @@ function viewPlot(plot, block) {
   } else if (plot.status === "occupied") {
     const person = primaryRecord(block, plot);
     body = `<h1>${escapeHtml(person.nameEn)}</h1><p>Occupied · ${plot.id}</p>
-      <p><a href="#/p/${person.id}">View person record</a></p>
-      ${plot.id === "EM-G-003" ? '<p class="quiet">The records for this plot are still being checked.</p>' : ""}`;
+      <p><a href="#/p/${plot.id}">View person record</a></p>
+`;
   } else if (plot.status === "reserved") {
     body = `
       <h1>Reserved</h1>
@@ -507,7 +483,7 @@ function viewError(message) {
 }
 
 function bindPage(route) {
-  if (route.name === "block") bindMap(route.focus);
+  if (route.name === "section") bindMap(route.focus);
   const img = appEl.querySelector("[data-local-photo]");
   if (img) {
     img.onload = () => { img.hidden = false; };
@@ -545,25 +521,24 @@ async function render() {
     const route = parseRoute();
     let html = "";
     if (route.name === "home") html = viewHome();
-    else if (route.name === "blocks") html = viewBlocks();
-    else if (route.name === "block") {
-      const block = await loadBlock(route.id);
-      html = viewBlock(block);
+    else if (route.name === "sections") html = viewSections();
+    else if (route.name === "section") {
+      const block = await loadSection(route.id);
+      html = viewSection(block);
     } else if (route.name === "person") {
       const person = personById(route.id);
       if (person) {
         const plot = plotById(person.plotId);
-        const block = await loadBlock(plot.block);
+        const block = await loadSection(plot.section);
         html = viewPerson(primaryRecord(block, plot, person.id), plot, block, person.id);
       } else html = viewError("That person was not found.");
     } else if (route.name === "plot") {
       const plot = plotById(route.id);
-      html = plot ? viewPlot(plot, await loadBlock(plot.block)) : viewError("That plot was not found.");
+      html = plot ? viewPlot(plot, await loadSection(plot.section)) : viewError("That plot was not found.");
     } else if (route.name === "background") html = viewBackground();
     else html = viewHome();
 
     if (current !== revision) return;
-    mapResizeObserver?.disconnect();
     appEl.innerHTML = html;
     window.scrollTo({ top: 0, behavior: "instant" });
     bindPage(route);

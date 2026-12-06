@@ -1,0 +1,2079 @@
+{
+  "id": "2",
+  "label": "Section 2",
+  "subtitle": "Columns E-G",
+  "columns": [
+    "G",
+    "F",
+    "E"
+  ],
+  "plotOrigin": "bottom",
+  "plots": [
+    {
+      "id": "2-E-1",
+      "section": "2",
+      "column": "E",
+      "number": 1,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-E-2",
+      "section": "2",
+      "column": "E",
+      "number": 2,
+      "status": "occupied",
+      "personIds": [
+        "P0449"
+      ]
+    },
+    {
+      "id": "2-E-3",
+      "section": "2",
+      "column": "E",
+      "number": 3,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "2-E-4",
+      "section": "2",
+      "column": "E",
+      "number": 4,
+      "status": "occupied",
+      "personIds": [
+        "P0480"
+      ]
+    },
+    {
+      "id": "2-E-5",
+      "section": "2",
+      "column": "E",
+      "number": 5,
+      "status": "occupied",
+      "personIds": [
+        "P0478"
+      ]
+    },
+    {
+      "id": "2-E-6",
+      "section": "2",
+      "column": "E",
+      "number": 6,
+      "status": "occupied",
+      "personIds": [
+        "P0479"
+      ]
+    },
+    {
+      "id": "2-E-7",
+      "section": "2",
+      "column": "E",
+      "number": 7,
+      "status": "occupied",
+      "personIds": [
+        "P0198"
+      ]
+    },
+    {
+      "id": "2-E-8",
+      "section": "2",
+      "column": "E",
+      "number": 8,
+      "status": "occupied",
+      "personIds": [
+        "P0199"
+      ]
+    },
+    {
+      "id": "2-E-9",
+      "section": "2",
+      "column": "E",
+      "number": 9,
+      "status": "occupied",
+      "personIds": [
+        "P0113"
+      ]
+    },
+    {
+      "id": "2-E-10",
+      "section": "2",
+      "column": "E",
+      "number": 10,
+      "status": "occupied",
+      "personIds": [
+        "P0108"
+      ]
+    },
+    {
+      "id": "2-E-11",
+      "section": "2",
+      "column": "E",
+      "number": 11,
+      "status": "occupied",
+      "personIds": [
+        "P0596"
+      ]
+    },
+    {
+      "id": "2-E-12",
+      "section": "2",
+      "column": "E",
+      "number": 12,
+      "status": "occupied",
+      "personIds": [
+        "P0594"
+      ]
+    },
+    {
+      "id": "2-E-13",
+      "section": "2",
+      "column": "E",
+      "number": 13,
+      "status": "occupied",
+      "personIds": [
+        "P0096"
+      ]
+    },
+    {
+      "id": "2-E-14",
+      "section": "2",
+      "column": "E",
+      "number": 14,
+      "status": "occupied",
+      "personIds": [
+        "P0242"
+      ]
+    },
+    {
+      "id": "2-E-15",
+      "section": "2",
+      "column": "E",
+      "number": 15,
+      "status": "occupied",
+      "personIds": [
+        "P0243"
+      ]
+    },
+    {
+      "id": "2-E-16",
+      "section": "2",
+      "column": "E",
+      "number": 16,
+      "status": "occupied",
+      "personIds": [
+        "P0460"
+      ]
+    },
+    {
+      "id": "2-E-17",
+      "section": "2",
+      "column": "E",
+      "number": 17,
+      "status": "occupied",
+      "personIds": [
+        "P0484"
+      ]
+    },
+    {
+      "id": "2-E-18",
+      "section": "2",
+      "column": "E",
+      "number": 18,
+      "status": "occupied",
+      "personIds": [
+        "P0487"
+      ]
+    },
+    {
+      "id": "2-E-19",
+      "section": "2",
+      "column": "E",
+      "number": 19,
+      "status": "occupied",
+      "personIds": [
+        "P0485"
+      ]
+    },
+    {
+      "id": "2-E-20",
+      "section": "2",
+      "column": "E",
+      "number": 20,
+      "status": "occupied",
+      "personIds": [
+        "P0523"
+      ]
+    },
+    {
+      "id": "2-E-21",
+      "section": "2",
+      "column": "E",
+      "number": 21,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "2-E-22",
+      "section": "2",
+      "column": "E",
+      "number": 22,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "2-E-23",
+      "section": "2",
+      "column": "E",
+      "number": 23,
+      "status": "occupied",
+      "personIds": [
+        "P0552"
+      ]
+    },
+    {
+      "id": "2-E-24",
+      "section": "2",
+      "column": "E",
+      "number": 24,
+      "status": "occupied",
+      "personIds": [
+        "P0553"
+      ]
+    },
+    {
+      "id": "2-E-25",
+      "section": "2",
+      "column": "E",
+      "number": 25,
+      "status": "occupied",
+      "personIds": [
+        "P0214"
+      ]
+    },
+    {
+      "id": "2-E-26",
+      "section": "2",
+      "column": "E",
+      "number": 26,
+      "status": "occupied",
+      "personIds": [
+        "P0216"
+      ]
+    },
+    {
+      "id": "2-E-27",
+      "section": "2",
+      "column": "E",
+      "number": 27,
+      "status": "occupied",
+      "personIds": [
+        "P0409"
+      ]
+    },
+    {
+      "id": "2-E-28",
+      "section": "2",
+      "column": "E",
+      "number": 28,
+      "status": "occupied",
+      "personIds": [
+        "P0408"
+      ]
+    },
+    {
+      "id": "2-E-29",
+      "section": "2",
+      "column": "E",
+      "number": 29,
+      "status": "occupied",
+      "personIds": [
+        "P0126"
+      ]
+    },
+    {
+      "id": "2-E-30",
+      "section": "2",
+      "column": "E",
+      "number": 30,
+      "status": "occupied",
+      "personIds": [
+        "P0407"
+      ]
+    },
+    {
+      "id": "2-E-31",
+      "section": "2",
+      "column": "E",
+      "number": 31,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-E-32",
+      "section": "2",
+      "column": "E",
+      "number": 32,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-E-33",
+      "section": "2",
+      "column": "E",
+      "number": 33,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-F-1",
+      "section": "2",
+      "column": "F",
+      "number": 1,
+      "status": "occupied",
+      "personIds": [
+        "P0210"
+      ]
+    },
+    {
+      "id": "2-F-2",
+      "section": "2",
+      "column": "F",
+      "number": 2,
+      "status": "occupied",
+      "personIds": [
+        "P0209"
+      ]
+    },
+    {
+      "id": "2-F-3",
+      "section": "2",
+      "column": "F",
+      "number": 3,
+      "status": "occupied",
+      "personIds": [
+        "P0208"
+      ]
+    },
+    {
+      "id": "2-F-4",
+      "section": "2",
+      "column": "F",
+      "number": 4,
+      "status": "occupied",
+      "personIds": [
+        "P0207"
+      ]
+    },
+    {
+      "id": "2-F-5",
+      "section": "2",
+      "column": "F",
+      "number": 5,
+      "status": "occupied",
+      "personIds": [
+        "P0042"
+      ]
+    },
+    {
+      "id": "2-F-6",
+      "section": "2",
+      "column": "F",
+      "number": 6,
+      "status": "occupied",
+      "personIds": [
+        "P0041"
+      ]
+    },
+    {
+      "id": "2-F-7",
+      "section": "2",
+      "column": "F",
+      "number": 7,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-F-8",
+      "section": "2",
+      "column": "F",
+      "number": 8,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-F-9",
+      "section": "2",
+      "column": "F",
+      "number": 9,
+      "status": "occupied",
+      "personIds": [
+        "P0310"
+      ]
+    },
+    {
+      "id": "2-F-10",
+      "section": "2",
+      "column": "F",
+      "number": 10,
+      "status": "occupied",
+      "personIds": [
+        "P0311"
+      ]
+    },
+    {
+      "id": "2-F-11",
+      "section": "2",
+      "column": "F",
+      "number": 11,
+      "status": "occupied",
+      "personIds": [
+        "P0184"
+      ]
+    },
+    {
+      "id": "2-F-12",
+      "section": "2",
+      "column": "F",
+      "number": 12,
+      "status": "occupied",
+      "personIds": [
+        "P0186"
+      ]
+    },
+    {
+      "id": "2-F-13",
+      "section": "2",
+      "column": "F",
+      "number": 13,
+      "status": "occupied",
+      "personIds": [
+        "P0029"
+      ]
+    },
+    {
+      "id": "2-F-14",
+      "section": "2",
+      "column": "F",
+      "number": 14,
+      "status": "occupied",
+      "personIds": [
+        "P0533"
+      ]
+    },
+    {
+      "id": "2-F-15",
+      "section": "2",
+      "column": "F",
+      "number": 15,
+      "status": "occupied",
+      "personIds": [
+        "P0530"
+      ]
+    },
+    {
+      "id": "2-F-16",
+      "section": "2",
+      "column": "F",
+      "number": 16,
+      "status": "occupied",
+      "personIds": [
+        "P0241"
+      ]
+    },
+    {
+      "id": "2-F-17",
+      "section": "2",
+      "column": "F",
+      "number": 17,
+      "status": "occupied",
+      "personIds": [
+        "P0564"
+      ]
+    },
+    {
+      "id": "2-F-18",
+      "section": "2",
+      "column": "F",
+      "number": 18,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-F-19",
+      "section": "2",
+      "column": "F",
+      "number": 19,
+      "status": "occupied",
+      "personIds": [
+        "P0562"
+      ]
+    },
+    {
+      "id": "2-F-20",
+      "section": "2",
+      "column": "F",
+      "number": 20,
+      "status": "occupied",
+      "personIds": [
+        "P0560"
+      ]
+    },
+    {
+      "id": "2-F-21",
+      "section": "2",
+      "column": "F",
+      "number": 21,
+      "status": "occupied",
+      "personIds": [
+        "P0175"
+      ]
+    },
+    {
+      "id": "2-F-22",
+      "section": "2",
+      "column": "F",
+      "number": 22,
+      "status": "occupied",
+      "personIds": [
+        "P0176"
+      ]
+    },
+    {
+      "id": "2-F-23",
+      "section": "2",
+      "column": "F",
+      "number": 23,
+      "status": "occupied",
+      "personIds": [
+        "P0592"
+      ]
+    },
+    {
+      "id": "2-F-24",
+      "section": "2",
+      "column": "F",
+      "number": 24,
+      "status": "occupied",
+      "personIds": [
+        "P0218"
+      ]
+    },
+    {
+      "id": "2-F-25",
+      "section": "2",
+      "column": "F",
+      "number": 25,
+      "status": "occupied",
+      "personIds": [
+        "P0211"
+      ]
+    },
+    {
+      "id": "2-F-26",
+      "section": "2",
+      "column": "F",
+      "number": 26,
+      "status": "occupied",
+      "personIds": [
+        "P0137"
+      ]
+    },
+    {
+      "id": "2-F-27",
+      "section": "2",
+      "column": "F",
+      "number": 27,
+      "status": "occupied",
+      "personIds": [
+        "P0680"
+      ]
+    },
+    {
+      "id": "2-F-28",
+      "section": "2",
+      "column": "F",
+      "number": 28,
+      "status": "occupied",
+      "personIds": [
+        "P0494"
+      ]
+    },
+    {
+      "id": "2-F-29",
+      "section": "2",
+      "column": "F",
+      "number": 29,
+      "status": "occupied",
+      "personIds": [
+        "P0495"
+      ]
+    },
+    {
+      "id": "2-F-30",
+      "section": "2",
+      "column": "F",
+      "number": 30,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-F-31",
+      "section": "2",
+      "column": "F",
+      "number": 31,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-G-1",
+      "section": "2",
+      "column": "G",
+      "number": 1,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-G-2",
+      "section": "2",
+      "column": "G",
+      "number": 2,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "2-G-3",
+      "section": "2",
+      "column": "G",
+      "number": 3,
+      "status": "occupied",
+      "personIds": [
+        "P0267"
+      ]
+    },
+    {
+      "id": "2-G-4",
+      "section": "2",
+      "column": "G",
+      "number": 4,
+      "status": "occupied",
+      "personIds": [
+        "P0464"
+      ]
+    },
+    {
+      "id": "2-G-5",
+      "section": "2",
+      "column": "G",
+      "number": 5,
+      "status": "occupied",
+      "personIds": [
+        "P0465"
+      ]
+    },
+    {
+      "id": "2-G-6",
+      "section": "2",
+      "column": "G",
+      "number": 6,
+      "status": "occupied",
+      "personIds": [
+        "P0543"
+      ]
+    },
+    {
+      "id": "2-G-7",
+      "section": "2",
+      "column": "G",
+      "number": 7,
+      "status": "occupied",
+      "personIds": [
+        "P0539"
+      ]
+    },
+    {
+      "id": "2-G-8",
+      "section": "2",
+      "column": "G",
+      "number": 8,
+      "status": "occupied",
+      "personIds": [
+        "P0341"
+      ]
+    },
+    {
+      "id": "2-G-9",
+      "section": "2",
+      "column": "G",
+      "number": 9,
+      "status": "occupied",
+      "personIds": [
+        "P0338"
+      ]
+    },
+    {
+      "id": "2-G-10",
+      "section": "2",
+      "column": "G",
+      "number": 10,
+      "status": "occupied",
+      "personIds": [
+        "P0087"
+      ]
+    },
+    {
+      "id": "2-G-11",
+      "section": "2",
+      "column": "G",
+      "number": 11,
+      "status": "occupied",
+      "personIds": [
+        "P0088"
+      ]
+    },
+    {
+      "id": "2-G-12",
+      "section": "2",
+      "column": "G",
+      "number": 12,
+      "status": "occupied",
+      "personIds": [
+        "P0544"
+      ]
+    },
+    {
+      "id": "2-G-13",
+      "section": "2",
+      "column": "G",
+      "number": 13,
+      "status": "occupied",
+      "personIds": [
+        "P0598"
+      ]
+    },
+    {
+      "id": "2-G-14",
+      "section": "2",
+      "column": "G",
+      "number": 14,
+      "status": "occupied",
+      "personIds": [
+        "P0595"
+      ]
+    },
+    {
+      "id": "2-G-15",
+      "section": "2",
+      "column": "G",
+      "number": 15,
+      "status": "occupied",
+      "personIds": [
+        "P0593"
+      ]
+    },
+    {
+      "id": "2-G-16",
+      "section": "2",
+      "column": "G",
+      "number": 16,
+      "status": "occupied",
+      "personIds": [
+        "P0590"
+      ]
+    },
+    {
+      "id": "2-G-17",
+      "section": "2",
+      "column": "G",
+      "number": 17,
+      "status": "occupied",
+      "personIds": [
+        "P0570"
+      ]
+    },
+    {
+      "id": "2-G-18",
+      "section": "2",
+      "column": "G",
+      "number": 18,
+      "status": "occupied",
+      "personIds": [
+        "P0568"
+      ]
+    },
+    {
+      "id": "2-G-19",
+      "section": "2",
+      "column": "G",
+      "number": 19,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-G-20",
+      "section": "2",
+      "column": "G",
+      "number": 20,
+      "status": "occupied",
+      "personIds": [
+        "P0164"
+      ]
+    },
+    {
+      "id": "2-G-21",
+      "section": "2",
+      "column": "G",
+      "number": 21,
+      "status": "occupied",
+      "personIds": [
+        "P0158"
+      ]
+    },
+    {
+      "id": "2-G-22",
+      "section": "2",
+      "column": "G",
+      "number": 22,
+      "status": "occupied",
+      "personIds": [
+        "P0163"
+      ]
+    },
+    {
+      "id": "2-G-23",
+      "section": "2",
+      "column": "G",
+      "number": 23,
+      "status": "occupied",
+      "personIds": [
+        "P0159"
+      ]
+    },
+    {
+      "id": "2-G-24",
+      "section": "2",
+      "column": "G",
+      "number": 24,
+      "status": "occupied",
+      "personIds": [
+        "P0065"
+      ]
+    },
+    {
+      "id": "2-G-25",
+      "section": "2",
+      "column": "G",
+      "number": 25,
+      "status": "occupied",
+      "personIds": [
+        "P0073"
+      ]
+    },
+    {
+      "id": "2-G-26",
+      "section": "2",
+      "column": "G",
+      "number": 26,
+      "status": "occupied",
+      "personIds": [
+        "P0082"
+      ]
+    },
+    {
+      "id": "2-G-27",
+      "section": "2",
+      "column": "G",
+      "number": 27,
+      "status": "occupied",
+      "personIds": [
+        "P0166"
+      ]
+    },
+    {
+      "id": "2-G-28",
+      "section": "2",
+      "column": "G",
+      "number": 28,
+      "status": "occupied",
+      "personIds": [
+        "P0167"
+      ]
+    },
+    {
+      "id": "2-G-29",
+      "section": "2",
+      "column": "G",
+      "number": 29,
+      "status": "occupied",
+      "personIds": [
+        "P0165"
+      ]
+    },
+    {
+      "id": "2-G-30",
+      "section": "2",
+      "column": "G",
+      "number": 30,
+      "status": "occupied",
+      "personIds": [
+        "P0121"
+      ]
+    },
+    {
+      "id": "2-G-31",
+      "section": "2",
+      "column": "G",
+      "number": 31,
+      "status": "occupied",
+      "personIds": [
+        "P0122"
+      ]
+    },
+    {
+      "id": "2-G-32",
+      "section": "2",
+      "column": "G",
+      "number": 32,
+      "status": "reserved",
+      "personIds": []
+    },
+    {
+      "id": "2-G-33",
+      "section": "2",
+      "column": "G",
+      "number": 33,
+      "status": "open",
+      "personIds": []
+    },
+    {
+      "id": "2-G-34",
+      "section": "2",
+      "column": "G",
+      "number": 34,
+      "status": "open",
+      "personIds": []
+    }
+  ],
+  "people": [
+    {
+      "id": "P0449",
+      "plotId": "2-E-2",
+      "nameEn": "Phil Sandel",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Phil Sandel is remembered here in column E. His entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "aliases": [],
+      "localPhoto": null
+    },
+    {
+      "id": "P0480",
+      "plotId": "2-E-4",
+      "nameEn": "Sarah Serelson",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1907 - 1984",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116762038/sarah-serelson",
+      "writeup": "Sarah Serelson’s stone calls her a beloved wife. Beneath her Hebrew inscription are her name and the years 1907 - 1984.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-4.jpg"
+    },
+    {
+      "id": "P0478",
+      "plotId": "2-E-5",
+      "nameEn": "Isadore Serelson",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1903 - 1993",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761946/isadore-serelson",
+      "writeup": "Isadore Serelson is remembered as a beloved husband and father. His name appears below the Hebrew inscription, with the years 1903 - 1993.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-5.jpg"
+    },
+    {
+      "id": "P0479",
+      "plotId": "2-E-6",
+      "nameEn": "Rose Serelson",
+      "nameHe": "גיטל רייזל בת ר׳ חיים צבי",
+      "birth": "1902.0",
+      "death": "1959.0",
+      "deathHe": "ו׳ אלול תשי״ט",
+      "findagraveDates": "1902 - 1959",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116762117/rose-serelson",
+      "writeup": "Rose Serelson’s Hebrew name was גיטל רייזל בת ר׳ חיים צבי. Below it, her stone remembers her as a beloved mother and wife, 1902 - 1959.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-6.jpg"
+    },
+    {
+      "id": "P0198",
+      "plotId": "2-E-7",
+      "nameEn": "Esther Green",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1888 - 1975",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116763346/esther-green",
+      "writeup": "Esther Green shares a stone with Joseph Green. Her inscription calls her a beloved wife and mother and gives the years 1888 - 1975.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-7.jpg"
+    },
+    {
+      "id": "P0199",
+      "plotId": "2-E-8",
+      "nameEn": "Joseph Green",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1889 - 1964",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116762665/joseph-green",
+      "writeup": "Joseph Green’s name is carved beside Esther’s. His side of the stone remembers a beloved husband and father, 1889 - 1964.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-8.jpg"
+    },
+    {
+      "id": "P0113",
+      "plotId": "2-E-9",
+      "nameEn": "Sadie Ekus",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Sadie Ekus rests in column E. Her entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "aliases": [],
+      "localPhoto": null
+    },
+    {
+      "id": "P0108",
+      "plotId": "2-E-10",
+      "nameEn": "Harry Ekus",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1908 - 1951",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116767060/harry-b-ekus",
+      "writeup": "Harry B. Ekus lived from 1908 to 1951. At the foot of his stone he is remembered as a loving husband, an understanding father and a helpful brother.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-10.jpg"
+    },
+    {
+      "id": "P0596",
+      "plotId": "2-E-11",
+      "nameEn": "Isadore Weinberger",
+      "nameHe": "ישראל בר׳ יהודה הכהן ז״ל",
+      "birth": "1886.0",
+      "death": "1951.0",
+      "deathHe": "ח׳ סיון תשי״א",
+      "findagraveDates": "1886 - 1951",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116768848/isidore-weinberger",
+      "writeup": "On the stone he shares with Fany, Isadore Weinberger’s name is spelled Isidor. His inscription remembers a beloved husband and father, 1886 - 1951.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-11.jpg"
+    },
+    {
+      "id": "P0594",
+      "plotId": "2-E-12",
+      "nameEn": "Fany Weinberger",
+      "nameHe": "פריידע בת יואל",
+      "birth": "1894.0",
+      "death": "1975?",
+      "deathHe": "ה׳? אדר תשל״ה?",
+      "findagraveDates": "1894 - 1975",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116769237/fany-weinberger",
+      "writeup": "Fany Weinberger shares a stone with Isadore. Her side calls her a beloved wife and mother and gives her Hebrew name as פריידע בת יואל. Her dates there read 1894 - [last year unclear].",
+      "aliases": [],
+      "localPhoto": "photos/2-E-12.jpg"
+    },
+    {
+      "id": "P0096",
+      "plotId": "2-E-13",
+      "nameEn": "Harry Dunn",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1874 - 1952",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116769514/harry-dunn",
+      "writeup": "Harry Dunn is remembered in two words beneath the Hebrew inscription, “Beloved father.” His stone gives the years 1874 - 1952.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-13.jpg"
+    },
+    {
+      "id": "P0242",
+      "plotId": "2-E-14",
+      "nameEn": "Rose Kamenir",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1901 - 1954",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116770436/rose-kamenir",
+      "writeup": "Rose Kamenir’s stone calls her a beloved mother. Above her dates, 1901 - 1954, the Hebrew inscription names her father as Ephraim.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-14.jpg"
+    },
+    {
+      "id": "P0243",
+      "plotId": "2-E-15",
+      "nameEn": "Samuel Kamenir",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1898 - 1961",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116770320/samuel-kamenir",
+      "writeup": "Samuel Kamenir is remembered as a beloved husband and father. His stone gives the years 1898 - 1961 and names his father in Hebrew as Dov Ber.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-15.jpg"
+    },
+    {
+      "id": "P0460",
+      "plotId": "2-E-16",
+      "nameEn": "Harry Schneiderman",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1886 - 1963",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116770662/harry-schneiderman",
+      "writeup": "Harry Schneiderman’s Hebrew inscription begins with a tribute to a dear and honored father. Below it are the word “Father,” his name and the years 1886 - 1963.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-16.jpg"
+    },
+    {
+      "id": "P0484",
+      "plotId": "2-E-17",
+      "nameEn": "Bessie Shapiro",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1899 - 1954",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771218/bessie-p-shapiro",
+      "writeup": "Bessie P. Shapiro shares a stone with Harry Shapiro. Her inscription remembers her as a beloved mother and wife, 1899 - 1954.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-17.jpg"
+    },
+    {
+      "id": "P0487",
+      "plotId": "2-E-18",
+      "nameEn": "Harry Shapiro",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "3 Mar 1890 - 9 May 1967",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771151/harry-bernard-shapiro",
+      "writeup": "Harry B. Shapiro’s inscription stands beside Bessie’s and calls him a beloved father and husband. His Hebrew name is Hirsh Ber, son of Israel.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-18.jpg"
+    },
+    {
+      "id": "P0485",
+      "plotId": "2-E-19",
+      "nameEn": "Calvin Shapiro",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1906 - 1959",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771524/calvin-shapiro",
+      "writeup": "Calvin Shapiro’s Hebrew inscription names him as Kalman, son of Israel. Below it are his English name and the years 1906 - 1959.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-19.jpg"
+    },
+    {
+      "id": "P0523",
+      "plotId": "2-E-20",
+      "nameEn": "Minnie Snyder",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1877 - 28 Feb 1960",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771634/minnie-snyder",
+      "writeup": "Minnie Snyder is remembered as a beloved mother. Her stone gives the years 1877 - 1960 and names her father in Hebrew as Yehuda.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-20.jpg"
+    },
+    {
+      "id": "P0552",
+      "plotId": "2-E-23",
+      "nameEn": "Pauline Stile",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1894 - 1963",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116772080/pauline-stile",
+      "writeup": "On the stone she shares with William Stile, Pauline is remembered as a beloved mother. Her dates are 1894 - 1963.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-23.jpg"
+    },
+    {
+      "id": "P0553",
+      "plotId": "2-E-24",
+      "nameEn": "William Stile",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1884 - 11 Feb 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116771908/william-stile",
+      "writeup": "William Stile’s inscription calls him a beloved father. His name and the years 1884 - 1966 appear beside Pauline’s inscription.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-24.jpg"
+    },
+    {
+      "id": "P0214",
+      "plotId": "2-E-25",
+      "nameEn": "Joel Hahn",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1901 - 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116772854/joel-hahn",
+      "writeup": "Joel Hahn shares a stone with Sara R. Hahn. The words above his name remember him as a beloved husband and father, 1901 - 1966.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-25.jpg"
+    },
+    {
+      "id": "P0216",
+      "plotId": "2-E-26",
+      "nameEn": "Mrs. S. Hahn",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "The cemetery lists her as Mrs. S. Hahn, and the stone she shares with Joel names her as Sara R. Hahn. Her inscription remembers a beloved wife and mother, 1905 - 1998.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-26.jpg"
+    },
+    {
+      "id": "P0409",
+      "plotId": "2-E-27",
+      "nameEn": "Sam Raful",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1905 - 1968",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116773033/sam-raful",
+      "writeup": "Sam Raful is remembered alongside Hannah on the Raful stone. His inscription calls him a beloved husband and father and gives his years as 1905 - 1968.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-27.jpg"
+    },
+    {
+      "id": "P0408",
+      "plotId": "2-E-28",
+      "nameEn": "Hannah Raful",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "29 Sep 1905 - 29 Mar 1994",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116773108/hannah-raful",
+      "writeup": "Hannah Raful’s inscription remembers four generations of family, calling her a beloved wife, mother, grandmother and great-grandmother. Her name and dates, 1905 - 1994, are carved beside Sam’s.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-28.jpg"
+    },
+    {
+      "id": "P0126",
+      "plotId": "2-E-29",
+      "nameEn": "Samuel Federman",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1912 - 1968",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117246924/samuel-federman",
+      "writeup": "Samuel Federman’s stone remembers him as a beloved husband and father. His Hebrew inscription names his father as Baruch, and the years below are 1912 - 1968.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-29.jpg"
+    },
+    {
+      "id": "P0407",
+      "plotId": "2-E-30",
+      "nameEn": "Gertrude Raful",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1928 - 1978",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117246724/gertrude-raful",
+      "writeup": "Gertrude Raful is remembered as a beloved daughter and sister. Her stone gives the years 1928 - 1978.",
+      "aliases": [],
+      "localPhoto": "photos/2-E-30.jpg"
+    },
+    {
+      "id": "P0210",
+      "plotId": "2-F-1",
+      "nameEn": "Morris Haberman",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1884 - 1960",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761410/morris-haberman",
+      "writeup": "Morris Haberman shares a stone with Helen Haberman. His inscription remembers a beloved husband and father, 1884 - 1960.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-1.jpg"
+    },
+    {
+      "id": "P0209",
+      "plotId": "2-F-2",
+      "nameEn": "Helen Haberman",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1886 - 1974",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761482/helen-haberman",
+      "writeup": "Helen Haberman’s Hebrew inscription speaks of pursuing righteousness and kindness. The English words beside Morris’s inscription remember her as a beloved wife and mother, 1886 - 1974.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-2.jpg"
+    },
+    {
+      "id": "P0208",
+      "plotId": "2-F-3",
+      "nameEn": "George Haberman",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1909 - 1970",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761557/george-haberman",
+      "writeup": "George Haberman’s name appears beside Bessie’s. His side of the stone remembers him as a beloved husband and father, 1909 - 1970.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-3.jpg"
+    },
+    {
+      "id": "P0207",
+      "plotId": "2-F-4",
+      "nameEn": "Bessie Haberman",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1909 - 1980",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761647/bessie-haberman",
+      "writeup": "Bessie Haberman is remembered as a beloved wife and mother. Her name and dates, 1909 - 1980, share a stone with George Haberman’s.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-4.jpg"
+    },
+    {
+      "id": "P0042",
+      "plotId": "2-F-5",
+      "nameEn": "Samuel Berzon",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "15 Dec 1909 - 14 Dec 1982",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761736/samuel-a-berzon",
+      "writeup": "Samuel A. Berzon shares a stone with Minnie Berzon. The inscription remembers him as a beloved husband, father and grandfather, 1909 - 1982.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-5.jpg"
+    },
+    {
+      "id": "P0041",
+      "plotId": "2-F-6",
+      "nameEn": "Minnie Berzon",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "10 May 1912 - 25 Sep 2001",
+      "findagraveUrl": "https://www.findagrave.com/memorial/116761814/minnie-berzon",
+      "writeup": "Minnie Berzon’s Hebrew inscription opens with the words אשת חיל, a woman of valor. On the stone she shares with Samuel, she is remembered as a wife, mother and grandmother, 1912 - 2001.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-6.jpg"
+    },
+    {
+      "id": "P0310",
+      "plotId": "2-F-9",
+      "nameEn": "Irving Levine",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1912 - 1997",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117240804/irving-levine",
+      "writeup": "Irving Levine is remembered as a beloved husband, father and grandfather. His inscription, 1912 - 1997, stands beside Rose Green Levine’s.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-9.jpg"
+    },
+    {
+      "id": "P0311",
+      "plotId": "2-F-10",
+      "nameEn": "Rose Green Levine",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1912 - 1982",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117240941/rose-levine",
+      "writeup": "Rose Green Levine shares a stone with Irving Levine. Her inscription calls her a beloved wife, mother and grandmother and gives the years 1912 - 1982.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-10.jpg"
+    },
+    {
+      "id": "P0184",
+      "plotId": "2-F-11",
+      "nameEn": "Harry Goldstein",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1880 - 1954",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117241328/harry-goldstein",
+      "writeup": "Harry Goldstein’s Hebrew inscription remembers a righteous man. His name appears beside Lillian’s, with the words “Beloved father” and the dates 1880 - 1954.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-11.jpg"
+    },
+    {
+      "id": "P0186",
+      "plotId": "2-F-12",
+      "nameEn": "Lillian Goldstein",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1885 - 1957",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117241406/lillian-goldstein",
+      "writeup": "Lillian Goldstein is remembered on the same stone as Harry Goldstein. Beneath the Hebrew tribute to her are the words “Beloved mother” and the years 1885 - 1957.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-12.jpg"
+    },
+    {
+      "id": "P0029",
+      "plotId": "2-F-13",
+      "nameEn": "Doris Berkovitz",
+      "nameHe": "דבורה בת ר׳ דוד ליב",
+      "birth": "1913.0",
+      "death": "1956.0",
+      "deathHe": "י״ה? שבט תשט״ז?",
+      "findagraveDates": "1913 - 1956",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117241612/doris-berkowitz",
+      "writeup": "Her stone names her as Doris Ekus Berkowitz, 1913 - 1956, and remembers her as a beloved mother and sister. The last line reads “Forever in our hearts.”",
+      "aliases": [],
+      "localPhoto": "photos/2-F-13.jpg"
+    },
+    {
+      "id": "P0533",
+      "plotId": "2-F-14",
+      "nameEn": "Sara Sobel",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1895 - 1981",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244540/sara-sobel",
+      "writeup": "Sara Sobel is remembered here in column F. Find a Grave gives her years as 1895 - 1981. There is [no matched headstone photo] for her plot.",
+      "aliases": [],
+      "localPhoto": null
+    },
+    {
+      "id": "P0530",
+      "plotId": "2-F-15",
+      "nameEn": "Frank Sobel",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1883 - 1956",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244681/frank-sobel",
+      "writeup": "Frank Sobel’s stone calls him a beloved father and husband. His name and dates, 1883 - 1956, sit just above the Hebrew inscription.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-15.jpg"
+    },
+    {
+      "id": "P0241",
+      "plotId": "2-F-16",
+      "nameEn": "Irving Kamenir",
+      "nameHe": "יצחק משה ב״ר שמואל",
+      "birth": "1932-01-20 00:00:00",
+      "death": "2012-11-24 00:00:00",
+      "deathHe": "י׳ כסלו תשע״ג",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Irving Kamenir’s headstone design names him as Dr. Irvin Morris Kamenir, January 20, 1932 - November 24, 2012. Along the base it remembers him as a beloved father, grandfather and brother.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-16.jpg"
+    },
+    {
+      "id": "P0564",
+      "plotId": "2-F-17",
+      "nameEn": "Samuel Tapper",
+      "nameHe": "שמחה בר׳ יצחק ז״ל",
+      "birth": "May 10, 1883",
+      "death": "1956-06-03 00:00:00",
+      "deathHe": "כ״ה סיון תשט״ז?",
+      "findagraveDates": "10 May 1883 - 3 Jun 1956",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244827/samuel-tapper",
+      "writeup": "Samuel Tapper’s Hebrew inscription calls him an upright man and names his father as Yitzchak. Below it are his full dates, May 10, 1883 - June 3, 1956.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-17.jpg"
+    },
+    {
+      "id": "P0562",
+      "plotId": "2-F-19",
+      "nameEn": "Meyer Tapper",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1884 - 1959",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244911/meyer-tapper",
+      "writeup": "Meyer Tapper’s inscription speaks of his pursuit of righteousness and kindness. On the stone he shares with Fanny, he is remembered as a beloved husband and father, 1884 - 1959.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-19.jpg"
+    },
+    {
+      "id": "P0560",
+      "plotId": "2-F-20",
+      "nameEn": "Fanny Tapper",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1895 - 1971",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117244978/fanny-tapper",
+      "writeup": "Fanny Tapper is remembered beside Meyer on their shared stone. Her inscription calls her a beloved wife and mother and gives the years 1895 - 1971.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-20.jpg"
+    },
+    {
+      "id": "P0175",
+      "plotId": "2-F-21",
+      "nameEn": "Charles Glass",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1892 - 1969",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245380/charles-glass",
+      "writeup": "Charles Glass’s inscription remembers him as a beloved father, 1892 - 1969. His panel and Rose’s stand on either side of the Glass family name.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-21.jpg"
+    },
+    {
+      "id": "P0176",
+      "plotId": "2-F-22",
+      "nameEn": "Rose Glass",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1895 - 1969",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245537/rose-glass",
+      "writeup": "Rose Glass is remembered beside Charles on the Glass memorial. Her inscription calls her a beloved mother and gives her years as 1895 - 1969.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-22.jpg"
+    },
+    {
+      "id": "P0592",
+      "plotId": "2-F-23",
+      "nameEn": "Celia Weinberger",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1906 - 1968",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245692/celia-weinberger",
+      "writeup": "Celia Weinberger’s Hebrew inscription speaks of the kindness she showed to others. Below it she is remembered as a beloved wife and mother, 1906 - 1968.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-23.jpg"
+    },
+    {
+      "id": "P0218",
+      "plotId": "2-F-24",
+      "nameEn": "Rose Hahn",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Rose Hahn shares a stone with Benjamin Hahn. Her side remembers a beloved wife, mother and grandmother and gives her years as 1904 - 2004.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-24.jpg"
+    },
+    {
+      "id": "P0211",
+      "plotId": "2-F-25",
+      "nameEn": "Benjamin Hahn",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1898 - 1981",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245849/benjamin-hahn",
+      "writeup": "Benjamin Hahn’s inscription names his father as Avraham Yaakov. Beside Rose’s name, the English inscription remembers him as a beloved husband and father, 1898 - 1981.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-25.jpg"
+    },
+    {
+      "id": "P0137",
+      "plotId": "2-F-26",
+      "nameEn": "Anna Fishman",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1882 - 1969",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117245998/anna-fishman",
+      "writeup": "Anna Fishman’s stone calls her a beloved wife. The Hebrew inscription names her as Chana Sarah, daughter of Yitzchak, and her years appear below, 1882 - 1969.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-26.jpg"
+    },
+    {
+      "id": "P0680",
+      "plotId": "2-F-27",
+      "nameEn": "Dorothy Schankler",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Dorothy E. Schankler’s headstone lettering gives her Hebrew name as דבורה בת ר׳ אפרים. It records her passing on the 30th of Shevat, 5778.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-27.jpg"
+    },
+    {
+      "id": "P0494",
+      "plotId": "2-F-28",
+      "nameEn": "Ann Sherman",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1908 - 1971",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117246215/ann-sherman",
+      "writeup": "Ann Sherman’s name is carved beside Jack’s. Her inscription remembers a beloved wife, mother and grandmother, 1908 - 1971.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-28.jpg"
+    },
+    {
+      "id": "P0495",
+      "plotId": "2-F-29",
+      "nameEn": "Jack Sherman",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1903 - 1970",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117246113/jack-sherman",
+      "writeup": "Jack Sherman shares a stone with Ann Sherman. His side calls him a beloved husband, father and grandfather and gives his years as 1903 - 1970.",
+      "aliases": [],
+      "localPhoto": "photos/2-F-29.jpg"
+    },
+    {
+      "id": "P0267",
+      "plotId": "2-G-3",
+      "nameEn": "Diane Ruth",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "The stone at Diane Ruth’s plot remembers a beloved mother and grandmother, January 5, 1933 - June 2, 2003. The records for this plot are still being checked.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-3.jpg"
+    },
+    {
+      "id": "P0464",
+      "plotId": "2-G-4",
+      "nameEn": "Margaret Schneir",
+      "nameHe": "מלכה אסתר ב״ר ראובן",
+      "birth": "1912.0",
+      "death": "1995.0",
+      "deathHe": "ו׳ כסלו תשנ״ו",
+      "findagraveDates": "1 Aug 1912 - 29 Nov 1995",
+      "findagraveUrl": "https://www.findagrave.com/memorial/20378820/margaret-schneier",
+      "writeup": "Margaret Schneir shares a stone with Nathan, with the family name spelled Schneier. Her inscription remembers a beloved wife, mother and grandmother, 1912 - 1995.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-4.jpg"
+    },
+    {
+      "id": "P0465",
+      "plotId": "2-G-5",
+      "nameEn": "Nathan Schneir",
+      "nameHe": "נחום בר׳ דוב בער וזאלף",
+      "birth": "1912.0",
+      "death": "1982.0",
+      "deathHe": "כ׳ שבועות תשמ״ב?",
+      "findagraveDates": "1912 - 1982",
+      "findagraveUrl": "https://www.findagrave.com/memorial/20429311/nathan-schneier",
+      "writeup": "Nathan Schneir’s Hebrew inscription begins with his name, נחום. The stone he shares with Margaret remembers him as a beloved husband, father and grandfather, 1912 - 1982.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-5.jpg"
+    },
+    {
+      "id": "P0543",
+      "plotId": "2-G-6",
+      "nameEn": "Rose Stein",
+      "nameHe": "רחל רבקה בת ר׳ ראובן",
+      "birth": "1900.0",
+      "death": "1998.0",
+      "deathHe": "כ״א כסלו תשנ״ט",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Rose Leff Stein’s name appears in Hebrew as רחל רבקה בת ר׳ ראובן. Her stone remembers her as a beloved wife, mother and grandmother, 1900 - 1998.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-6.jpg"
+    },
+    {
+      "id": "P0539",
+      "plotId": "2-G-7",
+      "nameEn": "Abe Stein",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Abe Stein’s stone gives his name as Abraham and his years as 1908 - 1971. The inscription remembers him as a beloved husband and father.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-7.jpg"
+    },
+    {
+      "id": "P0341",
+      "plotId": "2-G-8",
+      "nameEn": "Max Merklin",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1905 - 1972",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117198281/max-merklin",
+      "writeup": "Max Merklin is remembered as a beloved husband and father. Beneath the Hebrew inscription, his name and the dates 1905 - 1972 appear beside the name Gussie.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-8.jpg"
+    },
+    {
+      "id": "P0338",
+      "plotId": "2-G-9",
+      "nameEn": "Bessie Merklin",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Bessie Merklin is remembered here in column G. Her entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "aliases": [],
+      "localPhoto": null
+    },
+    {
+      "id": "P0087",
+      "plotId": "2-G-10",
+      "nameEn": "Harry Davidson",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1888 - 1981",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117198229/harry-i-davidson",
+      "writeup": "Harry Davidson’s inscription remembers a beloved husband, father and grandfather. He shares a stone with Helen, and his dates are 1888 - 1981.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-10.jpg"
+    },
+    {
+      "id": "P0088",
+      "plotId": "2-G-11",
+      "nameEn": "Helen Davidson",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1903 - 2003",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117198179/helen-davidson",
+      "writeup": "Helen Davidson’s stone remembers her as a wife, mother, grandmother and great-grandmother. Her years, 1903 - 2003, are carved beside Harry’s inscription.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-11.jpg"
+    },
+    {
+      "id": "P0544",
+      "plotId": "2-G-12",
+      "nameEn": "Ruben Stein",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1862 - 1958",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117198116/ruben-stein",
+      "writeup": "Ruben Stein’s family remembered him with the words “Our beloved father.” Beneath the Hebrew tribute are his English name and the years 1862 - 1958.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-12.jpg"
+    },
+    {
+      "id": "P0598",
+      "plotId": "2-G-13",
+      "nameEn": "Max Weinberger",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1888 - 1958",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197894/max-weinberger",
+      "writeup": "Max Weinberger shares a memorial with Frieda. His inscription remembers him as a beloved husband and father, 1888 - 1958.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-13.jpg"
+    },
+    {
+      "id": "P0595",
+      "plotId": "2-G-14",
+      "nameEn": "Frieda Weinberger",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1896 - 1965",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197983/frieda-weinberger",
+      "writeup": "Frieda Weinberger’s Hebrew inscription opens with the words אשת חיל, a woman of valor. Her panel beside Max’s remembers her as a beloved wife and mother, 1896 - 1965.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-14.jpg"
+    },
+    {
+      "id": "P0593",
+      "plotId": "2-G-15",
+      "nameEn": "David Weinberger",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1917 - 1989",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197740/david-weinberger",
+      "writeup": "David Weinberger is remembered as a beloved husband and father. His years, 1917 - 1989, appear at the foot of his inscription on the memorial he shares with Anna.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-15.jpg"
+    },
+    {
+      "id": "P0590",
+      "plotId": "2-G-16",
+      "nameEn": "Anna Weinberger",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1922 - 1976",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197798/anna-weinberger",
+      "writeup": "Anna Weinberger shares a memorial with David Weinberger. Her Hebrew inscription speaks of kindness, and the English words below remember a beloved wife and mother, 1922 - 1976.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-16.jpg"
+    },
+    {
+      "id": "P0570",
+      "plotId": "2-G-17",
+      "nameEn": "Ida Taub",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1891 - 1961",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197610/ida-taub",
+      "writeup": "Ida Taub’s Hebrew inscription names her as Chaya, daughter of Aharon. On the stone she shares with David, she is remembered as a beloved mother, 1891 - 1961.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-17.jpg"
+    },
+    {
+      "id": "P0568",
+      "plotId": "2-G-18",
+      "nameEn": "David Taub",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1883 - 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197562/david-taub",
+      "writeup": "David Taub is remembered beside Ida on their shared stone. Beneath his Hebrew inscription are the words “Beloved father” and the years 1888 - 1966.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-18.jpg"
+    },
+    {
+      "id": "P0164",
+      "plotId": "2-G-20",
+      "nameEn": "Mary Gertz",
+      "nameHe": "מענדל פנחס בן פייוול",
+      "birth": "",
+      "death": "",
+      "deathHe": "נפטר י״ב חשון תשפ״ו",
+      "findagraveDates": "1897 - 1992",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197511/mary-gertz",
+      "writeup": "Mary Gertz shares a stone with Abe Gertz. Her side remembers her as a beloved mother and gives her years as 1897 - 1992.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-20.jpg"
+    },
+    {
+      "id": "P0158",
+      "plotId": "2-G-21",
+      "nameEn": "Abe Gertz",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1889 - 1963",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197465/abe-gertz",
+      "writeup": "Abe Gertz’s Hebrew inscription speaks of wisdom and the pursuit of righteousness. Beside Mary’s inscription, his stone remembers a beloved father, 1889 - 1963.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-21.jpg"
+    },
+    {
+      "id": "P0163",
+      "plotId": "2-G-22",
+      "nameEn": "Lena Gertz",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1899 - 1986",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197397/lena-gertz",
+      "writeup": "Lena Gertz is remembered as a beloved wife and mother. Her dates, 1899 - 1986, appear on the stone she shares with Carl Gertz.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-22.jpg"
+    },
+    {
+      "id": "P0159",
+      "plotId": "2-G-23",
+      "nameEn": "Carl Gertz",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1894 - 1980",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197334/carl-gertz",
+      "writeup": "Carl Gertz shares a stone with Lena Gertz. His inscription remembers a beloved husband and father, 1894 - 1980.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-23.jpg"
+    },
+    {
+      "id": "P0065",
+      "plotId": "2-G-24",
+      "nameEn": "Jacob Cohen",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1854 - 1944",
+      "findagraveUrl": "https://www.findagrave.com/memorial/20460615/jacob-cohen",
+      "writeup": "The stone at this plot names Jacob S. Cohen beside Sonia R. Cohen. His inscription reads “Beloved husband & father” and gives the years 1879 - 1958.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-24.jpg"
+    },
+    {
+      "id": "P0073",
+      "plotId": "2-G-25",
+      "nameEn": "Sonia Cohen",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1888 - 1988",
+      "findagraveUrl": "https://www.findagrave.com/memorial/20474043/sonia-r-cohen",
+      "writeup": "Sonia R. Cohen is remembered as a wife, mother, grandmother and great-grandmother. Her inscription gives the years 1888 - 1988 and stands beside Jacob’s.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-25.jpg"
+    },
+    {
+      "id": "P0082",
+      "plotId": "2-G-26",
+      "nameEn": "Philip Culiner",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1887 - 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197216/philip-culiner",
+      "writeup": "Philip Culiner’s Hebrew inscription remembers him as a Torah scholar. Below it he is called a beloved husband and father, 1887 - 1966.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-26.jpg"
+    },
+    {
+      "id": "P0166",
+      "plotId": "2-G-27",
+      "nameEn": "Sam Gertz",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1887 - 1966",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197145/sam-gertz",
+      "writeup": "Sam Gertz’s stone remembers him as a beloved husband and father. Beneath his Hebrew inscription are his name and the years 1887 - 1966.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-27.jpg"
+    },
+    {
+      "id": "P0167",
+      "plotId": "2-G-28",
+      "nameEn": "Sam Gertz",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "The cemetery lists Sam Gertz at plot 2-G-28. This entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "aliases": [],
+      "localPhoto": null
+    },
+    {
+      "id": "P0165",
+      "plotId": "2-G-29",
+      "nameEn": "Riika Gertz",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "1898 - 22 Jun 1988",
+      "findagraveUrl": "https://www.findagrave.com/memorial/117197075/rifka-gertz",
+      "writeup": "Riika Gertz’s Hebrew inscription names her as Rivka, daughter of Moshe Yehuda. Her stone remembers her as a beloved wife and mother, 1898 - 1988.",
+      "aliases": [],
+      "localPhoto": "photos/2-G-29.jpg"
+    },
+    {
+      "id": "P0121",
+      "plotId": "2-G-30",
+      "nameEn": "Ben Engle",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Ben Engle is remembered in column G, at plot 30. His entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "aliases": [],
+      "localPhoto": null
+    },
+    {
+      "id": "P0122",
+      "plotId": "2-G-31",
+      "nameEn": "Rose Engle",
+      "nameHe": "",
+      "birth": "",
+      "death": "",
+      "deathHe": "",
+      "findagraveDates": "",
+      "findagraveUrl": "",
+      "writeup": "Rose Engle is listed at plot 31 in column G. Her entry has [no matched headstone photo] and [birth and death dates not yet recorded].",
+      "aliases": [],
+      "localPhoto": null
+    }
+  ]
+}
