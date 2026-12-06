@@ -8,10 +8,7 @@ export const CEMETERY = {
   lng: -81.51538,
 };
 
-/**
- * PLACEHOLDER - replace with the shul cemetery email before public launch.
- * This address is not a real inbox.
- */
-export const CEMETERY_EMAIL = "REPLACE_ME@akronshul.com";
+/** Plot inquiries go to the shul office. */
+export const CEMETERY_EMAIL = "office@akronshul.com";
 
 export const DATA_INDEX = "./data/index.json";

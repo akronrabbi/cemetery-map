@@ -442,7 +442,6 @@ function viewPlot(plot, block) {
       <p class="status-pill open">Open</p>
       <p class="lede">This plot is open. There is no reservation or payment on this website. To ask about it, write to the shul and mention the plot ID.</p>
       <p><a class="btn btn-primary" href="${askMailto(plot.id)}">Ask about this plot</a></p>
-      <p class="quiet">The contact address is a placeholder until the shul email is set.</p>
     `;
   } else if (plot.status === "occupied") {
     const person = primaryRecord(block, plot);
