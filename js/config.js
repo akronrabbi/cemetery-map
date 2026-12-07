@@ -1,4 +1,4 @@
-/* Site configuration for the Anshe Sfard Cemetery map preview. */
+/* Site configuration for the Anshe Sfard Cemetery map. */
 
 export const CEMETERY = {
   name: "Anshe Sfard Cemetery",

@@ -5,9 +5,14 @@ const appEl = document.getElementById("app");
 let index = null;
 const blockCache = new Map();
 
-function sharePersonUrl(id) {
+function recordPath(person) {
+  const plot = plotById(person.plotId);
+  return `#/p/${plot.id}${plot.personIds.length > 1 ? "/" + person.id : ""}`;
+}
+
+function sharePersonUrl(person) {
   const url = new URL(location.href);
-  url.hash = `#/p/${encodeURIComponent(id)}`;
+  url.hash = recordPath(person);
   url.search = "";
   return url.href;
 }
@@ -30,7 +35,7 @@ function parseRoute() {
   if (parts.length === 0 || parts[0] === "home") return { name: "home" };
   if (parts[0] === "sections") return { name: "sections" };
   if (parts[0] === "section" && parts[1]) return { name: "section", id: parts[1], focus: new URLSearchParams(raw.split("?")[1]).get("focus") };
-  if (parts[0] === "p" && parts[1]) return { name: "person", id: decodeURIComponent(parts[1]) };
+  if (parts[0] === "p" && parts[1]) return { name: "person", id: decodeURIComponent(parts[1]), record: parts[2] };
   if (parts[0] === "plot" && parts[1]) return { name: "plot", id: decodeURIComponent(parts[1]) };
   if (parts[0] === "background") return { name: "background" };
   return { name: "home" };
@@ -45,8 +50,8 @@ function escapeHtml(s) {
     .replace(/'/g, "&#39;");
 }
 
-function personById(id) {
-  return (index.people || []).find((p) => p.plotId === id) || null;
+function personById(id, record) {
+  return (index.people || []).find((p) => p.plotId === id && (!record || p.id === record)) || null;
 }
 
 function plotById(id) {
@@ -82,9 +87,21 @@ function statusLabel(status) {
   return status || "";
 }
 
+const shortMonths = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function displayDate(value) {
+  const text = String(value ?? "");
+  const timestamp = text.match(/^(\d{4})-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01]) \d{2}:\d{2}:\d{2}$/);
+  if (timestamp) {
+    const [, year, month, day] = timestamp;
+    return `${Number(day)} ${shortMonths[Number(month) - 1]} ${year}`;
+  }
+  return text.replace(/^(\d{4})\.0+$/, "$1");
+}
+
 function dateLine(person) {
-  const birth = person.birth || "";
-  const death = person.death || "";
+  const birth = displayDate(person.birth);
+  const death = displayDate(person.death);
   if (birth && death) return `${birth} - ${death}`;
   if (death) return death;
   if (birth) return `Born ${birth}`;
@@ -97,10 +114,6 @@ function portrait(person) {
   const url = person.localPhoto;
   return `<div class="portrait"><span aria-hidden="true">${escapeHtml(initials)}</span>
     ${url ? `<img hidden data-local-photo="${escapeHtml(url)}" alt="Headstone record for ${escapeHtml(person.plotId)}">` : ""}</div>`;
-}
-
-function pilotNote() {
-  return `<p class="pilot-note">${escapeHtml(index.pilotNote)}</p>`;
 }
 
 function siteHeader(active) {
@@ -158,7 +171,7 @@ function renderSearchResults(results, q) {
   const plots = results.plots;
   if (!people.length && !plots.length) {
     box.hidden = false;
-    box.innerHTML = `<p class="empty">No matches for "${escapeHtml(q)}" in the pilot records.</p>`;
+    box.innerHTML = `<p class="empty">No matches for "${escapeHtml(q)}" in the cemetery records.</p>`;
     return;
   }
   const peopleItems = people
@@ -168,7 +181,7 @@ function renderSearchResults(results, q) {
         ? `<span class="he" lang="he" dir="rtl">${escapeHtml(p.nameHe)}</span>`
         : "";
       return `<li>
-        <a href="#/p/${encodeURIComponent(p.plotId)}">
+        <a href="${recordPath(p)}">
           <span class="result-name">${escapeHtml(p.nameEn)} ${he}</span>
           <span class="result-meta">${escapeHtml(p.plotId)}${dates ? " · " + escapeHtml(dates) : ""}</span>
         </a>
@@ -212,7 +225,7 @@ function bindSearch(initial = "") {
       e.preventDefault();
       const results = searchIndex(index, input.value);
       if (results.people.length === 1 && results.plots.length <= 1) {
-        navigate(`#/p/${encodeURIComponent(results.people[0].plotId)}`);
+        navigate(recordPath(results.people[0]));
       } else if (!results.people.length && results.plots.length === 1) {
         navigate(`#/plot/${results.plots[0].id}`);
       } else {
@@ -225,7 +238,6 @@ function bindSearch(initial = "") {
 
 function viewHome() {
   const { name, nameHe, address } = index.cemetery;
-  const active = index.sections.find(block => block.status === "active");
   return `${siteHeader("home")}
     <main class="page home">
       <div class="hero">
@@ -235,12 +247,8 @@ function viewHome() {
         ${searchBox()}
         <p class="address">${escapeHtml(address)}</p>
       </div>
-      <a class="atlas" href="#/section/${active.id}">
-        ${thumbnail(active)}
-        <span><strong>Explore the section map</strong><small>${active.label} · ${active.columnsLabel} · ${active.plotCount} plots</small></span>
-        <span aria-hidden="true">→</span>
-      </a>
-      ${pilotNote()}
+      <h2 class="map-heading">Explore the cemetery</h2>
+      ${sectionCards()}
     </main>`;
 }
 
@@ -249,15 +257,16 @@ function thumbnail(block) {
   return `<div class="atlas-art" aria-hidden="true">${miniRows(block.columns, plots)}</div>`;
 }
 
+function sectionCards() {
+  return `<div class="section-cards">${index.sections.map(section =>
+    `<a class="section-card" href="#/section/${section.id}">
+      ${thumbnail(section)}<strong>${escapeHtml(section.label)}</strong>
+      <span>${section.columnsLabel} · ${section.plotCount} plots →</span></a>`
+  ).join("")}</div>`;
+}
+
 function viewSections() {
-  const cards = index.sections.map(block => {
-    const active = block.status === "active";
-    const tag = active ? "a" : "div";
-    return `<${tag} class="block-card"${active ? ` href="#/section/${block.id}"` : ""}>
-      ${active ? thumbnail(block) : ""}<h2>${escapeHtml(block.label)}</h2><span>${active ? `${block.columnsLabel} · ${block.plotCount} plots →` : "Coming soon"}</span></${tag}>`;
-  }).join("");
-  return `${siteHeader("sections")}<main class="page"><h1>Sections</h1>
-    <div class="block-grid">${cards}</div>${pilotNote()}</main>`;
+  return `${siteHeader("sections")}<main class="page"><h1>Sections</h1>${sectionCards()}</main>`;
 }
 
 function legend() {
@@ -270,7 +279,7 @@ function legend() {
 }
 
 function rowPlots(plots, row) {
-  return plots.filter(plot => plot.column === row).sort((a, b) => a.number - b.number);
+  return plots.filter(plot => plot.column === row).sort((a, b) => a.number.localeCompare(b.number, "en", { numeric: true }));
 }
 
 function miniRows(rows, plots, selected) {
@@ -284,7 +293,7 @@ function mapStage(section) {
   const columns = section.columns.map((column, i) => {
     const plots = rowPlots(section.plots, column);
     const cells = plots.map((plot, j) => {
-      const route = plot.personIds.length ? "p" : "plot";
+      const route = plot.status === "occupied" && plot.personIds.length === 1 ? "p" : "plot";
       return `<a class="stone ${plot.status}" href="#/${route}/${plot.id}" data-plot="${plot.id}"
         data-number="${plot.number}" tabindex="${i === 0 && j === 0 ? 0 : -1}"
         aria-label="${plot.id}, ${statusLabel(plot.status)}">${plot.number}</a>`;
@@ -292,8 +301,9 @@ function mapStage(section) {
     return `<div class="map-column" role="group" aria-label="Column ${column}">
       <strong>Column ${column}</strong>${cells}</div>`;
   }).join("");
-  return `${legend()}<p class="map-hint">Plot 1 is at the bottom of each column. Select a plot to open its record.</p>
-    <div class="map-panel"><div class="map-scroll" role="region" aria-label="Section 2, columns E-G">
+  return `${legend()}<div class="column-picker" role="group" aria-label="Focus a column"><span>Go to column</span>
+    ${section.columns.map(col => `<button type="button" data-column="${col}">${col}</button>`).join("")}</div><p class="map-hint">Plot 1 is at the bottom of each column. Select a plot to open its record.</p>
+    <div class="map-panel"><div class="map-scroll" role="region" aria-label="${section.label}, columns ${section.columns.join(", ")}">
       <div class="map-stage">${columns}</div></div></div>`;
 }
 
@@ -301,7 +311,7 @@ function viewSection(block) {
   return `${siteHeader("section")}<main class="page map-page">
     <nav class="breadcrumb" aria-label="Section location"><a href="#/sections">Sections</a> /
       <span aria-current="page">${block.label}</span></nav><h1>${block.label}</h1>
-    ${mapStage(block)}${pilotNote()}</main>`;
+    ${mapStage(block)}</main>`;
 }
 
 function bindMap(focusId) {
@@ -357,6 +367,13 @@ function bindMap(focusId) {
       history.replaceState(null, "", location.hash.split("?")[0] + "?focus=" + link.dataset.plot);
     }
   });
+  appEl.querySelectorAll("[data-column]").forEach((button, i) => {
+    button.addEventListener("click", () => {
+      const first = stones[i][0];
+      history.replaceState(null, "", location.hash.split("?")[0] + "?focus=" + first.dataset.plot);
+      focus(first);
+    });
+  });
   const target = stones.flat().find(link => link.dataset.plot === focusId);
   if (target) focus(target);
   else scroller.scrollTop = scroller.scrollHeight;
@@ -367,12 +384,7 @@ function breadcrumb(plot) {
     <a href="#/section/${plot.section}?focus=${plot.id}">Section ${plot.section}</a> / <a href="#/plot/${plot.id}">${plot.id}</a></nav>`;
 }
 
-function primaryRecord(block, plot, requestedId) {
-  const records = plot.personIds.map(id => block.people.find(person => person.id === id));
-  return records.find(person => person.id === requestedId) || records[0];
-}
-
-function viewPerson(person, plot, block, requestedId) {
+function viewPerson(person, plot, block) {
   const dates = dateLine(person);
   const dateSource = !person.birth && !person.death && dates ? " (Find a Grave)" : "";
   const heDate = person.deathHe
@@ -381,7 +393,7 @@ function viewPerson(person, plot, block, requestedId) {
   const heName = person.nameHe
     ? `<p class="person-he" lang="he" dir="rtl">${escapeHtml(person.nameHe)}</p>`
     : "";
-  const share = sharePersonUrl(plot.id);
+  const share = sharePersonUrl(person);
   return `
     ${siteHeader("person")}
     <article class="page card-page">
@@ -393,7 +405,8 @@ function viewPerson(person, plot, block, requestedId) {
           ${heName}
           ${dates ? `<p class="dates">${escapeHtml(dates)}${dateSource}</p>` : ""}
           ${heDate}
-          <p class="writeup" dir="auto">${escapeHtml(person.writeup)}</p>
+          ${plot.status === "unknown" ? "<p>Plot status · Unknown</p>" : ""}
+          ${person.writeup ? `<p class="writeup" dir="auto">${escapeHtml(person.writeup)}</p>` : ""}
           ${person.findagraveUrl ? `<p><a class="fag-link" href="${escapeHtml(person.findagraveUrl)}" rel="noopener noreferrer">Find a Grave</a></p>` : ""}
           <figure class="mini"><figcaption>Section ${plot.section} · Column ${plot.column} · Plot ${plot.id}</figcaption>
             <div aria-hidden="true">${miniRows(block.columns, block.plots, plot.id)}</div></figure>
@@ -411,6 +424,9 @@ function viewPerson(person, plot, block, requestedId) {
 }
 
 function viewPlot(plot, block) {
+  if (plot.status === "occupied" && plot.personIds.length === 1) {
+    return viewPerson(block.people.find(person => person.id === plot.personIds[0]), plot, block);
+  }
   let body = "";
   if (plot.status === "open") {
     body = `
@@ -420,10 +436,7 @@ function viewPlot(plot, block) {
       <p><a class="btn btn-primary" href="${askMailto(plot.id)}">Ask about this plot</a></p>
     `;
   } else if (plot.status === "occupied") {
-    const person = primaryRecord(block, plot);
-    body = `<h1>${escapeHtml(person.nameEn)}</h1><p>Occupied · ${plot.id}</p>
-      <p><a href="#/p/${plot.id}">View person record</a></p>
-`;
+    body = `<h1>Plot ${escapeHtml(plot.id)}</h1><p class="status-pill">Occupied</p>`;
   } else if (plot.status === "reserved") {
     body = `
       <h1>Reserved</h1>
@@ -438,6 +451,12 @@ function viewPlot(plot, block) {
     `;
   }
 
+  const records = plot.personIds.map(id => block.people.find(person => person.id === id));
+  if (records.length) {
+    body += `<ul>${records.map(person =>
+      `<li><a href="${recordPath(person)}">${escapeHtml(person.nameEn)}</a></li>`
+    ).join("")}</ul>`;
+  }
   return `
     ${siteHeader("plot")}
     <article class="page card-page">
@@ -526,11 +545,11 @@ async function render() {
       const block = await loadSection(route.id);
       html = viewSection(block);
     } else if (route.name === "person") {
-      const person = personById(route.id);
+      const person = personById(route.id, route.record);
       if (person) {
         const plot = plotById(person.plotId);
         const block = await loadSection(plot.section);
-        html = viewPerson(primaryRecord(block, plot, person.id), plot, block, person.id);
+        html = viewPerson(block.people.find(record => record.id === person.id), plot, block);
       } else html = viewError("That person was not found.");
     } else if (route.name === "plot") {
       const plot = plotById(route.id);
