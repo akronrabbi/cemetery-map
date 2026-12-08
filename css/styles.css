@@ -353,6 +353,26 @@ a.btn { text-decoration: none; display: inline-block; }
   font-size: 0.88rem;
 }
 
+.dedication-banner {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: .65rem 1rem;
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink-soft);
+  font-size: .92rem;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.dedication-link { color: inherit; text-decoration: none; }
+.dedication-link:is(:hover, :focus) {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--stone);
+  text-underline-offset: .18em;
+}
+
 .site-footer p { margin: 0.2rem 0; }
 
 /* JS enhancement: hide the static fallback when the app is running. */
@@ -489,7 +509,7 @@ a.block-card:hover { background: #dce5d7; }
 .atlas-art .mini-column .stone { height: 2px; }
 .atlas-art .mini-column span { display: none; }
 .prose h1 { margin-bottom: 1.8rem; }
-.prose p:first-of-type::first-letter { float: left; font: 500 3.45em/.85 var(--font-he); padding: .12em .09em 0 0; }
+.prose:not(.dedication) p:first-of-type::first-letter { float: left; font: 500 3.45em/.85 var(--font-he); padding: .12em .09em 0 0; }
 @media (max-width: 600px) {
   .atlas-art { width: 4.4rem; flex: none; }
   .atlas-art .mini-row { gap: .5px; }

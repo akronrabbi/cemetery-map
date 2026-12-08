@@ -44,6 +44,7 @@ function parseRoute() {
   if (parts[0] === "section" && parts[1]) return { name: "section", id: parts[1], focus: new URLSearchParams(raw.split("?")[1]).get("focus") };
   if (parts[0] === "p" && parts[1]) return { name: "person", id: decodeURIComponent(parts[1]), record: parts[2] };
   if (parts[0] === "plot" && parts[1]) return { name: "plot", id: decodeURIComponent(parts[1]) };
+  if (parts[0] === "dedication") return { name: "dedication" };
   if (parts[0] === "background") return { name: "background" };
   return { name: "home" };
 }
@@ -133,6 +134,7 @@ function siteHeader(active) {
     ["#/names", "Names", "names"],
     ["#/location", "Location", "location"],
     ["#/background", "Background", "background"],
+    ["#/dedication", "Dedication", "dedication"],
   ];
   const links = nav
     .map(([href, label, key]) => {
@@ -250,7 +252,11 @@ function bindSearch(initial = "") {
 
 function viewHome() {
   const { name, nameHe, address } = index.cemetery;
+  const banner = !location.hash || location.hash === "#/"
+    ? '<p class="dedication-banner"><a class="dedication-link" href="#/dedication">This website and our cemetery are dedicated in loving memory of David Rabinovitz, of blessed memory, and his family.</a></p>'
+    : "";
   return `${siteHeader("home")}
+    ${banner}
     <main class="page home">
       <div class="hero">
         <p class="location">Akron, Ohio</p>
@@ -514,6 +520,19 @@ function viewBackground() {
   `;
 }
 
+function viewDedication() {
+  return `
+    ${siteHeader("dedication")}
+    <article class="page prose dedication">
+      <h1>In Memory of David Rabinovitz, of Blessed Memory, and His Family</h1>
+      <p>We are honored to dedicate this website, and the Anshe Sfard Cemetery at 310 Swartz Rd in Akron, in memory of David Rabinovitz, of blessed memory, and his family.</p>
+      <p>When you come to visit a loved one here, or look up a name on this site, we hope you'll remember David and his family too.</p>
+      <p>May their memory be a blessing for all of us.</p>
+      <p><em>Anshe Sfard - Revere Road Synagogue, Akron, Ohio</em></p>
+    </article>
+  `;
+}
+
 function viewError(message) {
   return `
     ${siteHeader("home")}
@@ -620,6 +639,7 @@ async function render() {
       const plot = plotById(route.id);
       html = plot ? viewPlot(plot, await loadSection(plot.section)) : viewError("That plot was not found.");
     } else if (route.name === "background") html = viewBackground();
+    else if (route.name === "dedication") html = viewDedication();
     else html = viewHome();
 
     if (current !== revision) return;
