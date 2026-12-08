@@ -1,3 +1,4 @@
+import { initMenu } from "./menu.js";
 import { CEMETERY_EMAIL, DATA_INDEX, LOCATION_URLS } from "./config.js";
 import { searchIndex, normalizePlotId } from "./search.js";
 
@@ -128,27 +129,22 @@ function portrait(person) {
 
 function siteHeader(active) {
   const nav = [
-    ["#/", "Home", "home"],
-    ["#/overview", "All sections", "overview"],
-    ["#/sections", "Sections", "sections"],
-    ["#/names", "Names", "names"],
-    ["#/location", "Location", "location"],
-    ["#/background", "Background", "background"],
-    ["#/dedication", "Dedication", "dedication"],
+    ["#/", "Home", ["home"]],
+    ["#/overview", "Map", ["overview", "sections", "section", "plot"]],
+    ["#/names", "Names", ["names", "person"]],
+    ["#/location", "Location", ["location"]],
+    ["#/background", "About", ["background", "dedication"]],
   ];
-  const links = nav
-    .map(([href, label, key]) => {
-      const isActive = active === key || (key === "sections" && active === "section");
-      return `<a href="${href}"${isActive ? ' aria-current="page"' : ""}>${label}</a>`;
-    })
-    .join("");
+  const links = nav.map(([href, label, routes]) =>
+    `<a href="${href}"${routes.includes(active) ? ' aria-current="page"' : ""}>${label}</a>`
+  ).join("");
   return `
     <header class="site-header">
       <div class="brand">
         <a href="#/" class="site-title">Anshe Sfard Cemetery</a>
-        <p class="site-sub">Akron, Ohio</p>
       </div>
-      <nav class="site-nav" aria-label="Primary">${links}</nav>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      <nav id="site-menu" class="site-nav" aria-label="Primary">${links}</nav>
     </header>
   `;
 }
@@ -159,15 +155,30 @@ function askMailto(plotId) {
   return `mailto:${CEMETERY_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
-function searchBox(value = "", autofocus = false) {
+const iconPaths = {
+  search: '<circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/>',
+  map: '<path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/>',
+  book: '<path d="M12 5Q7 2 2 4v15q5-2 10 1 5-3 10-1V4q-5-2-10 1Zm0 0v15"/>',
+  pin: '<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/>',
+};
+
+function lineIcon(kind) {
+  return `<svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none"
+    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">${iconPaths[kind]}</svg>`;
+}
+
+function searchBox() {
   return `
     <form class="search-form" role="search" action="#/" method="get">
-      <label class="search-label" for="q">Search cemetery records</label>
-      <input id="q" name="q" class="search-input" type="search"
-        placeholder="Name or plot ID" dir="auto"
-        autocomplete="off" spellcheck="false"
-        value="${escapeHtml(value)}"
-        ${autofocus ? "autofocus" : ""} />
+      <label class="search-label" for="q">Search burial records</label>
+      <p class="search-hint" id="search-hint">For example: Haberman or 2-J-10</p>
+      <div class="search-row">
+        <div class="search-field">${lineIcon("search")}
+          <input id="q" name="q" class="search-input" type="search" dir="auto" autocomplete="off"
+            spellcheck="false" placeholder="Name or plot ID" aria-describedby="search-hint">
+        </div>
+        <button type="submit">Search</button>
+      </div>
     </form>
     <div id="search-results" class="search-results" hidden></div>
   `;
@@ -251,27 +262,37 @@ function bindSearch(initial = "") {
 }
 
 function viewHome() {
-  const { name, nameHe, address } = index.cemetery;
-  const banner = !location.hash || location.hash === "#/"
-    ? `<a class="dedication-banner" href="#/dedication">
-        <span class="eyebrow">In Loving Memory</span>
-        <strong>David Rabinovitz, of blessed memory</strong>
-        <span class="memorial-family">and his family</span>
-        <span class="memorial-caption">This website and our cemetery are dedicated in loving memory of David Rabinovitz, of blessed memory, and his family.</span>
-      </a>`
-    : "";
+  const { name, nameHe } = index.cemetery;
+  const cards = [
+    ["#/overview", "map", "Cemetery Map", "See all sections and the road"],
+    ["#/names", "book", "Burial Records", "Browse the list of names"],
+    ["#/location", "pin", "Visit the Cemetery", "Address, map and directions"],
+  ];
   return `${siteHeader("home")}
-    ${banner}
     <main class="page home">
-      <div class="hero">
+      <section class="hero" aria-labelledby="cemetery-name">
         <p class="location">Akron, Ohio</p>
-        <h1>${escapeHtml(name)}</h1>
+        <h1 id="cemetery-name">${escapeHtml(name)}</h1>
         <p class="hero-he" lang="he" dir="rtl">${escapeHtml(nameHe)}</p>
         ${searchBox()}
-        <p class="address">${escapeHtml(address)}</p>
-      </div>
-      <h2 class="map-heading"><a href="#/overview">Explore the cemetery →</a></h2>
-      ${sectionCards()}
+        <p class="address">310 Swartz Rd, Akron, OH 44319
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=310+Swartz+Rd+Akron+OH+44319"
+            target="_blank" rel="noopener" aria-label="Directions (opens in a new tab)">Directions</a></p>
+      </section>
+      <nav class="quick-cards" aria-label="Explore the cemetery">
+        ${cards.map(([href, icon, title, description]) => `<a href="${href}">
+          ${lineIcon(icon)}<strong>${title}</strong><span>${description}</span></a>`).join("")}
+      </nav>
+      <nav class="section-links" aria-label="Cemetery sections">
+        <a href="#/sections">Browse by section</a>
+        ${index.sections.map(section => `<a href="#/section/${section.id}">${escapeHtml(section.label)}</a>`).join("")}
+      </nav>
+      <section class="memorial" aria-labelledby="memorial-name">
+        <p class="eyebrow">In Loving Memory</p>
+        <h2 id="memorial-name">David Rabinovitz, of blessed memory</h2>
+        <p class="memorial-family">and his family</p>
+        <a href="#/dedication">Read the dedication</a>
+      </section>
     </main>`;
 }
 
@@ -419,7 +440,7 @@ function breadcrumb(plot) {
     <a href="#/section/${plot.section}?focus=${plot.id}">Section ${plot.section}</a> / <a href="#/plot/${plot.id}">${plot.id}</a></nav>`;
 }
 
-function viewPerson(person, plot, block) {
+function viewPerson(person, plot, block, active = "person") {
   const dates = dateLine(person);
   const dateSource = !person.birth && !person.death && dates ? " (Find a Grave)" : "";
   const heDate = person.deathHe
@@ -430,7 +451,7 @@ function viewPerson(person, plot, block) {
     : "";
   const share = sharePersonUrl(person);
   return `
-    ${siteHeader("person")}
+    ${siteHeader(active)}
     <article class="page card-page">
       ${breadcrumb(plot)}
       <div class="person-layout">
@@ -460,7 +481,7 @@ function viewPerson(person, plot, block) {
 
 function viewPlot(plot, block) {
   if (plot.status === "occupied" && plot.personIds.length === 1) {
-    return viewPerson(block.people.find(person => person.id === plot.personIds[0]), plot, block);
+    return viewPerson(block.people.find(person => person.id === plot.personIds[0]), plot, block, "plot");
   }
   let body = "";
   if (plot.status === "open") {
@@ -513,6 +534,7 @@ const BACKGROUND_HTML = `
   <p>When you stand at a loved one's grave, you feel the connection. Parents, grandparents, and children are all part of one family story.</p>
   <p>This website helps you find your loved ones and stay connected to them. It is a way to carry their memory forward.</p>
   <p>May their memory be a blessing, and may we continue what they started.</p>
+  <p><a class="article-link" href="#/dedication">Read the dedication</a></p>
 `;
 
 function viewBackground() {
@@ -658,6 +680,7 @@ async function render() {
   }
 }
 
+initMenu();
 const fallback = document.querySelector(".nojs-fallback");
 if (fallback) fallback.hidden = true;
 window.addEventListener("hashchange", render);

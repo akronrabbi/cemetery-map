@@ -7,19 +7,21 @@
   <meta name="description" content="The history and meaning of Anshe Sfard Cemetery in Akron, Ohio." />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="./css/styles.css" />
+  <script>document.documentElement.classList.add("js-enabled");</script>
+  <script type="module" src="./js/menu.js"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="brand">
       <a href="./index.html" class="site-title">Anshe Sfard Cemetery</a>
-      <p class="site-sub">Akron, Ohio</p>
     </div>
-    <nav class="site-nav site-nav-short" aria-label="Primary">
-      <a href="./index.html">Home</a>
-      <a href="./index.html#/sections">Sections</a>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
+    <nav id="site-menu" class="site-nav" aria-label="Primary">
+      <a href="./index.html#/">Home</a>
+      <a href="./index.html#/overview">Map</a>
+      <a href="./index.html#/names">Names</a>
       <a href="./index.html#/location">Location</a>
-      <a href="./background.html" aria-current="page">Background</a>
-      <a href="./index.html#/dedication">Dedication</a>
+      <a href="./index.html#/background" aria-current="page">About</a>
     </nav>
   </header>
   <article class="page prose">
@@ -35,6 +37,7 @@
     <p>When you stand at a loved one's grave, you feel the connection. Parents, grandparents, and children are all part of one family story.</p>
     <p>This website helps you find your loved ones and stay connected to them. It is a way to carry their memory forward.</p>
     <p>May their memory be a blessing, and may we continue what they started.</p>
+    <p><a class="article-link" href="./index.html#/dedication">Read the dedication</a></p>
   </article>
   <footer class="site-footer">
     <p>Anshe Sfard - Revere Road Synagogue, Akron, Ohio</p>
