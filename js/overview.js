@@ -35,15 +35,14 @@ export function overviewMap(index, layout, tileInfo, escape, legend) {
       <g transform="translate(${labelX} ${y+height*.45})"><a class="overview-label"
         href="#/section/${section.id}" aria-label="${escape(section.label)}">
         <rect x="${right ? 4 : -66}" y="-19" width="62" height="38" rx="3"/>
-        <text x="${right ? 35 : -35}" y="-1">Section ${section.id}</text>
-        <text x="${right ? 35 : -35}" y="13">${right ? "Main" : section.label.split(" - ")[1]}</text>
+        <text x="${right ? 35 : -35}" y="0" dominant-baseline="central">Section ${section.id}</text>
       </a></g></g>`;
   });
   return `<main class="page overview-page"><h1>All sections</h1>${legend}
     <div class="overview-controls" aria-label="Map controls"><button data-zoom="in" aria-label="Zoom in">+</button>
     <button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="reset">Reset</button></div>
     <svg xmlns="${ns}" class="overview-panel" role="group" aria-label="Interactive cemetery map">
-      <g id="cemetery-overview-v7">${groups.join("")}</g></svg></main>`;
+      <g id="cemetery-overview-v8">${groups.join("")}</g></svg></main>`;
 }
 
 export function bindOverview() {

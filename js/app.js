@@ -1,4 +1,4 @@
-import { CEMETERY_EMAIL, DATA_INDEX } from "./config.js";
+import { CEMETERY_EMAIL, DATA_INDEX, LOCATION_URLS } from "./config.js";
 import { searchIndex, normalizePlotId } from "./search.js";
 
 import { chooseTitle } from "./tile-text.js";
@@ -39,6 +39,7 @@ function parseRoute() {
 
   if (parts.length === 0 || parts[0] === "home") return { name: "home" };
   if (["overview", "names"].includes(parts[0])) return { name: parts[0] };
+  if (path === "/location") return { name: "location" };
   if (parts[0] === "sections") return { name: "sections" };
   if (parts[0] === "section" && parts[1]) return { name: "section", id: parts[1], focus: new URLSearchParams(raw.split("?")[1]).get("focus") };
   if (parts[0] === "p" && parts[1]) return { name: "person", id: decodeURIComponent(parts[1]), record: parts[2] };
@@ -130,6 +131,7 @@ function siteHeader(active) {
     ["#/overview", "All sections", "overview"],
     ["#/sections", "Sections", "sections"],
     ["#/names", "Names", "names"],
+    ["#/location", "Location", "location"],
     ["#/background", "Background", "background"],
   ];
   const links = nav
@@ -523,7 +525,40 @@ function viewError(message) {
   `;
 }
 
+function viewLocation() {
+  return siteHeader("location") + `
+    <main class="page">
+      <h1>Location</h1>
+      <p>Anshe Sfard Cemetery, 310 Swartz Rd, Akron, OH 44319</p>
+      <div class="location-controls" role="group" aria-label="Map view">
+        <button type="button" data-view="map" aria-pressed="true">Map</button>
+        <button type="button" data-view="satellite" aria-pressed="false">Satellite</button>
+      </div>
+      <iframe class="location-map" src="${escapeHtml(LOCATION_URLS.map)}" title="Map of Anshe Sfard Cemetery"
+        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <p class="location-links">
+        <a href="${escapeHtml(LOCATION_URLS.open)}" target="_blank" rel="noopener">Open in Google Maps</a>
+        <a href="${escapeHtml(LOCATION_URLS.directions)}" target="_blank" rel="noopener">Directions</a>
+      </p>
+    </main>`;
+}
+
+function bindLocation() {
+  const frame = appEl.querySelector(".location-map");
+  const buttons = appEl.querySelectorAll(".location-controls button");
+  for (const button of buttons) {
+    button.addEventListener("click", () => {
+      if (button.getAttribute("aria-pressed") === "true") return;
+      const view = button.dataset.view;
+      frame.title = view === "satellite" ? "Satellite view of Anshe Sfard Cemetery" : "Map of Anshe Sfard Cemetery";
+      frame.src = LOCATION_URLS[view];
+      for (const choice of buttons) choice.setAttribute("aria-pressed", String(choice === button));
+    });
+  }
+}
+
 function bindPage(route) {
+  if (route.name === "location") bindLocation();
   if (route.name === "overview") bindOverview();
   if (route.name === "names") bindNames(index, plotById, recordPath, escapeHtml, statusLabel);
   if (route.name === "section") bindMap(route.focus);
@@ -569,6 +604,7 @@ async function render() {
       if (!response.ok) throw new Error("Could not load the cemetery map.");
       html = siteHeader("overview") + overviewMap(index, await response.json(), tileInfo, escapeHtml, legend());
     } else if (route.name === "names") html = siteHeader("names") + namesTable();
+    else if (route.name === "location") html = viewLocation();
     else if (route.name === "sections") html = viewSections();
     else if (route.name === "section") {
       const block = await loadSection(route.id);

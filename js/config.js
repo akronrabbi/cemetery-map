@@ -12,3 +12,12 @@ export const CEMETERY = {
 export const CEMETERY_EMAIL = "office@akronshul.com";
 
 export const DATA_INDEX = "./data/index.json";
+
+const coordinates = `${CEMETERY.lat},${CEMETERY.lng}`;
+const embedBase = `https://maps.google.com/maps?q=${coordinates}&z=18`;
+export const LOCATION_URLS = {
+  map: `${embedBase}&output=embed`,
+  satellite: `${embedBase}&t=k&output=embed`,
+  open: `https://www.google.com/maps/search/?api=1&query=${coordinates}`,
+  directions: `https://www.google.com/maps/dir/?api=1&destination=${coordinates}`,
+};

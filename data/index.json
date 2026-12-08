@@ -10,7 +10,7 @@
   "sections": [
     {
       "id": "1",
-      "label": "Section 1 - Hillside",
+      "label": "Section 1",
       "status": "active",
       "file": "data/sections/1.json",
       "columns": [
@@ -27,7 +27,7 @@
     },
     {
       "id": "2",
-      "label": "Section 2 - Main",
+      "label": "Section 2",
       "status": "active",
       "file": "data/sections/2.json",
       "columns": [
@@ -46,7 +46,7 @@
     },
     {
       "id": "3",
-      "label": "Section 3 - Main",
+      "label": "Section 3",
       "status": "active",
       "file": "data/sections/3.json",
       "columns": [

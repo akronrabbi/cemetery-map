@@ -578,3 +578,24 @@ a.block-card:hover { background: #dce5d7; }
   .names-page th, .names-page td { padding: .55rem .18rem; }
   .names-page td:nth-child(3) { white-space: nowrap; }
 }
+
+.location-controls, .location-links { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+.location-controls { margin-bottom: .75rem; }
+.location-controls button {
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: .25rem;
+  padding: .35rem .85rem;
+  cursor: pointer;
+}
+.location-controls button[aria-pressed="true"] {
+  background: var(--sage-soft);
+  border-color: var(--sage);
+  font-weight: bold;
+}
+.location-map { display: block; width: 100%; aspect-ratio: 4 / 3; min-height: 14rem; border: 0; }
+@media (min-width: 720px) {
+  .location-map { aspect-ratio: 16 / 10; }
+}
