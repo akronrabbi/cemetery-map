@@ -253,7 +253,12 @@ function bindSearch(initial = "") {
 function viewHome() {
   const { name, nameHe, address } = index.cemetery;
   const banner = !location.hash || location.hash === "#/"
-    ? '<p class="dedication-banner"><a class="dedication-link" href="#/dedication">This website and our cemetery are dedicated in loving memory of David Rabinovitz, of blessed memory, and his family.</a></p>'
+    ? `<a class="dedication-banner" href="#/dedication">
+        <span class="eyebrow">In Loving Memory</span>
+        <strong>David Rabinovitz, of blessed memory</strong>
+        <span class="memorial-family">and his family</span>
+        <span class="memorial-caption">This website and our cemetery are dedicated in loving memory of David Rabinovitz, of blessed memory, and his family.</span>
+      </a>`
     : "";
   return `${siteHeader("home")}
     ${banner}
@@ -326,7 +331,7 @@ function mapStage(section) {
       const tile = tileInfo(plot);
       return `<a class="stone ${plot.status}" href="${tile.href}" data-plot="${plot.id}"
         data-number="${plot.number}" tabindex="${i === 0 && j === 0 ? 0 : -1}"
-        aria-label="${escapeHtml(tile.aria)}">${tile.title ? `<span class="tile-name">${escapeHtml(tile.title)}</span><small>${plot.number}</small>` : plot.number}</a>`;
+        aria-label="${escapeHtml(tile.aria)}">${tile.title ? `<span class="tile-name">${escapeHtml(tile.title)}</span>` : ""}<small>${escapeHtml(plot.id)}</small></a>`;
     }).join("");
     return `<div class="map-column" role="group" aria-label="Column ${column}">
       <strong>Column ${column}</strong>${cells}</div>`;

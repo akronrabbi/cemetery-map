@@ -12,14 +12,28 @@ function stone(plot, cell, info, escape) {
     if (lines.length <= 3 && (lines.length+1)*size*1.1 <= h*0.76) break;
   }
   const step = size*1.1, start = h*.63 - lines.length*step/2;
-  const text = [...lines,plot.number].map((line,i) =>
-    `<text x="${w/2}" y="${start+i*step}" font-size="${lines.length && i===lines.length ? size*.8 : size}">${escape(line)}</text>`).join("");
+  const codeSize = Math.min(lines.length ? size*.8 : size, (w-5)/plot.id.length);
+  const text = [...lines,plot.id].map((line,i) =>
+    `<text x="${w/2}" y="${start+i*step}" font-size="${i===lines.length ? codeSize : size}">${escape(line)}</text>`).join("");
   return `<a data-plot="${plot.id}" href="${info.href}" aria-label="${escape(info.aria)}"
     transform="translate(${x+.5} ${y+.4})" class="ov-stone ${plot.status}">
     <path d="M0,${h} V${h*.38} C0,${-h*.12} ${w},${-h*.12} ${w},${h*.38} V${h} Z"/><svg width="${w}" height="${h}" class="stone-lettering">${text}</svg></a>`;
 }
 
 export function overviewMap(index, layout, tileInfo, escape, legend) {
+  // Fit the filled path separately from its fixed-size labels.
+  const road = `<g class="overview-road" pointer-events="none" role="img"
+      aria-label="Road around Section 1, open at the top toward Swartz Rd">
+      <path fill="#cec8bd" d="M0 150 V1510 A44 44 0 0 0 44 1554 H492
+        A44 44 0 0 0 536 1510 V150 H512 V1510 A20 20 0 0 1 492 1530
+        H44 A20 20 0 0 1 24 1510 V150 Z"/>
+      <g transform="translate(268 150)"><g class="overview-label">
+        <text y="-6">Swartz Rd</text>
+      </g></g>
+      <g transform="translate(12 500) rotate(-90)"><g class="overview-label">
+        <text class="road-caption" dominant-baseline="central" style="font-size: 10px; fill: #6f6a60">Road</text>
+      </g></g>
+    </g>`;
   const groups = index.sections.map(section => {
     const plots = index.plots.filter(p => p.section === section.id && layout[p.id]);
     const cells = plots.map(p => layout[p.id]);
@@ -27,7 +41,7 @@ export function overviewMap(index, layout, tileInfo, escape, legend) {
     const x=edge(0,Math.min)-2, y=edge(1,Math.min)-2;
     const width=edge(2,Math.max)-x+2, height=edge(3,Math.max)-y+2;
     const right = section.id === "3";
-    const labelX = right ? x+width : x;
+    const labelX = right ? x+width : 0; // Align the west labels outside the road.
     return `<g data-section="${section.id}">
       <a href="#/section/${section.id}" aria-label="${escape(section.label)}" class="section-outline">
         <rect x="${x}" y="${y}" width="${width}" height="${height}"/></a>
@@ -42,26 +56,31 @@ export function overviewMap(index, layout, tileInfo, escape, legend) {
     <div class="overview-controls" aria-label="Map controls"><button data-zoom="in" aria-label="Zoom in">+</button>
     <button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="reset">Reset</button></div>
     <svg xmlns="${ns}" class="overview-panel" role="group" aria-label="Interactive cemetery map">
-      <g id="cemetery-overview-v8">${groups.join("")}</g></svg></main>`;
+      <g id="cemetery-overview-v8">${road}${groups.join("")}</g></svg></main>`;
 }
 
 export function bindOverview() {
   const panel = document.querySelector(".overview-panel");
   const world = panel.firstElementChild;
   const labels = [...world.querySelectorAll(".overview-label")];
-  const bounds = [...world.querySelectorAll(".section-outline rect")].map(r => r.getBBox());
+  const roadCaption = world.querySelector(".road-caption");
+  const bounds = [...world.querySelectorAll(".overview-road path, .section-outline rect")].map(r => r.getBBox());
   const left=Math.min(...bounds.map(b=>b.x)), top=Math.min(...bounds.map(b=>b.y));
   const right=Math.max(...bounds.map(b=>b.x+b.width)), bottom=Math.max(...bounds.map(b=>b.y+b.height));
   let scale, fit, x, y;
   function draw() {
     world.setAttribute("transform", `translate(${x} ${y}) scale(${scale})`);
     labels.forEach(label => label.setAttribute("transform", `scale(${1/scale})`));
+    // Allow a pixel of clearance on either side of the lettering.
+    roadCaption.style.display = 24*scale >= 12 ? "" : "none";
   }
   function reset() {
-    fit = Math.min((panel.clientWidth-140)/(right-left), (panel.clientHeight-18)/(bottom-top));
+    const topPadding = 24, bottomPadding = 9;
+    const availableHeight = panel.clientHeight-topPadding-bottomPadding;
+    fit = Math.min((panel.clientWidth-140)/(right-left), availableHeight/(bottom-top));
     scale = Math.max(.01, fit);
     x = (panel.clientWidth-(left+right)*scale)/2;
-    y = (panel.clientHeight-(top+bottom)*scale)/2;
+    y = topPadding+(availableHeight-(top+bottom)*scale)/2;
     draw();
   }
   function zoom(factor, from, to=from) {
