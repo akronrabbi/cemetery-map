@@ -1,0 +1,131 @@
+import { wrapTitle } from "./tile-text.js";
+
+const ns = "http://www.w3.org/2000/svg";
+
+function stone(plot, cell, info, escape) {
+  const [x,y,right,bottom] = cell;
+  const w = right-x-1, h = bottom-y-0.8;
+  let lines = [], size = 4.6;
+  // Wrap in map units so the lettering scales uniformly with the source cells.
+  for (; size >= 2; size -= 0.2) {
+    lines = wrapTitle(info.title, w-5, size);
+    if (lines.length <= 3 && (lines.length+1)*size*1.1 <= h*0.76) break;
+  }
+  const step = size*1.1, start = h*.63 - lines.length*step/2;
+  const text = [...lines,plot.number].map((line,i) =>
+    `<text x="${w/2}" y="${start+i*step}" font-size="${lines.length && i===lines.length ? size*.8 : size}">${escape(line)}</text>`).join("");
+  return `<a data-plot="${plot.id}" href="${info.href}" aria-label="${escape(info.aria)}"
+    transform="translate(${x+.5} ${y+.4})" class="ov-stone ${plot.status}">
+    <path d="M0,${h} V${h*.38} C0,${-h*.12} ${w},${-h*.12} ${w},${h*.38} V${h} Z"/><svg width="${w}" height="${h}" class="stone-lettering">${text}</svg></a>`;
+}
+
+export function overviewMap(index, layout, tileInfo, escape, legend) {
+  const groups = index.sections.map(section => {
+    const plots = index.plots.filter(p => p.section === section.id && layout[p.id]);
+    const cells = plots.map(p => layout[p.id]);
+    const edge = (k,fn) => fn(...cells.map(c => c[k]));
+    const x=edge(0,Math.min)-2, y=edge(1,Math.min)-2;
+    const width=edge(2,Math.max)-x+2, height=edge(3,Math.max)-y+2;
+    const right = section.id === "3";
+    const labelX = right ? x+width : x;
+    return `<g data-section="${section.id}">
+      <a href="#/section/${section.id}" aria-label="${escape(section.label)}" class="section-outline">
+        <rect x="${x}" y="${y}" width="${width}" height="${height}"/></a>
+      ${plots.map(p => stone(p, layout[p.id], tileInfo(p, layout[p.id][2]-layout[p.id][0]-6, 4.6, 3), escape)).join("")}
+      <g transform="translate(${labelX} ${y+height*.45})"><a class="overview-label"
+        href="#/section/${section.id}" aria-label="${escape(section.label)}">
+        <rect x="${right ? 4 : -66}" y="-19" width="62" height="38" rx="3"/>
+        <text x="${right ? 35 : -35}" y="-1">Section ${section.id}</text>
+        <text x="${right ? 35 : -35}" y="13">${right ? "Main" : section.label.split(" - ")[1]}</text>
+      </a></g></g>`;
+  });
+  return `<main class="page overview-page"><h1>All sections</h1>${legend}
+    <div class="overview-controls" aria-label="Map controls"><button data-zoom="in" aria-label="Zoom in">+</button>
+    <button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="reset">Reset</button></div>
+    <svg xmlns="${ns}" class="overview-panel" role="group" aria-label="Interactive cemetery map">
+      <g id="cemetery-overview-v7">${groups.join("")}</g></svg></main>`;
+}
+
+export function bindOverview() {
+  const panel = document.querySelector(".overview-panel");
+  const world = panel.firstElementChild;
+  const labels = [...world.querySelectorAll(".overview-label")];
+  const bounds = [...world.querySelectorAll(".section-outline rect")].map(r => r.getBBox());
+  const left=Math.min(...bounds.map(b=>b.x)), top=Math.min(...bounds.map(b=>b.y));
+  const right=Math.max(...bounds.map(b=>b.x+b.width)), bottom=Math.max(...bounds.map(b=>b.y+b.height));
+  let scale, fit, x, y;
+  function draw() {
+    world.setAttribute("transform", `translate(${x} ${y}) scale(${scale})`);
+    labels.forEach(label => label.setAttribute("transform", `scale(${1/scale})`));
+  }
+  function reset() {
+    fit = Math.min((panel.clientWidth-140)/(right-left), (panel.clientHeight-18)/(bottom-top));
+    scale = Math.max(.01, fit);
+    x = (panel.clientWidth-(left+right)*scale)/2;
+    y = (panel.clientHeight-(top+bottom)*scale)/2;
+    draw();
+  }
+  function zoom(factor, from, to=from) {
+    const next = Math.max(fit, Math.min(12, scale*factor));
+    x = to.x-(from.x-x)*next/scale;
+    y = to.y-(from.y-y)*next/scale;
+    scale = next;
+    draw();
+  }
+  function point(e) {
+    const r = panel.getBoundingClientRect();
+    return {x:e.clientX-r.left, y:e.clientY-r.top};
+  }
+  const center = () => ({x:panel.clientWidth/2,y:panel.clientHeight/2});
+  document.querySelectorAll("[data-zoom]").forEach(button => button.onclick = () => {
+    if (button.dataset.zoom === "reset") reset();
+    else zoom(button.dataset.zoom === "in" ? 1.8 : 1/1.8, center());
+  });
+  panel.addEventListener("wheel", e => {
+    e.preventDefault();
+    zoom(Math.exp(-Math.sign(e.deltaY)*.23),point(e));
+  }, {passive:false});
+
+  const pointers = new Map();
+  let dragged = false, origin;
+  const mid = (a,b) => ({x:(a.x+b.x)/2,y:(a.y+b.y)/2});
+  const dist = (a,b) => Math.hypot(a.x-b.x,a.y-b.y);
+  panel.addEventListener("pointerdown", e => {
+    if (e.button !== 0) return;
+    if (!pointers.size) { origin=point(e); dragged=false; }
+    else dragged=true;
+    pointers.set(e.pointerId,point(e));
+    e.target.setPointerCapture(e.pointerId);
+  });
+  panel.addEventListener("pointermove", e => {
+    if (!pointers.has(e.pointerId)) return;
+    const prev = pointers.get(e.pointerId), next=point(e);
+    const other = [...pointers].find(([id]) => id !== e.pointerId)?.[1];
+    if (other) {
+      zoom(dist(next,other)/Math.max(1,dist(prev,other)),mid(prev,other),mid(next,other));
+    } else if (dragged || dist(origin,next)>4) {
+      const last = dragged ? prev : origin;
+      dragged=true;
+      x+=next.x-last.x; y+=next.y-last.y; draw();
+    }
+    pointers.set(e.pointerId,next);
+  });
+  panel.addEventListener("lostpointercapture", e => pointers.delete(e.pointerId));
+  for (const type of ["pointerup","pointercancel"]) panel.addEventListener(type,e=>pointers.delete(e.pointerId));
+  panel.addEventListener("click", e => {
+    if (dragged && e.detail) { e.preventDefault(); e.stopPropagation(); }
+  },true);
+  panel.addEventListener("focusin", e => {
+    if (!e.target.matches("a:focus-visible") || pointers.size) return;
+    const rect=e.target.getBoundingClientRect(), viewport=panel.getBoundingClientRect();
+    if (rect.left<viewport.left || rect.right>viewport.right || rect.top<viewport.top || rect.bottom>viewport.bottom) {
+      x+=viewport.left+viewport.width/2-rect.left-rect.width/2;
+      y+=viewport.top+viewport.height/2-rect.top-rect.height/2;
+      draw();
+    }
+  });
+  reset();
+  const observer = new ResizeObserver(reset);
+  observer.observe(panel);
+  window.addEventListener("hashchange",()=>observer.disconnect(),{once:true});
+}

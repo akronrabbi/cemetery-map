@@ -1,8 +1,13 @@
 import { CEMETERY_EMAIL, DATA_INDEX } from "./config.js";
 import { searchIndex, normalizePlotId } from "./search.js";
 
+import { chooseTitle } from "./tile-text.js";
+import { overviewMap, bindOverview } from "./overview.js";
+import { namesTable, bindNames } from "./names.js";
+
 const appEl = document.getElementById("app");
 let index = null;
+let peopleById, plotsById;
 const blockCache = new Map();
 
 function recordPath(person) {
@@ -33,6 +38,7 @@ function parseRoute() {
   const parts = path.split("/").filter(Boolean);
 
   if (parts.length === 0 || parts[0] === "home") return { name: "home" };
+  if (["overview", "names"].includes(parts[0])) return { name: parts[0] };
   if (parts[0] === "sections") return { name: "sections" };
   if (parts[0] === "section" && parts[1]) return { name: "section", id: parts[1], focus: new URLSearchParams(raw.split("?")[1]).get("focus") };
   if (parts[0] === "p" && parts[1]) return { name: "person", id: decodeURIComponent(parts[1]), record: parts[2] };
@@ -56,7 +62,7 @@ function personById(id, record) {
 
 function plotById(id) {
   const want = normalizePlotId(id);
-  return (index.plots || []).find((p) => normalizePlotId(p.id) === want) || null;
+  return plotsById.get(want) || null;
 }
 
 async function loadIndex() {
@@ -64,6 +70,8 @@ async function loadIndex() {
   const res = await fetch(DATA_INDEX);
   if (!res.ok) throw new Error(`Could not load cemetery data (${res.status}).`);
   index = await res.json();
+  peopleById = new Map(index.people.map(p => [p.id, p]));
+  plotsById = new Map(index.plots.map(p => [p.id, p]));
   return index;
 }
 
@@ -119,7 +127,9 @@ function portrait(person) {
 function siteHeader(active) {
   const nav = [
     ["#/", "Home", "home"],
+    ["#/overview", "All sections", "overview"],
     ["#/sections", "Sections", "sections"],
+    ["#/names", "Names", "names"],
     ["#/background", "Background", "background"],
   ];
   const links = nav
@@ -247,7 +257,7 @@ function viewHome() {
         ${searchBox()}
         <p class="address">${escapeHtml(address)}</p>
       </div>
-      <h2 class="map-heading">Explore the cemetery</h2>
+      <h2 class="map-heading"><a href="#/overview">Explore the cemetery →</a></h2>
       ${sectionCards()}
     </main>`;
 }
@@ -289,14 +299,26 @@ function miniRows(rows, plots, selected) {
   ).join("")}</div>`;
 }
 
+function tileInfo(plot, width = 114, size = 15, maxLines = 3) {
+  const names = plot.status === "occupied"
+    ? plot.personIds.map(id => peopleById.get(id).nameEn) : [];
+  const label = chooseTitle(names, width, size, maxLines);
+  const route = plot.status === "occupied" && names.length === 1 ? "p" : "plot";
+  return {
+    title: label || (plot.status === "reserved" ? "Reserved" : ""),
+    aria: [plot.id, label, statusLabel(plot.status)].filter(Boolean).join(", "),
+    href: `#/${route}/${plot.id}`
+  };
+}
+
 function mapStage(section) {
   const columns = section.columns.map((column, i) => {
     const plots = rowPlots(section.plots, column);
     const cells = plots.map((plot, j) => {
-      const route = plot.status === "occupied" && plot.personIds.length === 1 ? "p" : "plot";
-      return `<a class="stone ${plot.status}" href="#/${route}/${plot.id}" data-plot="${plot.id}"
+      const tile = tileInfo(plot);
+      return `<a class="stone ${plot.status}" href="${tile.href}" data-plot="${plot.id}"
         data-number="${plot.number}" tabindex="${i === 0 && j === 0 ? 0 : -1}"
-        aria-label="${plot.id}, ${statusLabel(plot.status)}">${plot.number}</a>`;
+        aria-label="${escapeHtml(tile.aria)}">${tile.title ? `<span class="tile-name">${escapeHtml(tile.title)}</span><small>${plot.number}</small>` : plot.number}</a>`;
     }).join("");
     return `<div class="map-column" role="group" aria-label="Column ${column}">
       <strong>Column ${column}</strong>${cells}</div>`;
@@ -502,6 +524,8 @@ function viewError(message) {
 }
 
 function bindPage(route) {
+  if (route.name === "overview") bindOverview();
+  if (route.name === "names") bindNames(index, plotById, recordPath, escapeHtml, statusLabel);
   if (route.name === "section") bindMap(route.focus);
   const img = appEl.querySelector("[data-local-photo]");
   if (img) {
@@ -540,6 +564,11 @@ async function render() {
     const route = parseRoute();
     let html = "";
     if (route.name === "home") html = viewHome();
+    else if (route.name === "overview") {
+      const response = await fetch("./data/layout.json");
+      if (!response.ok) throw new Error("Could not load the cemetery map.");
+      html = siteHeader("overview") + overviewMap(index, await response.json(), tileInfo, escapeHtml, legend());
+    } else if (route.name === "names") html = siteHeader("names") + namesTable();
     else if (route.name === "sections") html = viewSections();
     else if (route.name === "section") {
       const block = await loadSection(route.id);
