@@ -21,3 +21,5 @@ export const LOCATION_URLS = {
   open: `https://www.google.com/maps/search/?api=1&query=${coordinates}`,
   directions: `https://www.google.com/maps/dir/?api=1&destination=${coordinates}`,
 };
+
+export const ADMIN_API_BASE = 'https://br-spring-cherry-bewrfdmu-cemeteryapi.compute.c-9.us-east-2.aws.neon.tech';

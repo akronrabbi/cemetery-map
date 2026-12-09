@@ -1,3 +1,4 @@
+import { adminPage, bindAdminBar, bindAdminPage, isAdmin, loadOverrides, mergeOverrides, openEditor } from "./admin.js";
 import { initMenu } from "./menu.js";
 import { CEMETERY_EMAIL, DATA_INDEX, LOCATION_URLS } from "./config.js";
 import { searchIndex, normalizePlotId } from "./search.js";
@@ -8,7 +9,8 @@ import { namesTable, bindNames } from "./names.js";
 
 const appEl = document.getElementById("app");
 let index = null;
-let peopleById, plotsById;
+let staticIndex;
+let peopleById, plotsById, publicIndex;
 const blockCache = new Map();
 
 function recordPath(person) {
@@ -39,7 +41,7 @@ function parseRoute() {
   const parts = path.split("/").filter(Boolean);
 
   if (parts.length === 0 || parts[0] === "home") return { name: "home" };
-  if (["overview", "names"].includes(parts[0])) return { name: parts[0] };
+  if (["overview", "names", "admin"].includes(parts[0])) return { name: parts[0] };
   if (path === "/location") return { name: "location" };
   if (parts[0] === "sections") return { name: "sections" };
   if (parts[0] === "section" && parts[1]) return { name: "section", id: parts[1], focus: new URLSearchParams(raw.split("?")[1]).get("focus") };
@@ -68,25 +70,41 @@ function plotById(id) {
   return plotsById.get(want) || null;
 }
 
-async function loadIndex() {
+async function loadIndex(freshOverrides) {
   if (index) return index;
-  const res = await fetch(DATA_INDEX);
-  if (!res.ok) throw new Error(`Could not load cemetery data (${res.status}).`);
-  index = await res.json();
+  if (!staticIndex) {
+    const res = await fetch(DATA_INDEX);
+    if (!res.ok) throw new Error(`Could not load cemetery data (${res.status}).`);
+    staticIndex = await res.json();
+  }
+  const overrides = freshOverrides ?? await loadOverrides();
+  index = overrides.length ? mergeOverrides(structuredClone(staticIndex), overrides) : staticIndex;
+  appEl?.classList.toggle("admin-wrap", overrides.length > 0);
   peopleById = new Map(index.people.map(p => [p.id, p]));
   plotsById = new Map(index.plots.map(p => [p.id, p]));
+  publicIndex = overrides.length ? {
+    ...index, people: index.people.filter(person => plotById(person.plotId)?.status !== "reserved")
+  } : index;
   return index;
 }
 
-async function loadSection(id) {
-  if (blockCache.has(id)) return blockCache.get(id);
+export async function refreshData(required = false) {
+  const overrides = await loadOverrides(true, required);
+  index = null;
+  blockCache.clear();
+  return { index: await loadIndex(overrides), overrides };
+}
+
+export async function loadSection(id, freshOverrides) {
+  const sourceIndex = index;
+  if (!freshOverrides && blockCache.has(id)) return blockCache.get(id);
   const meta = (index.sections || []).find((b) => b.id === id);
   if (meta?.status !== "active") throw new Error("This section map is unavailable.");
   const file = meta.file;
   const res = await fetch(`./${file}`);
   if (!res.ok) throw new Error(`Could not load Section ${id}.`);
-  const data = await res.json();
-  blockCache.set(id, data);
+  const data = mergeOverrides(await res.json(), freshOverrides ?? await loadOverrides());
+  if (!freshOverrides && sourceIndex === index) blockCache.set(id, data);
   return data;
 }
 
@@ -121,7 +139,7 @@ function dateLine(person) {
 
 function portrait(person) {
   const words = person.nameEn.trim().split(/\s+/);
-  const initials = words[0][0] + (words.length > 1 ? words.at(-1)[0] : "");
+  const initials = (words[0][0] || "") + (words.length > 1 ? words.at(-1)[0] : "");
   const url = person.localPhoto;
   return `<div class="portrait"><span aria-hidden="true">${escapeHtml(initials)}</span>
     ${url ? `<img hidden data-local-photo="${escapeHtml(url)}" alt="Headstone record for ${escapeHtml(person.plotId)}">` : ""}</div>`;
@@ -242,13 +260,13 @@ function bindSearch(initial = "") {
   const input = document.getElementById("q");
   const form = document.querySelector(".search-form");
   if (!input) return;
-  const run = () => renderSearchResults(searchIndex(index, input.value), input.value);
+  const run = () => renderSearchResults(searchIndex(publicIndex, input.value), input.value);
   input.addEventListener("input", run);
   input.addEventListener("search", run);
   if (form) {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
-      const results = searchIndex(index, input.value);
+      const results = searchIndex(publicIndex, input.value);
       if (results.people.length === 1 && results.plots.length <= 1) {
         navigate(recordPath(results.people[0]));
       } else if (!results.people.length && results.plots.length === 1) {
@@ -337,7 +355,7 @@ function tileInfo(plot, width = 114, size = 15, maxLines = 3) {
   const names = plot.status === "occupied"
     ? plot.personIds.map(id => peopleById.get(id).nameEn) : [];
   const label = chooseTitle(names, width, size, maxLines);
-  const route = plot.status === "occupied" && names.length === 1 ? "p" : "plot";
+  const route = !isAdmin() && plot.status === "occupied" && names.length === 1 ? "p" : "plot";
   return {
     title: label || (plot.status === "reserved" ? "Reserved" : ""),
     aria: [plot.id, label, statusLabel(plot.status)].filter(Boolean).join(", "),
@@ -440,6 +458,14 @@ function breadcrumb(plot) {
     <a href="#/section/${plot.section}?focus=${plot.id}">Section ${plot.section}</a> / <a href="#/plot/${plot.id}">${plot.id}</a></nav>`;
 }
 
+function editButton() {
+  return isAdmin() ? '<button type="button" class="admin-button" data-edit>Edit</button>' : "";
+}
+
+function notesLine(notes) {
+  return notes?.trim() ? `<p class="admin-notes"><strong>Notes</strong> ${escapeHtml(notes)}</p>` : "";
+}
+
 function viewPerson(person, plot, block, active = "person") {
   const dates = dateLine(person);
   const dateSource = !person.birth && !person.death && dates ? " (Find a Grave)" : "";
@@ -457,7 +483,8 @@ function viewPerson(person, plot, block, active = "person") {
       <div class="person-layout">
         ${portrait(person)}
         <div class="person-body">
-          <h1>${escapeHtml(person.nameEn)}</h1>
+          <h1>${escapeHtml(person.nameEn)}</h1>${editButton()}
+          ${notesLine(plot.notes)}${notesLine(person.notes)}
           ${heName}
           ${dates ? `<p class="dates">${escapeHtml(dates)}${dateSource}</p>` : ""}
           ${heDate}
@@ -508,7 +535,7 @@ function viewPlot(plot, block) {
   }
 
   const records = plot.personIds.map(id => block.people.find(person => person.id === id));
-  if (records.length) {
+  if (records.length && plot.status !== "reserved") {
     body += `<ul>${records.map(person =>
       `<li><a href="${recordPath(person)}">${escapeHtml(person.nameEn)}</a></li>`
     ).join("")}</ul>`;
@@ -517,7 +544,8 @@ function viewPlot(plot, block) {
     ${siteHeader("plot")}
     <article class="page card-page">
       ${breadcrumb(plot)}
-      ${body}
+      ${body.replace("</h1>", "</h1>" + editButton())}
+      ${notesLine(plot.notes)}
     </article>
   `;
 }
@@ -604,9 +632,20 @@ function bindLocation() {
 }
 
 function bindPage(route) {
+  bindAdminBar(render);
+  if (route.name === "admin") bindAdminPage(render);
+  const edit = appEl.querySelector("[data-edit]");
+  if (edit) {
+    const plot = plotById(route.id);
+    edit.onclick = () => openEditor(plot, plot.personIds.map(id => peopleById.get(id)), refreshData, () => {
+      if (route.name === "person" && !personById(route.id, route.record) && parseRoute().name === "person")
+        navigate(`#/plot/${plot.id}`, true);
+      return render();
+    });
+  }
   if (route.name === "location") bindLocation();
   if (route.name === "overview") bindOverview();
-  if (route.name === "names") bindNames(index, plotById, recordPath, escapeHtml, statusLabel);
+  if (route.name === "names") bindNames(publicIndex, plotById, recordPath, escapeHtml, statusLabel);
   if (route.name === "section") bindMap(route.focus);
   const img = appEl.querySelector("[data-local-photo]");
   if (img) {
@@ -645,6 +684,7 @@ async function render() {
     const route = parseRoute();
     let html = "";
     if (route.name === "home") html = viewHome();
+    else if (route.name === "admin") html = siteHeader("admin") + adminPage();
     else if (route.name === "overview") {
       const response = await fetch("./data/layout.json");
       if (!response.ok) throw new Error("Could not load the cemetery map.");
@@ -660,7 +700,8 @@ async function render() {
       if (person) {
         const plot = plotById(person.plotId);
         const block = await loadSection(plot.section);
-        html = viewPerson(block.people.find(record => record.id === person.id), plot, block);
+        html = plot.status === "reserved" ? viewPlot(plot, block)
+          : viewPerson(block.people.find(record => record.id === person.id), plot, block);
       } else html = viewError("That person was not found.");
     } else if (route.name === "plot") {
       const plot = plotById(route.id);
@@ -680,10 +721,12 @@ async function render() {
   }
 }
 
-initMenu();
-const fallback = document.querySelector(".nojs-fallback");
-if (fallback) fallback.hidden = true;
-window.addEventListener("hashchange", render);
-const personParam = new URLSearchParams(location.search).get("p");
-if (personParam) history.replaceState(null, "", `${location.pathname}#/p/${encodeURIComponent(personParam)}`);
-render();
+if (appEl) {
+  initMenu();
+  const fallback = document.querySelector(".nojs-fallback");
+  if (fallback) fallback.hidden = true;
+  window.addEventListener("hashchange", render);
+  const personParam = new URLSearchParams(location.search).get("p");
+  if (personParam) history.replaceState(null, "", `${location.pathname}#/p/${encodeURIComponent(personParam)}`);
+  render();
+}

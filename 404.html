@@ -16,6 +16,7 @@
   <footer class="site-footer">
     <p>Anshe Sfard - Revere Road Synagogue, Akron, Ohio</p>
     <p><a class="dedication-link" href="./index.html#/dedication">Dedicated in memory of David Rabinovitz, z"l, and his family.</a></p>
+    <p><a class="admin-footer-link" href="./index.html#/admin">Admin</a></p>
   </footer>
 <noscript><div class="nojs-fallback"><section id="/location">
       <h2>Location</h2>
@@ -669,5 +670,9 @@
 <li data-record="P0336">William Mendel - 3-D-28</li>
 <li data-record="P0566">William Tapper - 3-D-14</li>
 </ul></section></div></noscript>
+  <script type="module">
+    import { bindAdminBar } from "./js/admin.js";
+    bindAdminBar(() => location.reload());
+  </script>
 </body>
 </html>
