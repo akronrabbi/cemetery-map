@@ -1,7 +1,20 @@
+import { formatName } from "./name-format.js";
 import { searchIndex } from "./search.js";
 
 const fields = ["Name", "Section", "Plot ID", "Status"];
 const collator = new Intl.Collator("en", { sensitivity: "base", numeric: true });
+
+export function compareSortKeys(left, right, direction = 1) {
+  if (!left || !right) return Number(!left) - Number(!right);
+  const leftParts = left.split("|");
+  const rightParts = right.split("|");
+  const sharedLength = Math.min(leftParts.length, rightParts.length);
+  for (let i = 0; i < sharedLength; i++) {
+    const order = collator.compare(leftParts[i], rightParts[i]);
+    if (order) return direction * order;
+  }
+  return direction * (leftParts.length - rightParts.length);
+}
 
 export function namesTable() {
   return `<main class="page names-page"><h1>Names</h1>
@@ -18,9 +31,10 @@ export function bindNames(index, plotById, recordPath, escape, statusLabel) {
   const input = root.querySelector("input");
   const buttons = [...root.querySelectorAll("[data-sort]")];
   let field = 0, direction = 1;
-  function values(person) {
+  function makeRow(person) {
     const plot = plotById(person.plotId);
-    return [person.nameEn, plot.section, plot.id, statusLabel(plot.status)];
+    const { display, sortKey } = formatName(person.nameEn);
+    return { person, sortKey, cells: [display, plot.section, plot.id, statusLabel(plot.status)] };
   }
   function update() {
     let people = index.people;
@@ -30,9 +44,12 @@ export function bindNames(index, plotById, recordPath, escape, statusLabel) {
       const records = new Set(matches.people);
       people = people.filter(p => records.has(p) || plotIds.has(p.plotId));
     }
-    const rows = people.map(p => ({ person: p, cells: values(p) }));
-    rows.sort((a,b) => direction * collator.compare(a.cells[field], b.cells[field])
-      || collator.compare(a.person.nameEn, b.person.nameEn));
+    const rows = people.map(makeRow);
+    rows.sort((a, b) => {
+      if (field === 0) return compareSortKeys(a.sortKey, b.sortKey, direction);
+      return direction * collator.compare(a.cells[field], b.cells[field])
+        || compareSortKeys(a.sortKey, b.sortKey);
+    });
     root.querySelector("tbody").innerHTML = rows.map(({person, cells}) =>
       `<tr><td><a href="${recordPath(person)}">${escape(cells[0])}</a></td>${cells.slice(1).map(c =>
         `<td>${escape(c)}</td>`).join("")}</tr>`).join("");

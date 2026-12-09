@@ -67,14 +67,16 @@ export async function collectExportData() {
     ...index.sections.map(section => loadSection(section.id, overrides))
   ]);
   if (!response.ok) throw new Error("Could not load map layout.");
+  const plots = new Map(index.plots.map(plot => [plot.id, plot]));
   const people = new Map(index.people.map(person => [person.id, person]));
   for (const section of sections) {
+    for (const plot of section.plots) plots.set(plot.id, { ...plots.get(plot.id), ...plot });
     for (const person of section.people) people.set(person.id, { ...people.get(person.id), ...person });
   }
   const today = new Date();
   const pad = value => String(value).padStart(2, "0");
   return {
-    plots: index.plots, people: [...people.values()], layout: await response.json(),
+    plots: [...plots.values()], people: [...people.values()], layout: await response.json(),
     edited: new Set(overrides.map(record => record.plotId)),
     date: `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`
   };
@@ -111,17 +113,17 @@ export function buildWorkbook(data) {
   const compare = new Intl.Collator("en", { numeric: true }).compare;
   const sorted = [...plots.values()].sort((a, b) => compare(a.section, b.section) ||
     compare(a.column, b.column) || compare(a.number, b.number));
-  addSheet("Plots", ["Section", "Column", "Plot number", "Full code", "Status", "Name(s)",
+  addSheet("Plots", ["Section", "Column", "Plot number", "Full code", "Status", "Name(s)", "Reserved for",
     "Hebrew name(s)", "Birth", "Death", "Hebrew date of death", "Find a Grave dates",
     "Find a Grave URL", "Plot notes", "Person notes", "Person IDs", "Edited", "On overview map"],
     sorted.map(plot => {
       const people = groups.get(plot.id) || [];
       const join = field => people.map(person => person[field] ?? "").join("; ");
       return [plot.section, plot.column, plot.number, plot.id, labels[plot.status] || "Unknown",
-        ...["nameEn", "nameHe", "birth", "death", "deathHe", "findagraveDates", "findagraveUrl"].map(join),
+        join("nameEn"), plot.reservedFor || "", ...["nameHe", "birth", "death", "deathHe", "findagraveDates", "findagraveUrl"].map(join),
         plot.notes || "", join("notes"), join("id"), data.edited.has(plot.id) ? "Yes" : "No",
         Object.hasOwn(data.layout, plot.id) ? "Yes" : "No"];
-    }), [10, 10, 14, 15, 12, 36, 36, 24, 24, 26, 34, 60, 42, 42, 22, 10, 19]);
+    }), [10, 10, 14, 15, 12, 36, 36, 36, 24, 24, 26, 34, 60, 42, 42, 22, 10, 19]);
   const fields = [...new Set(["id", "plotId", "nameEn", "nameHe", "birth", "death", "deathHe",
     "findagraveDates", "findagraveUrl", "aliases", "writeup", "notes", ...data.people.flatMap(Object.keys)])];
   addSheet("People", [...fields, "Plot status"], data.people.map(person => [
@@ -199,7 +201,7 @@ export function buildMapPdf(data) {
     const width = (r-l)*scale, height = (b-t)*scale;
     doc.setFillColor(colors[status] || colors.unknown).rect(x(l), y(t), width, height, "FD");
     doc.setTextColor(status === "occupied" || status === "reserved" ? "#ffffff" : ink);
-    const name = status === "reserved" ? "Reserved" :
+    const name = status === "reserved" ? (plot.reservedFor || "Reserved") :
       (groups.get(id) || []).map(person => person.nameEn).filter(Boolean).join("; ");
     const size = Math.max(3.5, height * .44);
     const center = x((l+r)/2);
@@ -226,6 +228,8 @@ export function buildMapPdf(data) {
       legendX += 32 + doc.getTextWidth(label);
     }
     doc.text('Dedicated in memory of David Rabinovitz, z"l, and his family.', 36, dedicationY);
+    doc.setTextColor("#6f6a60").setFontSize(8);
+    doc.text("Admin copy - includes reserved-for names. Do not publish.", 36, dedicationY - 10);
   }
 
   function detailLine(text, center, baseline, width, size) {
@@ -273,11 +277,12 @@ export function buildMapPdf(data) {
         const width = (right - left) * sx - 1.5;
         const height = (bottom - top) * sy - 1.5;
         const tileTop = mapY(top) + .75;
-        const status = plots.get(id)?.status || "unknown";
+        const plot = plots.get(id);
+        const status = plot?.status || "unknown";
         doc.setFillColor(colors[status] || colors.unknown)
           .rect(mapX(left) + .75, tileTop, width, height, "FD");
         doc.setTextColor(status === "occupied" || status === "reserved" ? "#ffffff" : ink);
-        const name = status === "reserved" ? "Reserved" :
+        const name = status === "reserved" ? (plot.reservedFor || "Reserved") :
           (groups.get(id) || []).map(person => person.nameEn).filter(Boolean).join(" & ");
         const singleSize = Math.min(9, height * .62);
         if (height >= 2.2 * singleSize) {

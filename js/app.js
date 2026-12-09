@@ -1,4 +1,4 @@
-import { adminPage, bindAdminBar, bindAdminPage, isAdmin, loadOverrides, mergeOverrides, openEditor } from "./admin.js";
+import { adminPage, bindAdminBar, bindAdminPage, isAdmin, applyReservations, loadReservations, loadOverrides, mergeOverrides, openEditor } from "./admin.js";
 import { initMenu } from "./menu.js";
 import { CEMETERY_EMAIL, DATA_INDEX, LOCATION_URLS } from "./config.js";
 import { searchIndex, normalizePlotId } from "./search.js";
@@ -10,6 +10,7 @@ import { namesTable, bindNames } from "./names.js";
 const appEl = document.getElementById("app");
 let index = null;
 let staticIndex;
+let indexIsAdmin;
 let peopleById, plotsById, publicIndex;
 const blockCache = new Map();
 
@@ -70,21 +71,27 @@ function plotById(id) {
   return plotsById.get(want) || null;
 }
 
-async function loadIndex(freshOverrides) {
-  if (index) return index;
+async function loadIndex(freshOverrides, refreshReservations = false) {
+  const admin = isAdmin();
+  if (!freshOverrides && index && indexIsAdmin === admin) return index;
   if (!staticIndex) {
     const res = await fetch(DATA_INDEX);
     if (!res.ok) throw new Error(`Could not load cemetery data (${res.status}).`);
     staticIndex = await res.json();
   }
   const overrides = freshOverrides ?? await loadOverrides();
-  index = overrides.length ? mergeOverrides(structuredClone(staticIndex), overrides) : staticIndex;
-  appEl?.classList.toggle("admin-wrap", overrides.length > 0);
+  const merged = overrides.length ? mergeOverrides(structuredClone(staticIndex), overrides) : staticIndex;
+  const reservations = admin ? await loadReservations(refreshReservations) : new Map();
+  if (admin !== isAdmin()) return loadIndex();
+  blockCache.clear();
+  indexIsAdmin = admin;
+  index = reservations.size ? applyReservations(structuredClone(merged), reservations) : merged;
+  appEl?.classList.toggle("admin-wrap", overrides.length > 0 || reservations.size > 0);
   peopleById = new Map(index.people.map(p => [p.id, p]));
   plotsById = new Map(index.plots.map(p => [p.id, p]));
   publicIndex = overrides.length ? {
-    ...index, people: index.people.filter(person => plotById(person.plotId)?.status !== "reserved")
-  } : index;
+    ...merged, people: merged.people.filter(person => plotById(person.plotId)?.status !== "reserved")
+  } : merged;
   return index;
 }
 
@@ -92,7 +99,7 @@ export async function refreshData(required = false) {
   const overrides = await loadOverrides(true, required);
   index = null;
   blockCache.clear();
-  return { index: await loadIndex(overrides), overrides };
+  return { index: await loadIndex(overrides, true), overrides };
 }
 
 export async function loadSection(id, freshOverrides) {
@@ -104,6 +111,7 @@ export async function loadSection(id, freshOverrides) {
   const res = await fetch(`./${file}`);
   if (!res.ok) throw new Error(`Could not load Section ${id}.`);
   const data = mergeOverrides(await res.json(), freshOverrides ?? await loadOverrides());
+  if (isAdmin()) applyReservations(data, await loadReservations());
   if (!freshOverrides && sourceIndex === index) blockCache.set(id, data);
   return data;
 }
@@ -352,13 +360,14 @@ function miniRows(rows, plots, selected) {
 }
 
 function tileInfo(plot, width = 114, size = 15, maxLines = 3) {
+  const reservedFor = plot.status === "reserved" && isAdmin() && plot.reservedFor;
   const names = plot.status === "occupied"
-    ? plot.personIds.map(id => peopleById.get(id).nameEn) : [];
+    ? plot.personIds.map(id => peopleById.get(id).nameEn) : reservedFor ? [reservedFor] : [];
   const label = chooseTitle(names, width, size, maxLines);
   const route = !isAdmin() && plot.status === "occupied" && names.length === 1 ? "p" : "plot";
   return {
     title: label || (plot.status === "reserved" ? "Reserved" : ""),
-    aria: [plot.id, label, statusLabel(plot.status)].filter(Boolean).join(", "),
+    aria: [plot.id, reservedFor ? `Reserved for ${reservedFor}` : label, statusLabel(plot.status)].filter(Boolean).join(", "),
     href: `#/${route}/${plot.id}`
   };
 }
@@ -524,7 +533,9 @@ function viewPlot(plot, block) {
     body = `
       <h1>Reserved</h1>
       <p class="status-pill reserved">Reserved</p>
-      <p class="lede">Plot ${escapeHtml(plot.id)} is reserved. The name is not shown here.</p>
+      ${isAdmin() && plot.reservedFor
+        ? `<p><strong>Reserved for:</strong> ${escapeHtml(plot.reservedFor)} <small class="admin-private-note">Visible to admins only</small></p>`
+        : `<p class="lede">Plot ${escapeHtml(plot.id)} is reserved. The name is not shown here.</p>`}
     `;
   } else {
     body = `
@@ -679,6 +690,11 @@ let revision = 0;
 async function render() {
   const current = ++revision;
   if (!appEl) return;
+  if (indexIsAdmin && !isAdmin()) {
+    appEl.replaceChildren();
+    index = peopleById = plotsById = null;
+    blockCache.clear();
+  }
   try {
     await loadIndex();
     const route = parseRoute();

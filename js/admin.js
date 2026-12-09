@@ -11,6 +11,7 @@ const statuses = ["occupied", "open", "reserved", "unknown"];
 const expiredMessage = "Your session expired. Please sign in again.";
 const networkMessage = "Could not reach the server. Try again.";
 let overridesPromise;
+let reservationsPromise;
 let expiryTimer;
 let checkedToken;
 
@@ -49,14 +50,49 @@ export function loadOverrides(refresh = false, required = false) {
   return required ? overridesPromise : overridesPromise.catch(() => []);
 }
 
+export async function loadReservations(refresh = false) {
+  const token = session()?.token;
+  if (!token || refresh) reservationsPromise = undefined;
+  if (!token) return new Map();
+  if (!reservationsPromise) reservationsPromise = (async () => {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 4000);
+    try {
+      const response = await fetch(ADMIN_API_BASE + "/reservations", {
+        headers: { Authorization: "Bearer " + token }, cache: "no-store", signal: controller.signal
+      });
+      if (response.ok) {
+        const { reservations } = await response.json();
+        return new Map(reservations.map(({ plotId, reservedFor }) => [plotId, reservedFor]));
+      }
+    } catch { /* Reservation details are optional. */ }
+    finally { clearTimeout(timer); }
+    return new Map();
+  })();
+  const pending = reservationsPromise;
+  const map = await pending;
+  return pending === reservationsPromise && session()?.token === token ? map : new Map();
+}
+
+export function applyReservations(source, map) {
+  if (isAdmin()) {
+    for (const plot of source.plots) {
+      if (map.has(plot.id)) plot.reservedFor = map.get(plot.id);
+    }
+  }
+  return source;
+}
+
 // Each call receives freshly parsed static data.
 export function mergeOverrides(source, overrides) {
   if (!overrides.length) return source;
   const plots = new Map(source.plots.map(plot => [plot.id, plot]));
   const people = new Map(source.people.map(person => [person.id, person]));
+  const editedPlots = new Set();
   for (const { plotId, recordId, data } of overrides) {
     const plot = plots.get(plotId);
     if (!plot || !data) continue;
+    editedPlots.add(plot);
     if (recordId === "") {
       if (statuses.includes(data.status)) plot.status = data.status;
       if (typeof data.notes === "string") plot.notes = data.notes;
@@ -80,11 +116,17 @@ export function mergeOverrides(source, overrides) {
       else if (!(key in person)) person[key] = "";
     }
   }
+  for (const plot of editedPlots) {
+    if (plot.status === "open" && plot.personIds.some(id => people.get(id)?.nameEn?.trim())) {
+      plot.status = "occupied";
+    }
+  }
   source.people = [...people.values()];
   return source;
 }
 
 function signOut() {
+  reservationsPromise = undefined;
   sessionStorage.removeItem(sessionKey);
   clearTimeout(expiryTimer);
   checkedToken = null;
@@ -109,7 +151,7 @@ export function bindAdminBar(onChange) {
     const dialog = document.querySelector(".admin-dialog");
     signOut();
     if (dialog) showExpired(dialog);
-    else onChange();
+    onChange();
   }
   expiryTimer = setTimeout(() => {
     if (isAdmin()) bindAdminBar(onChange);
@@ -184,19 +226,26 @@ export function bindAdminPage(render) {
 }
 
 function showExpired(dialog) {
-  dialog.querySelector("[role=alert]").innerHTML =
-    expiredMessage + ' <a href="#/admin">Sign in</a>';
-  dialog.querySelector("[type=submit]").disabled = true;
-  dialog.querySelector(".admin-fields").disabled = true;
+  if (!dialog.isConnected) return;
+  dialog.remove();
+  const notice = document.createElement("dialog");
+  notice.className = "admin-dialog";
+  notice.setAttribute("aria-label", "Session expired");
+  notice.innerHTML = `<form method="dialog" class="admin-scroll"><p role="alert">${expiredMessage}
+    <a href="#/admin">Sign in</a></p><button class="admin-button">Close</button></form>`;
+  notice.querySelector("a").onclick = () => notice.close();
+  notice.onclose = () => notice.remove();
+  document.body.append(notice);
+  notice.showModal();
 }
 
-async function writeRecord(plotId, recordId, data) {
+async function writeRecord(path, payload) {
   const token = session()?.token;
   const expired = () => Object.assign(new Error(expiredMessage), { expired: true });
   if (!token) throw expired();
-  const res = await fetch(ADMIN_API_BASE + "/plot", {
+  const res = await fetch(ADMIN_API_BASE + path, {
     method: "POST", headers: { Authorization: "Bearer " + token, "Content-Type": "application/json" },
-    body: JSON.stringify({ plotId, recordId, data })
+    body: JSON.stringify(payload)
   });
   if (res.status === 401) throw expired();
   if (!res.ok) {
@@ -215,7 +264,8 @@ export async function openEditor(plot, people, refresh, render) {
   dialog.innerHTML = `<form class="admin-form">
     <div class="admin-scroll"><h2 id="admin-heading"></h2>
       <fieldset class="admin-fields"><div class="admin-records"></div>
-      <button type="button" class="admin-button" data-add>Add a name</button></fieldset></div>
+      <button type="button" class="admin-button" data-add>Add a name</button>
+      <p class="admin-private-note" data-reserved-hint>Names on reserved plots are admin-only: use Reserved for.</p></fieldset></div>
     <div class="admin-actions"><div role="alert"></div><span role="status"></span>
       <button type="submit" class="admin-primary">Save</button>
       <button type="button" class="admin-button" data-cancel>Cancel</button></div></form>`;
@@ -227,6 +277,8 @@ export async function openEditor(plot, people, refresh, render) {
   const save = form.querySelector("[type=submit]");
   const cancel = form.querySelector("[data-cancel]");
   const records = new Map();
+  const newRecords = new Set();
+  let savedReservation = plot.reservedFor || "";
   let busy = false;
   let changed = false;
 
@@ -237,7 +289,7 @@ export async function openEditor(plot, people, refresh, render) {
     legend.textContent = title;
     group.append(legend);
     const controls = {};
-    const labels = id ? { ...fields, removed: "Remove from this plot" } : { status: "Status", notes: "Notes" };
+    const labels = id ? { ...fields, removed: "Remove from this plot" } : { status: "Status", reservedFor: "Reserved for (visible to admins only)", notes: "Notes (shown publicly)" };
     for (const [key, caption] of Object.entries(labels)) {
       const label = document.createElement("label");
       label.textContent = caption;
@@ -259,9 +311,9 @@ export async function openEditor(plot, people, refresh, render) {
       label.append(control);
       group.append(label);
     }
-    const read = () => Object.fromEntries(Object.entries(controls).map(([key, input]) =>
+    const read = () => Object.fromEntries(Object.entries(controls).filter(([key]) => key !== "reservedFor").map(([key, input]) =>
       [key, key === "removed" ? input.checked : input.value]));
-    records.set(id, { read, original: JSON.stringify(read()) });
+    records.set(id, { controls, group, read, original: JSON.stringify(read()) });
     container.append(group);
     if (overrides.some(item => item.recordId === id)) addRevert(group, id);
     return group;
@@ -273,25 +325,33 @@ export async function openEditor(plot, people, refresh, render) {
     button.className = "admin-revert";
     button.textContent = "Revert to original";
     button.onclick = () => {
-      const dirty = [...records.values()].some(record => JSON.stringify(record.read()) !== record.original);
+      const dirty = reservation.value !== savedReservation || [...records.values()].some(record => JSON.stringify(record.read()) !== record.original);
       const question = dirty ? "Revert this record and discard unsaved form changes?" : "Revert this record to its original data?";
       if (confirm(question)) persist([[id, null]]);
     };
     group.append(button);
   }
 
-  async function persist(entries) {
+  async function persist(entries, reservedFor) {
     if (busy) return;
     busy = true;
     alert.textContent = "";
     status.textContent = "Saving...";
     form.querySelector(".admin-fields").disabled = save.disabled = cancel.disabled = true;
+    async function saveRecord([id, data]) {
+      await writeRecord("/plot", { plotId: plot.id, recordId: id, data });
+      changed = true;
+      newRecords.delete(id);
+      if (data) records.get(id).original = JSON.stringify(data);
+    }
     try {
-      for (const [id, data] of entries) {
-        await writeRecord(plot.id, id, data);
+      if (entries[0]?.[0] === "") await saveRecord(entries.shift());
+      if (reservedFor !== undefined && reservedFor !== savedReservation) {
+        await writeRecord("/reservation", { plotId: plot.id, reservedFor: reservedFor || null });
+        savedReservation = reservedFor;
         changed = true;
-        if (data) records.get(id).original = JSON.stringify(data);
       }
+      for (const entry of entries) await saveRecord(entry);
       await refresh();
       changed = false;
       dialog.close();
@@ -302,19 +362,27 @@ export async function openEditor(plot, people, refresh, render) {
       document.querySelector(".admin-bar")?.append(notice);
     } catch (error) {
       status.textContent = "";
+      if (error.expired || !isAdmin()) { signOut(); showExpired(dialog); await render(); return; }
       if (changed) {
         await refresh();
         if (!dialog.isConnected) await render();
       }
-      if (error.expired || !isAdmin()) { signOut(); showExpired(dialog); }
-      else {
-        alert.textContent = error instanceof TypeError ? networkMessage : error.message;
-        form.querySelector(".admin-fields").disabled = save.disabled = false;
-      }
+      alert.textContent = error instanceof TypeError ? networkMessage : error.message;
+      form.querySelector(".admin-fields").disabled = save.disabled = false;
     } finally { busy = false; cancel.disabled = false; }
   }
 
   addRecord("", plot, "Plot");
+  const { status: plotStatus, reservedFor: reservation } = records.get("").controls;
+  const add = form.querySelector("[data-add]");
+  function updateStatus() {
+    const reserved = plotStatus.value === "reserved";
+    reservation.parentElement.hidden = !reserved;
+    add.hidden = reserved;
+    form.querySelector("[data-reserved-hint]").hidden = !reserved;
+  }
+  plotStatus.onchange = updateStatus;
+  updateStatus();
   for (const person of people) addRecord(person.id, person, person.nameEn || person.id);
   for (const record of overrides.filter(record => record.data?.removed)) {
     const group = document.createElement("p");
@@ -322,19 +390,36 @@ export async function openEditor(plot, people, refresh, render) {
     addRevert(group, record.recordId);
     container.append(group);
   }
-  form.querySelector("[data-add]").onclick = () => {
+  add.onclick = () => {
     const bytes = crypto.getRandomValues(new Uint8Array(8));
     const id = "N" + Array.from(bytes, n => n.toString(16).padStart(2, "0")).join("");
+    newRecords.add(id);
     addRecord(id, {}, "New name").querySelector("input").focus();
   };
   form.onsubmit = event => {
     event.preventDefault();
+    const reserved = plotStatus.value === "reserved";
+    if (reserved && newRecords.size) {
+      const names = [...newRecords].map(id => records.get(id).read())
+        .filter(data => !data.removed).map(data => data.nameEn.trim()).filter(Boolean);
+      reservation.value = [reservation.value.trim(), ...names].filter(Boolean).join("; ");
+      for (const id of newRecords) {
+        records.get(id).group.remove();
+        records.delete(id);
+      }
+      newRecords.clear();
+    }
+    if (reserved && reservation.value.length > 300) {
+      alert.textContent = "Reserved for must be 300 characters or fewer.";
+      reservation.focus();
+      return;
+    }
     const entries = [];
     for (const [id, record] of records) {
       const data = record.read();
       if (JSON.stringify(data) !== record.original) entries.push([id, data]);
     }
-    persist(entries);
+    persist(entries, reserved ? reservation.value.trim() : undefined);
   };
   cancel.onclick = () => dialog.close();
   dialog.oncancel = event => { if (busy) event.preventDefault(); };

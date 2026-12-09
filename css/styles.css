@@ -700,6 +700,8 @@ a.block-card:hover { background: #dce5d7; }
 }
 
 /* v12 admin */
+.admin-private-note { color: var(--ink); opacity: .72; font-size: .8rem; }
+.admin-form [hidden] { display: none; }
 .admin-footer-link { font-size: .75rem; color: var(--ink); opacity: .65; }
 .admin-active { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 .admin-bar, .admin-card, .admin-dialog { font-family: var(--functional); color: var(--ink); }
