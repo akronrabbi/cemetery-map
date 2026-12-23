@@ -6,7 +6,7 @@
   <title>Anshe Sfard Cemetery - Akron, Ohio</title>
   <meta name="description" content="Search burial records, explore the map, and find directions to Anshe Sfard Cemetery in Akron, Ohio." />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;600&amp;display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;display=swap" />
   <link rel="stylesheet" href="./css/styles.css" />
   <script>
     document.documentElement.classList.add("js-enabled");
@@ -14,6 +14,28 @@
 </head>
 <body>
   <div id="app" class="app"></div>
+
+  <template id="home-photo">
+    <figure class="hero-photo">
+      <!-- When replacing the portrait, update its dimensions and description to match the new photograph. -->
+      <img src="images/cemetery-monument.jpg" width="462" height="640"
+           alt="Granite Anshe Sfard Cemetery entrance monument with a Star of David above the Hebrew inscription" />
+    </figure>
+  </template>
+  <script>
+    (() => {
+      const app = document.getElementById("app");
+      const template = document.getElementById("home-photo");
+      function insertPhoto() {
+        const hero = app.querySelector(".home .hero");
+        if (hero && !hero.querySelector(".hero-photo")) {
+          hero.append(template.content.cloneNode(true));
+        }
+      }
+      new MutationObserver(insertPhoto).observe(app, { childList: true });
+      insertPhoto();
+    })();
+  </script>
 
   <main class="nojs-fallback">
     <p class="location">Akron, Ohio</p>
