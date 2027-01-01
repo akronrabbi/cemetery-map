@@ -20,7 +20,7 @@ function stone(plot, cell, info, escape) {
     <path d="M0,${h} V${h*.38} C0,${-h*.12} ${w},${-h*.12} ${w},${h*.38} V${h} Z"/><svg width="${w}" height="${h}" class="stone-lettering">${text}</svg></a>`;
 }
 
-export function overviewMap(index, layout, tileInfo, escape, legend) {
+export function overviewMap(index, layout, tileInfo, escape, legend, search) {
   // Fit the filled path separately from its fixed-size labels.
   const road = `<g class="overview-road" pointer-events="none" role="img"
       aria-label="Road around Section 1, open at the top toward Swartz Rd">
@@ -52,7 +52,7 @@ export function overviewMap(index, layout, tileInfo, escape, legend) {
         <text x="${right ? 35 : -35}" y="0" dominant-baseline="central">Section ${section.id}</text>
       </a></g></g>`;
   });
-  return `<main class="page overview-page"><h1>All sections</h1>${legend}
+  return `<main class="page overview-page"><h1>All sections</h1>${search}${legend}
     <div class="overview-controls" aria-label="Map controls"><button data-zoom="in" aria-label="Zoom in">+</button>
     <button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="reset">Reset</button></div>
     <svg xmlns="${ns}" class="overview-panel" role="group" aria-label="Interactive cemetery map">

@@ -264,27 +264,30 @@ function renderSearchResults(results, q) {
   `;
 }
 
-function bindSearch(initial = "") {
+function bindSearch(onResults) {
   const input = document.getElementById("q");
   const form = document.querySelector(".search-form");
   if (!input) return;
-  const run = () => renderSearchResults(searchIndex(publicIndex, input.value), input.value);
+  const run = () => {
+    const results = searchIndex(publicIndex, input.value);
+    renderSearchResults(results, input.value);
+    onResults?.(results);
+    return results;
+  };
   input.addEventListener("input", run);
   input.addEventListener("search", run);
   if (form) {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
-      const results = searchIndex(publicIndex, input.value);
+      const results = run();
+      if (onResults) return;
       if (results.people.length === 1 && results.plots.length <= 1) {
         navigate(recordPath(results.people[0]));
       } else if (!results.people.length && results.plots.length === 1) {
         navigate(`#/plot/${results.plots[0].id}`);
-      } else {
-        run();
       }
     });
   }
-  if (initial) run();
 }
 
 function viewHome() {
@@ -382,7 +385,7 @@ function mapStage(section) {
         aria-label="${escapeHtml(tile.aria)}">${tile.title ? `<span class="tile-name">${escapeHtml(tile.title)}</span>` : ""}<small>${escapeHtml(plot.id)}</small></a>`;
     }).join("");
     return `<div class="map-column" role="group" aria-label="Column ${column}">
-      <strong>Column ${column}</strong>${cells}</div>`;
+      <strong><span class="column-prefix">Column </span>${column}</strong>${cells}</div>`;
   }).join("");
   return `${legend()}<div class="column-picker" role="group" aria-label="Focus a column"><span>Go to column</span>
     ${section.columns.map(col => `<button type="button" data-column="${col}">${col}</button>`).join("")}</div><p class="map-hint">Plot 1 is at the bottom of each column. Select a plot to open its record.</p>
@@ -655,7 +658,16 @@ function bindPage(route) {
     });
   }
   if (route.name === "location") bindLocation();
-  if (route.name === "overview") bindOverview();
+  if (route.name === "overview") {
+    bindOverview();
+    const stones = appEl.querySelectorAll(".ov-stone");
+    bindSearch(({people, plots}) => {
+      const hits = new Set([...people.map(p => p.plotId), ...plots.map(p => p.id)]);
+      stones.forEach(stone => stone.classList.toggle("search-hit", hits.has(stone.dataset.plot)));
+    });
+  } else {
+    bindSearch();
+  }
   if (route.name === "names") bindNames(publicIndex, plotById, recordPath, escapeHtml, statusLabel);
   if (route.name === "section") bindMap(route.focus);
   const img = appEl.querySelector("[data-local-photo]");
@@ -683,7 +695,6 @@ function bindPage(route) {
       }
     });
   }
-  bindSearch();
 }
 
 let revision = 0;
@@ -704,7 +715,7 @@ async function render() {
     else if (route.name === "overview") {
       const response = await fetch("./data/layout.json");
       if (!response.ok) throw new Error("Could not load the cemetery map.");
-      html = siteHeader("overview") + overviewMap(index, await response.json(), tileInfo, escapeHtml, legend());
+      html = siteHeader("overview") + overviewMap(index, await response.json(), tileInfo, escapeHtml, legend(), searchBox());
     } else if (route.name === "names") html = siteHeader("names") + namesTable();
     else if (route.name === "location") html = viewLocation();
     else if (route.name === "sections") html = viewSections();
