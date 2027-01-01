@@ -2391,8 +2391,7 @@
       "number": "13",
       "status": "occupied",
       "personIds": [
-        "P0287",
-        "P0665"
+        "P0287"
       ]
     },
     {
@@ -2402,7 +2401,6 @@
       "number": "14",
       "status": "occupied",
       "personIds": [
-        "P0387",
         "P0666"
       ]
     },
@@ -4385,19 +4383,6 @@
       "localPhoto": null
     },
     {
-      "id": "P0387",
-      "plotId": "1-F-14",
-      "nameEn": "Paulette Landau",
-      "nameHe": "",
-      "birth": "",
-      "death": "",
-      "deathHe": "",
-      "findagraveDates": "",
-      "findagraveUrl": "",
-      "writeup": "",
-      "localPhoto": null
-    },
-    {
       "id": "P0391",
       "plotId": "1-E-28",
       "nameEn": "Irv Portman",
@@ -5480,19 +5465,6 @@
       "id": "P0662",
       "plotId": "1-E-30",
       "nameEn": "Edith Zais",
-      "nameHe": "",
-      "birth": "",
-      "death": "",
-      "deathHe": "",
-      "findagraveDates": "",
-      "findagraveUrl": "",
-      "writeup": "",
-      "localPhoto": null
-    },
-    {
-      "id": "P0665",
-      "plotId": "1-F-13",
-      "nameEn": "Chuck Landau",
       "nameHe": "",
       "birth": "",
       "death": "",

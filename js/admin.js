@@ -20,7 +20,27 @@ function expiry(value) {
   return Date.parse(value);
 }
 
+function allowsEditorFrame() {
+  if (window.parent === window) return true;
+  const page = p => p.replace(/\/index\.html$/, '/');
+  try {
+    // Same-origin parent: only the very same page path is allowed; never fall back to the referrer.
+    return page(window.parent.location.pathname) === page(location.pathname);
+  } catch { /* Cross-origin parent. */ }
+  try {
+    const origins = location.ancestorOrigins ? Array.from(location.ancestorOrigins) : [new URL(document.referrer).origin];
+    return origins.length > 0 && origins.every(o => {
+      const u = new URL(o);
+      return u.protocol === 'https:' && !u.port &&
+        (u.hostname === 'akronshul.com' || u.hostname.endsWith('.akronshul.com'));
+    });
+  } catch { return false; }
+}
+
+const editorAllowed = allowsEditorFrame();
+
 function session() {
+  if (!editorAllowed) return null;
   try {
     const value = JSON.parse(sessionStorage.getItem(sessionKey));
     if (value?.token && expiry(value.expiresAt) > Date.now()) return value;
@@ -166,6 +186,7 @@ export function bindAdminBar(onChange) {
 }
 
 export function adminPage() {
+  if (!editorAllowed) return '<main class="admin-card"><p>Open this page directly to use the admin editor.</p></main>';
   const value = session();
   return '<main class="admin-card">' + (value ? `
     <h1>Signed in as admin</h1><p>Session expires at ${new Date(expiry(value.expiresAt)).toLocaleString()}.</p>
@@ -180,6 +201,7 @@ export function adminPage() {
 }
 
 export function bindAdminPage(render) {
+  if (!editorAllowed) return;
   const logout = document.querySelector("[data-logout]");
   if (logout) {
     bindDownloads(logout.closest(".admin-card"));

@@ -4794,8 +4794,6 @@
       "number": "5",
       "status": "occupied",
       "personIds": [
-        "P0117",
-        "P0638",
         "P0690"
       ]
     },
@@ -8012,8 +8010,7 @@
       "number": "13",
       "status": "occupied",
       "personIds": [
-        "P0287",
-        "P0665"
+        "P0287"
       ]
     },
     {
@@ -8023,7 +8020,6 @@
       "number": "14",
       "status": "occupied",
       "personIds": [
-        "P0387",
         "P0666"
       ]
     },
@@ -9774,16 +9770,6 @@
       "death": "",
       "deathHe": "",
       "findagraveDates": "1872 - 1933"
-    },
-    {
-      "id": "P0117",
-      "plotId": "2-J-5",
-      "nameEn": "Charlotte Elbaum Stile Glickman",
-      "nameHe": "",
-      "birth": "",
-      "death": "",
-      "deathHe": "",
-      "findagraveDates": ""
     },
     {
       "id": "P0118",
@@ -12346,16 +12332,6 @@
       "findagraveDates": "1924 - 2006"
     },
     {
-      "id": "P0387",
-      "plotId": "1-F-14",
-      "nameEn": "Paulette Landau",
-      "nameHe": "",
-      "birth": "",
-      "death": "",
-      "deathHe": "",
-      "findagraveDates": ""
-    },
-    {
       "id": "P0388",
       "plotId": "3-D-40",
       "nameEn": "Simon Plotkin",
@@ -14706,16 +14682,6 @@
       "findagraveDates": ""
     },
     {
-      "id": "P0638",
-      "plotId": "2-J-5",
-      "nameEn": "Charlotte Stile Glickman Elbaum",
-      "nameHe": "",
-      "birth": "",
-      "death": "",
-      "deathHe": "",
-      "findagraveDates": "10 Aug 1910 - 30 Dec 1999"
-    },
-    {
       "id": "P0640",
       "plotId": "2-I-6",
       "nameEn": "Robert Taub",
@@ -14909,16 +14875,6 @@
       "id": "P0662",
       "plotId": "1-E-30",
       "nameEn": "Edith Zais",
-      "nameHe": "",
-      "birth": "",
-      "death": "",
-      "deathHe": "",
-      "findagraveDates": ""
-    },
-    {
-      "id": "P0665",
-      "plotId": "1-F-13",
-      "nameEn": "Chuck Landau",
       "nameHe": "",
       "birth": "",
       "death": "",

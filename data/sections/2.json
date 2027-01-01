@@ -1584,8 +1584,6 @@
       "number": "5",
       "status": "occupied",
       "personIds": [
-        "P0117",
-        "P0638",
         "P0690"
       ]
     },
@@ -2760,19 +2758,6 @@
       "deathHe": "",
       "findagraveDates": "1897 - 1970",
       "findagraveUrl": "https://www.findagrave.com/memorial/117141768/sam-ekus",
-      "writeup": "",
-      "localPhoto": null
-    },
-    {
-      "id": "P0117",
-      "plotId": "2-J-5",
-      "nameEn": "Charlotte Elbaum Stile Glickman",
-      "nameHe": "",
-      "birth": "",
-      "death": "",
-      "deathHe": "",
-      "findagraveDates": "",
-      "findagraveUrl": "",
       "writeup": "",
       "localPhoto": null
     },
@@ -4359,19 +4344,6 @@
       "deathHe": "",
       "findagraveDates": "",
       "findagraveUrl": "",
-      "writeup": "",
-      "localPhoto": null
-    },
-    {
-      "id": "P0638",
-      "plotId": "2-J-5",
-      "nameEn": "Charlotte Stile Glickman Elbaum",
-      "nameHe": "",
-      "birth": "",
-      "death": "",
-      "deathHe": "",
-      "findagraveDates": "10 Aug 1910 - 30 Dec 1999",
-      "findagraveUrl": "https://www.findagrave.com/memorial/116842710/charlotte-elbaum",
       "writeup": "",
       "localPhoto": null
     },
