@@ -20,7 +20,7 @@ function stone(plot, cell, info, escape) {
     <path d="M0,${h} V${h*.38} C0,${-h*.12} ${w},${-h*.12} ${w},${h*.38} V${h} Z"/><svg width="${w}" height="${h}" class="stone-lettering">${text}</svg></a>`;
 }
 
-export function overviewMap(index, layout, tileInfo, escape, legend, search) {
+export function cemeteryMap(index, layout, tileInfo, escape) {
   // Fit the filled path separately from its fixed-size labels.
   const road = `<g class="overview-road" pointer-events="none" role="img"
       aria-label="Road around Section 1, open at the top toward Swartz Rd">
@@ -52,15 +52,13 @@ export function overviewMap(index, layout, tileInfo, escape, legend, search) {
         <text x="${right ? 35 : -35}" y="0" dominant-baseline="central">Section ${section.id}</text>
       </a></g></g>`;
   });
-  return `<main class="page overview-page"><h1>All sections</h1>${search}${legend}
-    <div class="overview-controls" aria-label="Map controls"><button data-zoom="in" aria-label="Zoom in">+</button>
+  return `<div class="overview-controls" aria-label="Map controls"><button data-zoom="in" aria-label="Zoom in">+</button>
     <button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="reset">Reset</button></div>
     <svg xmlns="${ns}" class="overview-panel" role="group" aria-label="Interactive cemetery map">
-      <g id="cemetery-overview-v8">${road}${groups.join("")}</g></svg></main>`;
+      <g id="cemetery-overview-v8">${road}${groups.join("")}</g><g class="plot-markers" aria-hidden="true" pointer-events="none"></g></svg>`;
 }
 
-export function bindOverview() {
-  const panel = document.querySelector(".overview-panel");
+export function bindOverview(panel, layout) {
   const world = panel.firstElementChild;
   const labels = [...world.querySelectorAll(".overview-label")];
   const roadCaption = world.querySelector(".road-caption");
@@ -68,14 +66,42 @@ export function bindOverview() {
   const left=Math.min(...bounds.map(b=>b.x)), top=Math.min(...bounds.map(b=>b.y));
   const right=Math.max(...bounds.map(b=>b.x+b.width)), bottom=Math.max(...bounds.map(b=>b.y+b.height));
   let scale, fit, x, y;
+  const layer = panel.querySelector(".plot-markers");
+  let markers = [];
+  function positionMarkers() {
+    for (const {node, cx, cy} of markers) {
+      node.setAttribute("transform", `translate(${x + cx * scale} ${y + cy * scale})`);
+    }
+  }
+  function mark(ids) {
+    layer.replaceChildren();
+    markers = [];
+    for (const id of new Set(ids)) {
+      const cell = layout[id];
+      if (!cell) continue;
+      const cx = (cell[0] + cell[2]) / 2, cy = (cell[1] + cell[3]) / 2;
+      const node = document.createElementNS(ns, "g");
+      node.setAttribute("class", "plot-marker");
+      node.dataset.plot = id;
+      const labelX = cx < (left + right) / 2 ? 46 : -46;
+      node.innerHTML = `<circle class="marker-halo" r="15"/><circle r="15"/>
+        <rect x="${labelX - 29}" y="-10" width="58" height="20" rx="6"/>
+        <text x="${labelX}" y="4"></text>`;
+      node.querySelector("text").textContent = id;
+      layer.append(node);
+      markers.push({node, cx, cy});
+    }
+    positionMarkers();
+  }
   function draw() {
     world.setAttribute("transform", `translate(${x} ${y}) scale(${scale})`);
+    positionMarkers();
     labels.forEach(label => label.setAttribute("transform", `scale(${1/scale})`));
     // Allow a pixel of clearance on either side of the lettering.
     roadCaption.style.display = 24*scale >= 12 ? "" : "none";
   }
   function reset() {
-    const topPadding = 24, bottomPadding = 9;
+    const topPadding = 24, bottomPadding = 19;
     const availableHeight = panel.clientHeight-topPadding-bottomPadding;
     fit = Math.min((panel.clientWidth-140)/(right-left), availableHeight/(bottom-top));
     scale = Math.max(.01, fit);
@@ -146,4 +172,5 @@ export function bindOverview() {
   const observer = new ResizeObserver(reset);
   observer.observe(panel);
   window.addEventListener("hashchange",()=>observer.disconnect(),{once:true});
+  return mark;
 }

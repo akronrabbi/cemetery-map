@@ -851,14 +851,11 @@ html:has(.overview-page) { scrollbar-gutter: stable; }
   overflow: auto;
   overflow-wrap: anywhere;
 }
-.ov-stone.search-hit path {
-  fill: #ffda80;
-  stroke: #853e10;
-  stroke-width: 2px;
-  stroke-dasharray: none;
-  vector-effect: non-scaling-stroke;
-}
-.ov-stone.search-hit:focus-visible path { stroke: var(--ink); }
+.plot-marker circle { fill: none; stroke: #853e10; stroke-width: 3px; }
+.plot-marker .marker-halo { stroke: var(--paper); stroke-width: 6px; }
+.plot-marker rect { fill: var(--forest); }
+.plot-marker text { fill: var(--paper); font-size: 12px; font-weight: bold; }
+.map-selection { overflow-wrap: anywhere; }
 
 @media (max-width: 600px) {
   .map-stage {

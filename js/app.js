@@ -4,12 +4,13 @@ import { CEMETERY_EMAIL, DATA_INDEX, LOCATION_URLS } from "./config.js";
 import { searchIndex, normalizePlotId } from "./search.js";
 
 import { chooseTitle } from "./tile-text.js";
-import { overviewMap, bindOverview } from "./overview.js";
+import { cemeteryMap, bindOverview } from "./overview.js";
 import { namesTable, bindNames } from "./names.js";
 
 const appEl = document.getElementById("app");
 let index = null;
 let staticIndex;
+let layout;
 let indexIsAdmin;
 let peopleById, plotsById, publicIndex;
 const blockCache = new Map();
@@ -42,7 +43,11 @@ function parseRoute() {
   const parts = path.split("/").filter(Boolean);
 
   if (parts.length === 0 || parts[0] === "home") return { name: "home" };
-  if (["overview", "names", "admin"].includes(parts[0])) return { name: parts[0] };
+  if (parts[0] === "overview") {
+    const query = new URLSearchParams(raw.split("?")[1]);
+    return { name: "overview", focus: query.get("focus"), record: query.get("record") };
+  }
+  if (["names", "admin"].includes(parts[0])) return { name: parts[0] };
   if (path === "/location") return { name: "location" };
   if (parts[0] === "sections") return { name: "sections" };
   if (parts[0] === "section" && parts[1]) return { name: "section", id: parts[1], focus: new URLSearchParams(raw.split("?")[1]).get("focus") };
@@ -210,6 +215,12 @@ function searchBox() {
   `;
 }
 
+function overviewPath(plotId, record) {
+  const query = new URLSearchParams({ focus: plotId });
+  if (record) query.set("record", record);
+  return `#/overview?${query}`;
+}
+
 function renderSearchResults(results, q) {
   const box = document.getElementById("search-results");
   if (!box) return;
@@ -232,7 +243,7 @@ function renderSearchResults(results, q) {
         ? `<span class="he" lang="he" dir="rtl">${escapeHtml(p.nameHe)}</span>`
         : "";
       return `<li>
-        <a href="${recordPath(p)}">
+        <a href="${escapeHtml(overviewPath(p.plotId, p.id))}">
           <span class="result-name">${escapeHtml(p.nameEn)} ${he}</span>
           <span class="result-meta">${escapeHtml(p.plotId)}${dates ? " · " + escapeHtml(dates) : ""}</span>
         </a>
@@ -250,7 +261,7 @@ function renderSearchResults(results, q) {
               ? "Unknown"
               : "Plot";
       return `<li>
-        <a href="#/plot/${encodeURIComponent(pl.id)}">
+        <a href="${escapeHtml(overviewPath(pl.id))}">
           <span class="result-name">${escapeHtml(pl.id)}</span>
           <span class="result-meta">${escapeHtml(label)}</span>
         </a>
@@ -271,21 +282,27 @@ function bindSearch(onResults) {
   const run = () => {
     const results = searchIndex(publicIndex, input.value);
     renderSearchResults(results, input.value);
-    onResults?.(results);
+    onResults?.(results, input.value.trim());
     return results;
   };
   input.addEventListener("input", run);
   input.addEventListener("search", run);
+  const resultBox = document.getElementById("search-results");
+  resultBox.addEventListener("click", e => {
+    const link = e.target.closest("a");
+    if (link?.hash === location.hash && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
+      e.preventDefault();
+      input.value = "";
+      run();
+      document.querySelector('[data-zoom="reset"]').click();
+    }
+  });
   if (form) {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const results = run();
-      if (onResults) return;
-      if (results.people.length === 1 && results.plots.length <= 1) {
-        navigate(recordPath(results.people[0]));
-      } else if (!results.people.length && results.plots.length === 1) {
-        navigate(`#/plot/${results.plots[0].id}`);
-      }
+      if (results.people.length + results.plots.length !== 1) return;
+      resultBox.querySelector("a").click();
     });
   }
 }
@@ -478,7 +495,31 @@ function notesLine(notes) {
   return notes?.trim() ? `<p class="admin-notes"><strong>Notes</strong> ${escapeHtml(notes)}</p>` : "";
 }
 
-function viewPerson(person, plot, block, active = "person") {
+function fullMap() {
+  return cemeteryMap(index, layout, tileInfo, escapeHtml);
+}
+
+function locator(plot) {
+  const id = escapeHtml(plot.id);
+  return `<figure class="mini"><figcaption>Cemetery map · Plot ${id}</figcaption>
+    ${layout[plot.id] ? fullMap() : `<p>Plot ${id} is not mapped.</p>`}</figure>`;
+}
+
+function viewOverview(route) {
+  const plot = route.focus && plotById(route.focus);
+  let selection = "";
+  if (plot) {
+    const person = route.record && plot.status !== "reserved" && personById(plot.id, route.record);
+    const href = person ? recordPath(person) : `#/plot/${plot.id}`;
+    const label = person ? `${person.nameEn} · Plot ${plot.id}` : `Plot ${plot.id}`;
+    selection = `<p class="map-selection">${layout[plot.id] ? "" : "This plot is not mapped. "}
+      <a href="${escapeHtml(href)}">View details for ${escapeHtml(label)}</a></p>`;
+  }
+  return `${siteHeader("overview")}<main class="page overview-page"><h1>All sections</h1>
+    ${searchBox()}${legend()}${selection}${fullMap()}</main>`;
+}
+
+function viewPerson(person, plot, active = "person") {
   const dates = dateLine(person);
   const dateSource = !person.birth && !person.death && dates ? " (Find a Grave)" : "";
   const heDate = person.deathHe
@@ -503,8 +544,6 @@ function viewPerson(person, plot, block, active = "person") {
           ${plot.status === "unknown" ? "<p>Plot status · Unknown</p>" : ""}
           ${person.writeup ? `<p class="writeup" dir="auto">${escapeHtml(person.writeup)}</p>` : ""}
           ${person.findagraveUrl ? `<p><a class="fag-link" href="${escapeHtml(person.findagraveUrl)}" rel="noopener noreferrer">Find a Grave</a></p>` : ""}
-          <figure class="mini"><figcaption>Section ${plot.section} · Column ${plot.column} · Plot ${plot.id}</figcaption>
-            <div aria-hidden="true">${miniRows(block.columns, block.plots, plot.id)}</div></figure>
           <div class="share">
             <label for="share-url">Share link</label>
             <div class="share-row">
@@ -514,13 +553,14 @@ function viewPerson(person, plot, block, active = "person") {
           </div>
         </div>
       </div>
+      ${locator(plot)}
     </article>
   `;
 }
 
 function viewPlot(plot, block) {
   if (plot.status === "occupied" && plot.personIds.length === 1) {
-    return viewPerson(block.people.find(person => person.id === plot.personIds[0]), plot, block, "plot");
+    return viewPerson(block.people.find(person => person.id === plot.personIds[0]), plot, "plot");
   }
   let body = "";
   if (plot.status === "open") {
@@ -560,6 +600,7 @@ function viewPlot(plot, block) {
       ${breadcrumb(plot)}
       ${body.replace("</h1>", "</h1>" + editButton())}
       ${notesLine(plot.notes)}
+      ${locator(plot)}
     </article>
   `;
 }
@@ -658,16 +699,20 @@ function bindPage(route) {
     });
   }
   if (route.name === "location") bindLocation();
-  if (route.name === "overview") {
-    bindOverview();
-    const stones = appEl.querySelectorAll(".ov-stone");
-    bindSearch(({people, plots}) => {
-      const hits = new Set([...people.map(p => p.plotId), ...plots.map(p => p.id)]);
-      stones.forEach(stone => stone.classList.toggle("search-hit", hits.has(stone.dataset.plot)));
-    });
-  } else {
-    bindSearch();
-  }
+  const panel = appEl.querySelector(".overview-panel");
+  if (panel) {
+    const mark = bindOverview(panel, layout);
+    const plot = plotById(route.focus || route.id);
+    const selected = plot ? [plot.id] : [];
+    mark(selected);
+    if (route.name === "overview") {
+      const selection = appEl.querySelector(".map-selection");
+      bindSearch(({people, plots}, query) => {
+        if (selection) selection.hidden = Boolean(query);
+        mark(query ? [...people.map(p => p.plotId), ...plots.map(p => p.id)] : selected);
+      });
+    }
+  } else if (route.name === "home") bindSearch();
   if (route.name === "names") bindNames(publicIndex, plotById, recordPath, escapeHtml, statusLabel);
   if (route.name === "section") bindMap(route.focus);
   const img = appEl.querySelector("[data-local-photo]");
@@ -709,14 +754,16 @@ async function render() {
   try {
     await loadIndex();
     const route = parseRoute();
+    if (!layout && ["overview", "person", "plot"].includes(route.name)) {
+      const response = await fetch("./data/layout.json");
+      if (!response.ok) throw new Error("Could not load the cemetery map.");
+      layout = await response.json();
+    }
     let html = "";
     if (route.name === "home") html = viewHome();
     else if (route.name === "admin") html = siteHeader("admin") + adminPage();
-    else if (route.name === "overview") {
-      const response = await fetch("./data/layout.json");
-      if (!response.ok) throw new Error("Could not load the cemetery map.");
-      html = siteHeader("overview") + overviewMap(index, await response.json(), tileInfo, escapeHtml, legend(), searchBox());
-    } else if (route.name === "names") html = siteHeader("names") + namesTable();
+    else if (route.name === "overview") html = viewOverview(route);
+    else if (route.name === "names") html = siteHeader("names") + namesTable();
     else if (route.name === "location") html = viewLocation();
     else if (route.name === "sections") html = viewSections();
     else if (route.name === "section") {
@@ -728,7 +775,7 @@ async function render() {
         const plot = plotById(person.plotId);
         const block = await loadSection(plot.section);
         html = plot.status === "reserved" ? viewPlot(plot, block)
-          : viewPerson(block.people.find(record => record.id === person.id), plot, block);
+          : viewPerson(block.people.find(record => record.id === person.id), plot);
       } else html = viewError("That person was not found.");
     } else if (route.name === "plot") {
       const plot = plotById(route.id);
